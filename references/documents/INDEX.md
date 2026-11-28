@@ -6,6 +6,7 @@ Public documents this workspace reads, by title and public URL only. Nothing her
 
 - RAD4 Owner's Guide, software revision 1.3, 15 November 1997 (PsiTech): https://archive.org/details/psitech-rad4-owners-guide
 - RAD4C-KM Graphics Head product sheet, publication RAD4-DS-1099, October 1999 (PsiTech): http://www.psitech.com/RAD4C-KM_10-99.pdf (archived copy: https://web.archive.org/web/20050517102816id_/http://www.psitech.com/RAD4C-KM_10-99.pdf)
+- PsiTech RAD4C-KM product page, psitech.com, Wayback Machine capture of 1 November 2000 (the same site's home, products, what's new and support pages, captured between February and May 2000, were searched for the bounded negative on chip names): https://web.archive.org/web/20001101191144id_/http://www.psitech.com/rad4.htm
 - RAD1 Graphics Head product sheet, publication RAD1-DS-1099 (PsiTech): http://www.psitech.com/RAD1_10-99.pdf (archived copy: https://web.archive.org/web/20040613072434id_/http://www.psitech.com/RAD1_10-99.pdf)
 
 ## Parts on the board
