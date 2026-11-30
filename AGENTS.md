@@ -34,6 +34,8 @@ When every route is exhausted, label the fact "unknown: no shipped software or p
 
 ## Evidence order
 
+IRIX source rules: `retools/docs/irix-source.md`.
+
 For a register or behaviour fact, take it from the highest source that states it and grade it by that source:
 
 1. Public documents for the parts on the board (PLX, IBM, the EEPROM and UART datasheets) and PsiTech's own guides and product sheets: write the fact in your own words and cite document, revision and page. A fact one of them defines is `established` for that part.
