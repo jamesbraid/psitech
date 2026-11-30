@@ -1,0 +1,123 @@
+{
+  "family": "PsiTech RAD1 and RAD4",
+  "siblings": {
+    "crime": "../crime",
+    "kona": "../kona"
+  },
+  "docs": {
+    "prose": [
+      "devices/*/*.md",
+      "software/*/*.md",
+      "references/*.md",
+      "references/documents/INDEX.md"
+    ],
+    "headers": [
+      "generated/c/*.h"
+    ],
+    "tables": [],
+    "index": [
+      "AGENTS.md",
+      "README.md",
+      "references/irix-files.md",
+      "COVERAGE.md",
+      "questions/README.md"
+    ],
+    "dumps": [],
+    "skip": [
+      "generated/inventory/*",
+      "devices/*/registers.md",
+      "devices/README.md",
+      "software/README.md"
+    ]
+  },
+  "prepare": [],
+  "binaries": [
+    {
+      "group": "kernel",
+      "role": "board-kernel-driver",
+      "paths": [
+        "rad4x-1.3k/var/sysgen/boot/rad4pci.o"
+      ]
+    },
+    {
+      "group": "kernel-patch",
+      "role": "patched-kernel",
+      "paths": [
+        "rad4x-1.3k/var/sysgen/boot/ioc3_pckm.o",
+        "rad4x-1.3k/var/sysgen/boot/tport.a"
+      ]
+    },
+    {
+      "group": "rad1-kernel",
+      "role": "board-kernel-driver",
+      "paths": [
+        "irix-6.5.30/usr/cpu/sysgen/IP27boot/rad1pci.a",
+        "irix-6.5.4/usr/cpu/sysgen/IP27boot/rad1pci.a"
+      ]
+    },
+    {
+      "group": "x-server",
+      "role": "board-x-server",
+      "paths": [
+        "rad4x-1.3k/var/rad4/Xradsgi",
+        "rad4x-1.3k/usr/lib/X11/dyDDX/psitech.so"
+      ]
+    },
+    {
+      "group": "tools",
+      "role": "board-tool",
+      "paths": [
+        "rad4x-1.3k/usr/bin/rad4setres",
+        "rad4x-1.3k/var/rad4/rad4d",
+        "rad4x-1.3k/var/rad4/rad4_prog",
+        "rad4x-1.3k/var/rad4/rad4_X_knp"
+      ]
+    },
+    {
+      "group": "firmware",
+      "role": "board-firmware",
+      "paths": [
+        "rad4x-1.3k/var/rad4/rad4_rom",
+        "rad4x-1.3k/var/rad4/36500202",
+        "rad4x-1.3k/var/rad4/ip27prom.img",
+        "firmware/io6prom.img"
+      ]
+    }
+  ],
+  "exclude": [],
+  "ioctls": {
+    "send_functions": [
+      "ioctl"
+    ],
+    "ranges": [
+      [
+        "101",
+        "141"
+      ]
+    ],
+    "min_decimal": 101,
+    "dispatchers": [
+      {
+        "type": "jump-table",
+        "name": "rad4 requests",
+        "function": "rad4pciioctl",
+        "binaries": [
+          "rad4x-1.3k/var/sysgen/boot/rad4pci.o"
+        ],
+        "base": 101
+      }
+    ],
+    "classes": [
+      {
+        "lo": 101,
+        "hi": 141,
+        "name": "rad4 request"
+      }
+    ],
+    "docs": [
+      "devices/rad4/*.md",
+      "software/rad4/*.md",
+      "software/rad1/*.md"
+    ]
+  }
+}
