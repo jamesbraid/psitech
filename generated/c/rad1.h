@@ -1,6 +1,7 @@
-/* generated from devices/rad1/registers.toml by defs-gen - do not edit, change the source */
+/* generated from devices/rad1/registers.toml by defs-gen - do not edit, change
+ * the source */
 /* SPDX-License-Identifier: BSD-3-Clause */
-/* defs-gen 2 */
+/* defs-gen 5 */
 /* input sha256 a9a892a647d6a57b2df92f69c6bbdb08055de7deec89f257a352440128d5323d */
 /* RAD1 graphics head registers */
 #ifndef RAD1_GEN_H
@@ -46,7 +47,8 @@
 #define RAD1_RD_PIXEL_CLOCK_C2_OFFSET                0x27u /* established */
 
 /*
- * Pixel clock C, postscale (P) with the enable bit (bit 3). Written 0 first to stop the PLL.
+ * Pixel clock C, postscale (P) with the enable bit (bit 3). Written 0 first to
+ * stop the PLL.
  */
 /* rd_pixel_clock_c3: rw8, space p2dac, reset unknown */
 #define RAD1_RD_PIXEL_CLOCK_C3_OFFSET                0x28u /* established */
@@ -70,7 +72,8 @@
 #define RAD1_RD_MEMORY_CLOCK_2_OFFSET                0x31u /* established */
 
 /*
- * Memory clock, postscale (P) with the enable bit. Written 6 first to stop the PLL.
+ * Memory clock, postscale (P) with the enable bit. Written 6 first to stop the
+ * PLL.
  */
 /* rd_memory_clock_3: rw8, space p2dac, reset unknown */
 #define RAD1_RD_MEMORY_CLOCK_3_OFFSET                0x32u /* established */
@@ -94,7 +97,8 @@
 #define RAD1_RD_SYNC_CONTROL_2V_OFFSET               0x1u /* established */
 
 /*
- * DAC control: blank pedestal at init; the textport blank sets and clears the low-power bit.
+ * DAC control: blank pedestal at init; the textport blank sets and clears the
+ * low-power bit.
  */
 /* rd_dac_control_2v: rw8, space p2vdac, reset unknown */
 #define RAD1_RD_DAC_CONTROL_2V_OFFSET                0x2u /* established */
@@ -112,7 +116,8 @@
 #define RAD1_RD_COLOR_FORMAT_2V_OFFSET               0x4u /* established */
 
 /*
- * Cursor mode: format (64x64), type and enable. The kernel driver turns the cursor on and off through this register.
+ * Cursor mode: format (64x64), type and enable. The kernel driver turns the
+ * cursor on and off through this register.
  */
 /* rd_cursor_mode_2v: rw8, space p2vdac, reset unknown */
 #define RAD1_RD_CURSOR_MODE_2V_OFFSET                0x5u /* established */
@@ -178,7 +183,8 @@
 #define RAD1_RD_DCLK_CONTROL_2V_OFFSET               0x200u /* established */
 
 /*
- * Pixel clock set 2 prescale (N). The mode loader programs sets 2 and 3 alike; the clock select picks set C.
+ * Pixel clock set 2 prescale (N). The mode loader programs sets 2 and 3 alike;
+ * the clock select picks set C.
  */
 /* rd_dclk2_prescale_2v: rw8, space p2vdac, reset unknown */
 #define RAD1_RD_DCLK2_PRESCALE_2V_OFFSET             0x207u /* inferred */
@@ -250,61 +256,75 @@
 #define RAD1_RD_CURSOR_PATTERN_2V_OFFSET             0x400u /* established */
 
 /*
- * Soft reset. Software use: board start-up writes 0 and polls bit 31 until it clears, before programming anything else.
+ * Soft reset. Software use: board start-up writes 0 and polls bit 31 until it
+ * clears, before programming anything else.
  */
 /* reset_status: rw32, space rz, reset unknown */
 #define RAD1_RESET_STATUS_OFFSET                     0x0u /* established */
 
 /*
- * Interrupt enable. Software use: the kernel driver writes 0x83 once at attach, enabling the GP-DMA, sync and bypass-DMA interrupts (bits 0, 1 and 7), and its interrupt handler writes 0 on entry and restores 0x83 on exit. The textport library writes 0.
+ * Interrupt enable. Software use: the kernel driver writes 0x83 once at attach,
+ * enabling the GP-DMA, sync and bypass-DMA interrupts (bits 0, 1 and 7), and
+ * its interrupt handler writes 0 on entry and restores 0x83 on exit. The
+ * textport library writes 0.
  */
 /* int_enable: rw32, space rz, reset unknown */
 #define RAD1_INT_ENABLE_OFFSET                       0x8u /* established */
 #define RAD1_INT_ENABLE_BYPASS_DMA_SHIFT             7 /* established */
 #define RAD1_INT_ENABLE_BYPASS_DMA_MASK              0x1u
-#define RAD1_INT_ENABLE_BYPASS_DMA_INPLACE           (RAD1_INT_ENABLE_BYPASS_DMA_MASK << RAD1_INT_ENABLE_BYPASS_DMA_SHIFT)
+#define RAD1_INT_ENABLE_BYPASS_DMA_INPLACE (RAD1_INT_ENABLE_BYPASS_DMA_MASK << RAD1_INT_ENABLE_BYPASS_DMA_SHIFT)
 #define RAD1_INT_ENABLE_SYNC_SHIFT                   1 /* established */
 #define RAD1_INT_ENABLE_SYNC_MASK                    0x1u
-#define RAD1_INT_ENABLE_SYNC_INPLACE                 (RAD1_INT_ENABLE_SYNC_MASK << RAD1_INT_ENABLE_SYNC_SHIFT)
+#define RAD1_INT_ENABLE_SYNC_INPLACE (RAD1_INT_ENABLE_SYNC_MASK << RAD1_INT_ENABLE_SYNC_SHIFT)
 #define RAD1_INT_ENABLE_DMA_SHIFT                    0 /* established */
 #define RAD1_INT_ENABLE_DMA_MASK                     0x1u
-#define RAD1_INT_ENABLE_DMA_INPLACE                  (RAD1_INT_ENABLE_DMA_MASK << RAD1_INT_ENABLE_DMA_SHIFT)
+#define RAD1_INT_ENABLE_DMA_INPLACE (RAD1_INT_ENABLE_DMA_MASK << RAD1_INT_ENABLE_DMA_SHIFT)
 
 /*
- * Interrupt status, cleared by writing the bits back. Software use: the handler reads it, writes the value back, and wakes one waiter for each of bits 1 (sync), 0 (GP output DMA) and 7 (bypass DMA). No other bit is tested.
+ * Interrupt status, cleared by writing the bits back. Software use: the handler
+ * reads it, writes the value back, and wakes one waiter for each of bits 1
+ * (sync), 0 (GP output DMA) and 7 (bypass DMA). No other bit is tested.
  */
 /* int_flags: rw32, space rz, reset unknown */
 #define RAD1_INT_FLAGS_OFFSET                        0x10u /* established */
 #define RAD1_INT_FLAGS_BYPASS_DMA_SHIFT              7 /* established */
 #define RAD1_INT_FLAGS_BYPASS_DMA_MASK               0x1u
-#define RAD1_INT_FLAGS_BYPASS_DMA_INPLACE            (RAD1_INT_FLAGS_BYPASS_DMA_MASK << RAD1_INT_FLAGS_BYPASS_DMA_SHIFT)
+#define RAD1_INT_FLAGS_BYPASS_DMA_INPLACE (RAD1_INT_FLAGS_BYPASS_DMA_MASK << RAD1_INT_FLAGS_BYPASS_DMA_SHIFT)
 #define RAD1_INT_FLAGS_SYNC_SHIFT                    1 /* established */
 #define RAD1_INT_FLAGS_SYNC_MASK                     0x1u
-#define RAD1_INT_FLAGS_SYNC_INPLACE                  (RAD1_INT_FLAGS_SYNC_MASK << RAD1_INT_FLAGS_SYNC_SHIFT)
+#define RAD1_INT_FLAGS_SYNC_INPLACE (RAD1_INT_FLAGS_SYNC_MASK << RAD1_INT_FLAGS_SYNC_SHIFT)
 #define RAD1_INT_FLAGS_DMA_SHIFT                     0 /* established */
 #define RAD1_INT_FLAGS_DMA_MASK                      0x1u
-#define RAD1_INT_FLAGS_DMA_INPLACE                   (RAD1_INT_FLAGS_DMA_MASK << RAD1_INT_FLAGS_DMA_SHIFT)
+#define RAD1_INT_FLAGS_DMA_INPLACE (RAD1_INT_FLAGS_DMA_MASK << RAD1_INT_FLAGS_DMA_SHIFT)
 
 /*
- * Free entries in the input FIFO. Software use: every batch of GP register writes is preceded by a poll until the value reaches the batch size; the thresholds used are 2, 3, 6, 9, 14, 20, 32, 40 and 100.
+ * Free entries in the input FIFO. Software use: every batch of GP register
+ * writes is preceded by a poll until the value reaches the batch size; the
+ * thresholds used are 2, 3, 6, 9, 14, 20, 32, 40 and 100.
  */
 /* in_fifo_space: r32, space rz, reset unknown */
 #define RAD1_IN_FIFO_SPACE_OFFSET                    0x18u /* established */
 
 /*
- * Words waiting in the output FIFO. Software use: polled until nonzero after a sync or a read-back, and drained to empty after a timeout.
+ * Words waiting in the output FIFO. Software use: polled until nonzero after a
+ * sync or a read-back, and drained to empty after a timeout.
  */
 /* out_fifo_words: r32, space rz, reset unknown */
 #define RAD1_OUT_FIFO_WORDS_OFFSET                   0x20u /* established */
 
 /*
- * Error status. Software use: read before a read-back DMA and written back to clear it, and again after the transfer.
+ * Error status. Software use: read before a read-back DMA and written back to
+ * clear it, and again after the transfer.
  */
 /* error_flags: rw32, space rz, reset unknown */
 #define RAD1_ERROR_FLAGS_OFFSET                      0x38u /* established */
 
 /*
- * Video clock control. Software use: the driver reads it at attach and treats a nonzero value as the console already having initialised the chip, which skips the clock, memory and screen-clear steps; a zero value means a full initialisation. Start-up writes it with clock source 2 and a recovery time derived from the pixel clock.
+ * Video clock control. Software use: the driver reads it at attach and treats a
+ * nonzero value as the console already having initialised the chip, which skips
+ * the clock, memory and screen-clear steps; a zero value means a full
+ * initialisation. Start-up writes it with clock source 2 and a recovery time
+ * derived from the pixel clock.
  */
 /* vclk_ctl: rw32, space rz, reset unknown */
 #define RAD1_VCLK_CTL_OFFSET                         0x40u /* established */
@@ -316,7 +336,9 @@
 #define RAD1_APERTURE_ONE_OFFSET                     0x50u /* established */
 
 /*
- * Aperture two control. Software use: written at init with bit 9 (ROM access) set and nothing else, which is what exposes the board's flash for the settings sector.
+ * Aperture two control. Software use: written at init with bit 9 (ROM access)
+ * set and nothing else, which is what exposes the board's flash for the
+ * settings sector.
  */
 /* aperture_two: rw32, space rz, reset unknown */
 #define RAD1_APERTURE_TWO_OFFSET                     0x58u /* established */
@@ -334,19 +356,22 @@
 #define RAD1_CHIP_CONFIG_OFFSET                      0x70u /* established */
 
 /*
- * Output DMA address: the host (PCI) address a read-back is written to. Software use: set per chunk before the count.
+ * Output DMA address: the host (PCI) address a read-back is written to.
+ * Software use: set per chunk before the count.
  */
 /* out_dma_address: rw32, space rz, reset unknown */
 #define RAD1_OUT_DMA_ADDRESS_OFFSET                  0x80u /* established */
 
 /*
- * Output DMA count in words; writing it starts the transfer. Software use: at most 0xffff words per write.
+ * Output DMA count in words; writing it starts the transfer. Software use: at
+ * most 0xffff words per write.
  */
 /* out_dma_count: rw32, space rz, reset unknown */
 #define RAD1_OUT_DMA_COUNT_OFFSET                    0x88u /* established */
 
 /*
- * Bypass DMA host address. Software use: the source of a host-to-framebuffer transfer.
+ * Bypass DMA host address. Software use: the source of a host-to-framebuffer
+ * transfer.
  */
 /* by_dma_address: rw32, space rz, reset unknown */
 #define RAD1_BY_DMA_ADDRESS_OFFSET                   0xa0u /* established */
@@ -358,7 +383,8 @@
 #define RAD1_BY_DMA_STRIDE_OFFSET                    0xb8u /* established */
 
 /*
- * Bypass DMA destination in local memory, in pixels (or in pixel units of the format).
+ * Bypass DMA destination in local memory, in pixels (or in pixel units of the
+ * format).
  */
 /* by_dma_mem_address: rw32, space rz, reset unknown */
 #define RAD1_BY_DMA_MEM_ADDRESS_OFFSET               0xc0u /* established */
@@ -370,13 +396,16 @@
 #define RAD1_BY_DMA_SIZE_OFFSET                      0xc8u /* established */
 
 /*
- * Bypass DMA byte mask. Software use: always written 0x000f000f (all lanes at both edges).
+ * Bypass DMA byte mask. Software use: always written 0x000f000f (all lanes at
+ * both edges).
  */
 /* by_dma_byte_mask: rw32, space rz, reset unknown */
 #define RAD1_BY_DMA_BYTE_MASK_OFFSET                 0xd0u /* established */
 
 /*
- * Bypass DMA control; the write starts the transfer. Software use: implicit mode, no patching, 32-, 16- or 8-bit source format, the pixel-partial-product fields of the current screen width, and GP restart.
+ * Bypass DMA control; the write starts the transfer. Software use: implicit
+ * mode, no patching, 32-, 16- or 8-bit source format, the pixel-partial-product
+ * fields of the current screen width, and GP restart.
  */
 /* by_dma_control: rw32, space rz, reset unknown */
 #define RAD1_BY_DMA_CONTROL_OFFSET                   0xd8u /* established */
@@ -388,25 +417,31 @@
 #define RAD1_MEM_CONTROL_OFFSET                      0x1040u /* established */
 
 /*
- * Memory boot address (the SGRAM mode word). Software use: 0x20 for the 104c:3d07 chip and 0x30 for the 3d3d:0009 chip, written after the memory type.
+ * Memory boot address (the SGRAM mode word). Software use: 0x20 for the
+ * 104c:3d07 chip and 0x30 for the 3d3d:0009 chip, written after the memory
+ * type.
  */
 /* boot_address: rw32, space rz, reset unknown */
 #define RAD1_BOOT_ADDRESS_OFFSET                     0x1080u /* established */
 
 /*
- * Memory timing. Software use: 0xe6002021 for the 104c:3d07 chip and 0xe6012021 for the 3d3d:0009 chip, both with four banks.
+ * Memory timing. Software use: 0xe6002021 for the 104c:3d07 chip and 0xe6012021
+ * for the 3d3d:0009 chip, both with four banks.
  */
 /* mem_config: rw32, space rz, reset unknown */
 #define RAD1_MEM_CONFIG_OFFSET                       0x10c0u /* established */
 
 /*
- * Plane write mask for bypass (host and DMA) writes. Software use: 0x00ffffff at init; the mask ioctl, rectangle writes and the screen clear change it and restore it.
+ * Plane write mask for bypass (host and DMA) writes. Software use: 0x00ffffff
+ * at init; the mask ioctl, rectangle writes and the screen clear change it and
+ * restore it.
  */
 /* bypass_write_mask: rw32, space rz, reset unknown */
 #define RAD1_BYPASS_WRITE_MASK_OFFSET                0x1100u /* established */
 
 /*
- * Output FIFO read port. Software use: read to drain sync tags and read-back words.
+ * Output FIFO read port. Software use: read to drain sync tags and read-back
+ * words.
  */
 /* out_fifo: r32, space rz, reset unknown */
 #define RAD1_OUT_FIFO_OFFSET                         0x2000u /* established */
@@ -418,7 +453,8 @@
 #define RAD1_SCREEN_BASE_OFFSET                      0x3000u /* established */
 
 /*
- * Screen stride in 64-bit units: 640 for the two 1280-wide modes and 512 for 1024 wide.
+ * Screen stride in 64-bit units: 640 for the two 1280-wide modes and 512 for
+ * 1024 wide.
  */
 /* screen_stride: rw32, space rz, reset unknown */
 #define RAD1_SCREEN_STRIDE_OFFSET                    0x3008u /* established */
@@ -478,13 +514,15 @@
 #define RAD1_VS_END_OFFSET                           0x3050u /* established */
 
 /*
- * Video control. Software use: bit 0 enables refresh; the mode loader also sets blank, 64-bit data and active-high sync fields, then turns refresh off and on around the mode change.
+ * Video control. Software use: bit 0 enables refresh; the mode loader also sets
+ * blank, 64-bit data and active-high sync fields, then turns refresh off and on
+ * around the mode change.
  */
 /* video_control: rw32, space rz, reset unknown */
 #define RAD1_VIDEO_CONTROL_OFFSET                    0x3058u /* established */
 #define RAD1_VIDEO_CONTROL_ENABLE_SHIFT              0 /* established */
 #define RAD1_VIDEO_CONTROL_ENABLE_MASK               0x1u
-#define RAD1_VIDEO_CONTROL_ENABLE_INPLACE            (RAD1_VIDEO_CONTROL_ENABLE_MASK << RAD1_VIDEO_CONTROL_ENABLE_SHIFT)
+#define RAD1_VIDEO_CONTROL_ENABLE_INPLACE (RAD1_VIDEO_CONTROL_ENABLE_MASK << RAD1_VIDEO_CONTROL_ENABLE_SHIFT)
 
 /*
  * Video FIFO control. Software use: written 0x0b07.
@@ -499,7 +537,9 @@
 #define RAD1_SCREEN_BASE_RIGHT_OFFSET                0x3080u /* established */
 
 /*
- * Palette write address; also the index port of the Permedia 2 indexed registers. Software use: the palette load writes 0 here, then red, green and blue in turn to the data port for each of 256 entries.
+ * Palette write address; also the index port of the Permedia 2 indexed
+ * registers. Software use: the palette load writes 0 here, then red, green and
+ * blue in turn to the data port for each of 256 entries.
  */
 /* rd_palette_write_address: rw32, space rz, reset unknown */
 #define RAD1_RD_PALETTE_WRITE_ADDRESS_OFFSET         0x4000u /* established */
@@ -523,7 +563,8 @@
 #define RAD1_RD_PALETTE_READ_ADDRESS_OFFSET          0x4018u /* established */
 
 /*
- * SVGA control (name ours). Software use: written 0x40 before the mode is set, to turn the legacy VGA core off.
+ * SVGA control (name ours). Software use: written 0x40 before the mode is set,
+ * to turn the legacy VGA core off.
  */
 /* vga_control: rw32, space rz, reset unknown */
 #define RAD1_VGA_CONTROL_OFFSET                      0x63c4u /* inferred */
@@ -541,7 +582,8 @@
 #define RAD1_D_X_DOM_OFFSET                          0x8008u /* established */
 
 /*
- * Start X of the subordinate edge, 16.16 signed; the screen clear sets it to the width.
+ * Start X of the subordinate edge, 16.16 signed; the screen clear sets it to
+ * the width.
  */
 /* start_x_sub: rw32, space rz, reset unknown */
 #define RAD1_START_X_SUB_OFFSET                      0x8010u /* established */
@@ -571,13 +613,16 @@
 #define RAD1_COUNT_OFFSET                            0x8030u /* established */
 
 /*
- * Render command; the write starts the operation. Software use: primitive in bits 7 to 6 (trapezoid, point, rectangle), fast fill bit 3, texture enable bit 13, increase X bit 21 and increase Y bit 22 are the bits used.
+ * Render command; the write starts the operation. Software use: primitive in
+ * bits 7 to 6 (trapezoid, point, rectangle), fast fill bit 3, texture enable
+ * bit 13, increase X bit 21 and increase Y bit 22 are the bits used.
  */
 /* render: rw32, space rz, reset unknown */
 #define RAD1_RENDER_OFFSET                           0x8038u /* established */
 
 /*
- * Wait for completion; written 0 after a render that the driver must see finished.
+ * Wait for completion; written 0 after a render that the driver must see
+ * finished.
  */
 /* wait_for_completion: rw32, space rz, reset unknown */
 #define RAD1_WAIT_FOR_COMPLETION_OFFSET              0x8088u /* established */
@@ -631,7 +676,8 @@
 #define RAD1_WINDOW_ORIGIN_OFFSET                    0x81c8u /* established */
 
 /*
- * Texture address mode. Written 1 (enable) for the format-converting copy and 0 otherwise.
+ * Texture address mode. Written 1 (enable) for the format-converting copy and 0
+ * otherwise.
  */
 /* texture_address_mode: rw32, space rz, reset unknown */
 #define RAD1_TEXTURE_ADDRESS_MODE_OFFSET             0x8380u /* established */
@@ -685,13 +731,15 @@
 #define RAD1_TEXEL_LUT_DATA_OFFSET                   0x84c8u /* established */
 
 /*
- * Texel look-up table address in local memory; set to 256 words below the end of the 8 MiB memory.
+ * Texel look-up table address in local memory; set to 256 words below the end
+ * of the 8 MiB memory.
  */
 /* texel_lut_address: rw32, space rz, reset unknown */
 #define RAD1_TEXEL_LUT_ADDRESS_OFFSET                0x84d0u /* established */
 
 /*
- * Texture base address: where the format-converting copy reads its source, in local memory.
+ * Texture base address: where the format-converting copy reads its source, in
+ * local memory.
  */
 /* texture_base_address: rw32, space rz, reset unknown */
 #define RAD1_TEXTURE_BASE_ADDRESS_OFFSET             0x8580u /* established */
@@ -799,13 +847,15 @@
 #define RAD1_A_START_OFFSET                          0x87c8u /* established */
 
 /*
- * Colour DDA mode; enabled with Gouraud shading only for the start-up screen fill.
+ * Colour DDA mode; enabled with Gouraud shading only for the start-up screen
+ * fill.
  */
 /* color_dda_mode: rw32, space rz, reset unknown */
 #define RAD1_COLOR_DDA_MODE_OFFSET                   0x87e0u /* established */
 
 /*
- * Alpha blend mode. Written 0 at init and set to the format operation for a read-back.
+ * Alpha blend mode. Written 0 at init and set to the format operation for a
+ * read-back.
  */
 /* alpha_blend_mode: rw32, space rz, reset unknown */
 #define RAD1_ALPHA_BLEND_MODE_OFFSET                 0x8810u /* established */
@@ -817,13 +867,15 @@
 #define RAD1_DITHER_MODE_OFFSET                      0x8818u /* established */
 
 /*
- * Framebuffer software write mask. Written all ones at init; the rectangle fill and copy paths put the caller's mask here.
+ * Framebuffer software write mask. Written all ones at init; the rectangle fill
+ * and copy paths put the caller's mask here.
  */
 /* fb_software_write_mask: rw32, space rz, reset unknown */
 #define RAD1_FB_SOFTWARE_WRITE_MASK_OFFSET           0x8820u /* established */
 
 /*
- * Logical operation mode: enable, operation, and the constant-write-data bit that makes fills use the write-data register. Software use.
+ * Logical operation mode: enable, operation, and the constant-write-data bit
+ * that makes fills use the write-data register. Software use.
  */
 /* logical_op_mode: rw32, space rz, reset unknown */
 #define RAD1_LOGICAL_OP_MODE_OFFSET                  0x8828u /* established */
@@ -877,7 +929,8 @@
 #define RAD1_DEPTH_MODE_OFFSET                       0x89a0u /* established */
 
 /*
- * Framebuffer read mode: source and destination read enables, packed data, relative offset and the screen-width partial products.
+ * Framebuffer read mode: source and destination read enables, packed data,
+ * relative offset and the screen-width partial products.
  */
 /* fb_read_mode: rw32, space rz, reset unknown */
 #define RAD1_FB_READ_MODE_OFFSET                     0x8a80u /* established */
@@ -895,13 +948,15 @@
 #define RAD1_FB_WINDOW_BASE_OFFSET                   0x8ab0u /* established */
 
 /*
- * Framebuffer write mode: write enable, and the upload-to-host bit for a read-back.
+ * Framebuffer write mode: write enable, and the upload-to-host bit for a
+ * read-back.
  */
 /* fb_write_mode: rw32, space rz, reset unknown */
 #define RAD1_FB_WRITE_MODE_OFFSET                    0x8ab8u /* established */
 
 /*
- * Framebuffer hardware write mask. Written all ones at init and 0x00ffffff afterwards.
+ * Framebuffer hardware write mask. Written all ones at init and 0x00ffffff
+ * afterwards.
  */
 /* fb_hard_write_mask: rw32, space rz, reset unknown */
 #define RAD1_FB_HARD_WRITE_MASK_OFFSET               0x8ac0u /* established */
@@ -919,7 +974,8 @@
 #define RAD1_FB_READ_PIXEL_OFFSET                    0x8ad0u /* established */
 
 /*
- * Filter mode: which output tags reach the host. Synchronisation data for a sync, colour data for a read-back.
+ * Filter mode: which output tags reach the host. Synchronisation data for a
+ * sync, colour data for a read-back.
  */
 /* filter_mode: rw32, space rz, reset unknown */
 #define RAD1_FILTER_MODE_OFFSET                      0x8c00u /* established */
@@ -931,7 +987,8 @@
 #define RAD1_STATISTIC_MODE_OFFSET                   0x8c08u /* established */
 
 /*
- * Sync: writing a tag with bit 31 set raises the sync interrupt when the pipeline reaches it, and the tag appears in the output FIFO.
+ * Sync: writing a tag with bit 31 set raises the sync interrupt when the
+ * pipeline reaches it, and the tag appears in the output FIFO.
  */
 /* sync: rw32, space rz, reset unknown */
 #define RAD1_SYNC_OFFSET                             0x8c40u /* established */
@@ -943,7 +1000,8 @@
 #define RAD1_FB_SOURCE_BASE_OFFSET                   0x8d80u /* established */
 
 /*
- * Framebuffer source delta: the Y and X offset of a screen-to-screen copy's source, negated.
+ * Framebuffer source delta: the Y and X offset of a screen-to-screen copy's
+ * source, negated.
  */
 /* fb_source_delta: rw32, space rz, reset unknown */
 #define RAD1_FB_SOURCE_DELTA_OFFSET                  0x8d88u /* established */
@@ -973,7 +1031,8 @@
 #define RAD1_RD_CURSOR_COLOR_DATA_OFFSET             0x4028u /* established */
 
 /*
- * Data port of the indexed registers, selected through the palette write address. Software use: read to poll the PLL lock bits.
+ * Data port of the indexed registers, selected through the palette write
+ * address. Software use: read to poll the PLL lock bits.
  */
 /* rd_indexed_data: rw32, space rz_p2, reset unknown */
 #define RAD1_RD_INDEXED_DATA_OFFSET                  0x4050u /* established */
@@ -1009,7 +1068,8 @@
 #define RAD1_RD_CURSOR_Y_HIGH_OFFSET                 0x4078u /* established */
 
 /*
- * Index, low byte. Software use: written before each access to an indexed register.
+ * Index, low byte. Software use: written before each access to an indexed
+ * register.
  */
 /* rd_index_low_2v: rw32, space rz_p2v, reset unknown */
 #define RAD1_RD_INDEX_LOW_2V_OFFSET                  0x4020u /* established */
@@ -1021,7 +1081,8 @@
 #define RAD1_RD_INDEX_HIGH_2V_OFFSET                 0x4028u /* established */
 
 /*
- * Indexed data port. Software use: after a cursor palette or pattern index is set, consecutive stores fill the table, so the index auto-increments.
+ * Indexed data port. Software use: after a cursor palette or pattern index is
+ * set, consecutive stores fill the table, so the index auto-increments.
  */
 /* rd_indexed_data_2v: rw32, space rz_p2v, reset unknown */
 #define RAD1_RD_INDEXED_DATA_2V_OFFSET               0x4030u /* established */

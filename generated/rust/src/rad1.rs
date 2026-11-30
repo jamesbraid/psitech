@@ -1,9 +1,11 @@
-// generated from devices/rad1/registers.toml by defs-gen - do not edit, change the source
+// @generated from devices/rad1/registers.toml by defs-gen - do not edit, change the source
 // SPDX-License-Identifier: BSD-3-Clause
-// defs-gen 2
+// defs-gen 5
 // input sha256 a9a892a647d6a57b2df92f69c6bbdb08055de7deec89f257a352440128d5323d
 // RAD1 graphics head registers
 #![allow(dead_code)]
+#![allow(clippy::doc_markdown)]
+#![cfg_attr(rustfmt, rustfmt_skip)]
 
 /// Cursor control: 64x64 size and the cursor mode. Software use. (established)
 pub mod rd_cursor_control {
