@@ -55,21 +55,30 @@ jobs:
         if: github.event_name == 'push' && github.ref_name == github.event.repository.default_branch
         run: |
           set -eu
-          python3 retools/tools/inventory.py status
-          # status writes only these; anything else dirty is not ours to commit
-          other=$(git status --porcelain | cut -c4- | grep -Ev '^(generated/inventory/|README\.md$|COVERAGE\.md$)' || true)
-          if [ -n "$other" ]; then echo "status left other files changed:"; echo "$other"; exit 1; fi
-          if [ -z "$(git status --porcelain)" ]; then echo "status is current"; exit 0; fi
+          branch="${{ github.ref_name }}"
           git config user.name 're-inventory bot'
           git config user.email 're-inventory-bot@loreland.org'
-          git add -A -- generated/inventory README.md COVERAGE.md
-          git commit -q -m 'generated/inventory: regenerate the status' \
-            -m "Written by the re-inventory workflow for ${{ github.sha }}."
-          branch="${{ github.ref_name }}"
+          regenerate() {
+            python3 retools/tools/inventory.py status
+            # status writes only these; anything else dirty is not ours to commit
+            other=$(git status --porcelain | cut -c4- | grep -Ev '^(generated/inventory/|README\.md$|COVERAGE\.md$)' || true)
+            if [ -n "$other" ]; then echo "status left other files changed:"; echo "$other"; exit 1; fi
+            git add -A -- generated/inventory README.md COVERAGE.md
+            changed=no
+            if ! git diff --cached --quiet; then
+              git commit -q -m 'generated/inventory: regenerate the status' \
+                -m "Written by the re-inventory workflow for $(git rev-parse HEAD)."
+              changed=yes
+            fi
+          }
+          regenerate
+          if [ $changed = no ]; then echo "status is current"; exit 0; fi
           if ! git push -q origin "HEAD:refs/heads/$branch"; then
-            # main moved during the job: replay the one commit on the new tip and try once more
+            # the branch moved during the job: regenerate on the new tip and push once more
             git fetch -q --depth=1 origin "$branch"
-            git rebase -q --onto FETCH_HEAD HEAD~1 HEAD || { git rebase --abort; echo "rebase failed, the newer push regenerates its own status"; exit 1; }
+            git reset -q --hard FETCH_HEAD
+            regenerate
+            if [ $changed = no ]; then echo "status is current"; exit 0; fi
             git push -q origin "HEAD:refs/heads/$branch"
           fi
 
