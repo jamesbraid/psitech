@@ -63,3 +63,5 @@ Inferred from the above.
 - The kernel's early console does not touch the board at all until the driver attaches.
 
 - `rad1pcihalt` is named here only; no entry reads it yet.
+
+- `rad1pciattach` is named here only; no entry reads it yet.
