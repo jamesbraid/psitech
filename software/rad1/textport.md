@@ -61,3 +61,5 @@ Inferred from the above.
 
 - A PROM console needs: the Permedia 2V identity with the PsiTech subsystem pair, 128 KiB of registers and 64 KiB of readable and writable flash, a reset bit that clears, FIFO space that reads at least 100, and the render path for rectangles and points under a constant colour. It does not need DMA, interrupts or the framebuffer window.
 - The kernel's early console does not touch the board at all until the driver attaches.
+
+- `rad1pcihalt` is named here only; no entry reads it yet.
