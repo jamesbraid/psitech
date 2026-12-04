@@ -133,3 +133,5 @@ Reading is the same byte-by-byte copy with the same index swizzle.
 ## Review note
 
 Independent review, 2026-11-21 (not the author). Not re-read in this review: the attach routine, the configuration reads and the 6.5.4 comparison. The mode-word handling in the init object (limit and bit fields) was re-read and agrees with [../../devices/rad1/modes.md](../../devices/rad1/modes.md).
+
+- `rad1pcidetach` is named here only; no entry reads it yet.
