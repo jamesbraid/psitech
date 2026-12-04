@@ -1,5 +1,7 @@
+{"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":1,"section":"What it implies for a board model","state":"To do"}
 {"doc":"software/firmware/rad4-option-rom.md#command-0-initialisation","grade":"named-only","row":23,"section":"Command 0: initialisation","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":30,"section":"Hand-over to the kernel","state":"To do"}
+{"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":46,"section":"What it implies for a board model","state":"To do"}
 {"doc":"software/firmware/rad4-option-rom.md#command-0-initialisation","grade":"named-only","row":68,"section":"Command 0: initialisation","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":75,"section":"Hand-over to the kernel","state":"To do"}
 {"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":94,"section":"`rad4_prog`: the programming tool","state":"To do"}
