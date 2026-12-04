@@ -468,10 +468,10 @@
       "done": 1,
       "grades": {
         "located": 0,
-        "named-only": 171,
+        "named-only": 172,
         "no-software-dependency": 0,
         "understood": 1,
-        "undocumented": 5923
+        "undocumented": 5996
       },
       "multi_unit": 0,
       "out_of_scope": 0,
@@ -481,11 +481,11 @@
       "pct_mentioned": "2.8",
       "pct_partial_or_done": "0.0",
       "reused": 0,
-      "rows": 6095,
+      "rows": 6169,
       "shared_address": 0,
       "table": "functions",
       "templated": 0,
-      "to_do": 6094,
+      "to_do": 6168,
       "understood_distinct": 1,
       "understood_with_open": 0
     },
