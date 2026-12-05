@@ -1,10 +1,10 @@
 {
-  "elf_images": 19,
+  "elf_images": 21,
   "families": {},
   "images": 23,
-  "key": "4416a45625c49dad3f4d6f62c125ce4be23579cdb9ade3b9e444812a87ce9f21",
+  "key": "695f147cfdefb27d30c92cdb4b97c68ea25aea7f0a91510b61bee13d7cbbfb95",
   "parts": {
-    "config": "62ddeaf75e2ba6381b16b5176759704948ee84d69bc3242130ee221ad6fea8db",
+    "config": "dbc9a4382b01d164ccff21076c6dc7761d6b5ed573946f782e43a96ba19ab583",
     "families": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "inputs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "manifest": "1b7d606027d259b6114582371b23af5b4d2180b08714e73da5da87c8516677f2",
@@ -16,7 +16,7 @@
   "root_files": 15,
   "rows": {
     "binaries": 23,
-    "functions": 6181,
+    "functions": 8894,
     "ioctls": 30,
     "mmio": 0,
     "spec-registers": 0,
@@ -26,9 +26,9 @@
   "schema": 1,
   "scope_report": [],
   "sha256": {
-    "binaries.jsonl": "ac960b38a0ed20689155248b35732aacb5e41f7c61505313de322698641ced7a",
+    "binaries.jsonl": "aac1480e01f3d1aefe6104e2bc0e8a44a5111c4ea1a6b612d37ef03527e60aff",
     "families-check.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "functions.jsonl": "6a6975f2d761f096e095ac5eb5bf8fc28e1bd8f213e246b9de33639493d0253f",
+    "functions.jsonl": "43fc5f5ae87bc940834407a7bf0b17d47a7c570b3785654cb228e570064b25c2",
     "ioctls.jsonl": "ca6948966272e1c73b1b8440e13de7d7cc0b762e6c8771e6aa7259e17eca7992",
     "mmio.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "spec-registers.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
