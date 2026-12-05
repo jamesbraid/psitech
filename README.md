@@ -14,15 +14,15 @@ Done is a role written, graded and cited; Partial is located but not yet explain
 
 | Table | Rows | To do | Partial | Done | % Done | Copies |
 |---|---:|---:|---:|---:|---:|---:|
-| binaries | 23 | 22 | 0 | 1 | 4.3 | - |
-| functions | 8882 | 8881 | 0 | 1 | 0.0 | 8894 (1) |
+| binaries | 23 | 23 | 0 | 0 | 0.0 | - |
+| functions | 6169 | 6168 | 0 | 1 | 0.0 | 6181 (1) |
 | mmio | 0 | 0 | 0 | 0 | 0.0 | - |
 | tokens | 0 | 0 | 0 | 0 | 0.0 | - |
 | ioctls | 30 | 30 | 0 | 0 | 0.0 | - |
 | ucode | 0 | 0 | 0 | 0 | 0.0 | - |
 | spec-registers | 0 | 0 | 0 | 0 | 0.0 | - |
 
-Checklist key `695f147cfdef` (23 files in scope); cross-workspace check: crime c7dde701b41d, kona 4f7b988ce39e.
+Checklist key `4416a45625c4` (23 files in scope); cross-workspace check: crime c7dde701b41d, kona 4f7b988ce39e.
 <!-- re-status:end -->
 
 No manual for the board's registers was ever published. What is here comes from reading that software, the

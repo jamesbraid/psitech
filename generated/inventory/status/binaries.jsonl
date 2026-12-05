@@ -1,4 +1,4 @@
-{"doc":"software/rad4/proms-and-kernel.md#1-which-firmware-images-know-the-rad4","grade":"understood","row":0,"section":"1. Which firmware images know the RAD4","state":"Done"}
+{"doc":"software/rad1/package.md#files-read","grade":"named-only","row":0,"section":"Files read","state":"To do"}
 {"doc":"devices/rad4/README.md#sources","grade":"named-only","row":11,"section":"Sources","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#rad4-x-server-paths-window-ids-colormaps-and-the-buffered-and-multi-head-arrangements","grade":"named-only","row":12,"section":"rad4: X server paths, window IDs, colormaps and the buffered and multi-head arrangements","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#server-and-tools","grade":"named-only","row":14,"section":"Server and tools","state":"To do"}

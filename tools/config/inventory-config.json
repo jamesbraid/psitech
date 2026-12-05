@@ -74,26 +74,13 @@
       ]
     },
     {
-      "group": "prom-io6",
-      "role": "board-firmware",
-      "arch": "mips",
-      "layout": "sgi-prom",
-      "segments": ["io6prom"],
-      "paths": ["firmware/io6prom.img"]
-    },
-    {
-      "group": "prom-ip27",
-      "role": "board-firmware",
-      "arch": "mips",
-      "layout": "sgi-prom",
-      "paths": ["rad4x-1.3k/var/rad4/ip27prom.img"]
-    },
-    {
       "group": "firmware",
       "role": "board-firmware",
       "paths": [
         "rad4x-1.3k/var/rad4/rad4_rom",
-        "rad4x-1.3k/var/rad4/36500202"
+        "rad4x-1.3k/var/rad4/36500202",
+        "rad4x-1.3k/var/rad4/ip27prom.img",
+        "firmware/io6prom.img"
       ]
     }
   ],

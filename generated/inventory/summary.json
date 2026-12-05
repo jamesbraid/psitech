@@ -1,31 +1,6 @@
 {
-  "checklist_key": "695f147cfdefb27d30c92cdb4b97c68ea25aea7f0a91510b61bee13d7cbbfb95",
+  "checklist_key": "4416a45625c49dad3f4d6f62c125ce4be23579cdb9ade3b9e444812a87ce9f21",
   "functions_in": [
-    {
-      "address_unknown": 0,
-      "done": 0,
-      "grades": {
-        "located": 0,
-        "named-only": 0,
-        "no-software-dependency": 0,
-        "understood": 0,
-        "undocumented": 1660
-      },
-      "multi_unit": 0,
-      "out_of_scope": 0,
-      "partial": 0,
-      "pct_done": "0.0",
-      "pct_mentioned": "0.0",
-      "pct_partial_or_done": "0.0",
-      "reused": 0,
-      "rows": 1660,
-      "shared_address": 0,
-      "table": "functions in firmware/io6prom.img(io6prom)",
-      "templated": 0,
-      "to_do": 1660,
-      "understood_distinct": 0,
-      "understood_with_open": 0
-    },
     {
       "address_unknown": 0,
       "done": 0,
@@ -306,31 +281,6 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 0,
-        "no-software-dependency": 0,
-        "understood": 0,
-        "undocumented": 1053
-      },
-      "multi_unit": 0,
-      "out_of_scope": 0,
-      "partial": 0,
-      "pct_done": "0.0",
-      "pct_mentioned": "0.0",
-      "pct_partial_or_done": "0.0",
-      "reused": 0,
-      "rows": 1053,
-      "shared_address": 0,
-      "table": "functions in rad4x-1.3k/var/rad4/ip27prom.img(ip27prom)",
-      "templated": 0,
-      "to_do": 1053,
-      "understood_distinct": 0,
-      "understood_with_open": 0
-    },
-    {
-      "address_unknown": 0,
-      "done": 0,
-      "grades": {
-        "located": 0,
         "named-only": 1,
         "no-software-dependency": 0,
         "understood": 0,
@@ -490,30 +440,30 @@
   "schema": 1,
   "tables": [
     {
-      "done": 1,
+      "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 11,
+        "named-only": 12,
         "no-software-dependency": 0,
-        "understood": 1,
+        "understood": 0,
         "undocumented": 11
       },
       "out_of_scope": 0,
       "partial": 0,
-      "pct_done": "4.3",
+      "pct_done": "0.0",
       "pct_mentioned": "52.2",
-      "pct_partial_or_done": "4.3",
+      "pct_partial_or_done": "0.0",
       "reused": 0,
       "rows": 23,
       "table": "binaries",
       "templated": 0,
-      "to_do": 22,
-      "understood_distinct": 1,
-      "understood_with_open": 1
+      "to_do": 23,
+      "understood_distinct": 0,
+      "understood_with_open": 0
     },
     {
       "address_unknown": 0,
-      "copies": 8894,
+      "copies": 6181,
       "copies_done": 1,
       "done": 1,
       "grades": {
@@ -521,21 +471,21 @@
         "named-only": 172,
         "no-software-dependency": 0,
         "understood": 1,
-        "undocumented": 8709
+        "undocumented": 5996
       },
       "multi_unit": 0,
       "out_of_scope": 0,
       "partial": 0,
       "pct_done": "0.0",
       "pct_done_copies": "0.0",
-      "pct_mentioned": "1.9",
+      "pct_mentioned": "2.8",
       "pct_partial_or_done": "0.0",
       "reused": 0,
-      "rows": 8882,
+      "rows": 6169,
       "shared_address": 0,
       "table": "functions",
       "templated": 0,
-      "to_do": 8881,
+      "to_do": 6168,
       "understood_distinct": 1,
       "understood_with_open": 0
     },
@@ -546,18 +496,18 @@
         "named-only": 118,
         "no-software-dependency": 0,
         "understood": 1,
-        "undocumented": 8318
+        "undocumented": 5605
       },
       "out_of_scope": 0,
       "partial": 0,
       "pct_done": "0.0",
-      "pct_mentioned": "1.4",
+      "pct_mentioned": "2.1",
       "pct_partial_or_done": "0.0",
       "reused": 0,
-      "rows": 8437,
+      "rows": 5724,
       "table": "functions (distinct names)",
       "templated": 0,
-      "to_do": 8436,
+      "to_do": 5723,
       "understood_distinct": 1,
       "understood_with_open": 0
     },

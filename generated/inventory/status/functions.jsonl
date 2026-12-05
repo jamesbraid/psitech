@@ -1,173 +1,173 @@
-{"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":1661,"section":"What it implies for a board model","state":"To do"}
-{"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":1662,"section":"What it implies for a board model","state":"To do"}
-{"doc":"software/rad1/kernel-driver.md#review-note","grade":"named-only","row":1663,"section":"Review note","state":"To do"}
-{"doc":"software/firmware/rad4-option-rom.md#command-0-initialisation","grade":"named-only","row":1683,"section":"Command 0: initialisation","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":1690,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":1706,"section":"What it implies for a board model","state":"To do"}
-{"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":1707,"section":"What it implies for a board model","state":"To do"}
-{"doc":"software/rad1/kernel-driver.md#review-note","grade":"named-only","row":1708,"section":"Review note","state":"To do"}
-{"doc":"software/firmware/rad4-option-rom.md#command-0-initialisation","grade":"named-only","row":1728,"section":"Command 0: initialisation","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":1735,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":1754,"section":"`rad4_prog`: the programming tool","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":1756,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":1757,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":1758,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":1759,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":1760,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":1761,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":1762,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":1763,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1773,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":1774,"section":"BAR2: framebuffer and board registers","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1775,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1778,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1779,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1780,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1781,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1782,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":1784,"section":"BAR2: framebuffer and board registers","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1791,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#43-the-overlay-visual-and-what-is-undecided","grade":"named-only","row":1799,"section":"4.3 The overlay visual and what is undecided","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#41-visual-set","grade":"named-only","row":1800,"section":"4.1 Visual set","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1801,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":1804,"section":"6. Start-up and the scripts","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":1805,"section":"6. Start-up and the scripts","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":1806,"section":"6. Start-up and the scripts","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1809,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#5-cursor-blanking-and-the-refresh-daemon","grade":"named-only","row":1810,"section":"5. Cursor, blanking and the refresh daemon","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#5-cursor-blanking-and-the-refresh-daemon","grade":"named-only","row":1811,"section":"5. Cursor, blanking and the refresh daemon","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":1814,"section":"7. Keyboard and pointer devices","state":"To do"}
-{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":1815,"section":"BAR2: framebuffer and board registers","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#81-unbuffered-several-boards-in-one-server--nr-2-or--nr-3","grade":"named-only","row":1816,"section":"8.1 Unbuffered, several boards in one server (`-nr 2` or `-nr 3`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1817,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":1818,"section":"7. Keyboard and pointer devices","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":1826,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1830,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1833,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#plane-mask-use","grade":"named-only","row":1835,"section":"Plane mask use","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":1836,"section":"3.3 Window ID bytes (established)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1837,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"devices/rad4/README.md#identity","grade":"named-only","row":1838,"section":"Identity","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":1839,"section":"3.3 Window ID bytes (established)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1840,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#23-the-shadow-framebuffer","grade":"named-only","row":1865,"section":"2.3 The shadow framebuffer","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1885,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1888,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":1902,"section":"Overlay drawing","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1909,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1919,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":1929,"section":"Overlay drawing","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1944,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1959,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":2142,"section":"BAR2: framebuffer and board registers","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":2143,"section":"7. Keyboard and pointer devices","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":2289,"section":"Rectangle fill and copy, read in full","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":2290,"section":"Rectangle fill and copy, read in full","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#42-choosing-the-default-visual","grade":"named-only","row":2346,"section":"4.2 Choosing the default visual","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":2350,"section":"`rad4_prog`: the programming tool","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":2369,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":2383,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":2385,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":2405,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2901,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#43-the-overlay-visual-and-what-is-undecided","grade":"named-only","row":2903,"section":"4.3 The overlay visual and what is undecided","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#41-visual-set","grade":"named-only","row":2904,"section":"4.1 Visual set","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2905,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":2907,"section":"6. Start-up and the scripts","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":2908,"section":"6. Start-up and the scripts","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":2909,"section":"6. Start-up and the scripts","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2912,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#5-cursor-blanking-and-the-refresh-daemon","grade":"named-only","row":2913,"section":"5. Cursor, blanking and the refresh daemon","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#5-cursor-blanking-and-the-refresh-daemon","grade":"named-only","row":2914,"section":"5. Cursor, blanking and the refresh daemon","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":2917,"section":"7. Keyboard and pointer devices","state":"To do"}
-{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":2918,"section":"BAR2: framebuffer and board registers","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#81-unbuffered-several-boards-in-one-server--nr-2-or--nr-3","grade":"named-only","row":2919,"section":"8.1 Unbuffered, several boards in one server (`-nr 2` or `-nr 3`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2920,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":2921,"section":"7. Keyboard and pointer devices","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":2927,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":2928,"section":"BAR2: framebuffer and board registers","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2929,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2932,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2933,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2934,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2935,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2936,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":2938,"section":"BAR2: framebuffer and board registers","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":2939,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2942,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2943,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#plane-mask-use","grade":"named-only","row":2945,"section":"Plane mask use","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":2946,"section":"3.3 Window ID bytes (established)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2947,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":2948,"section":"3.3 Window ID bytes (established)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2949,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":2957,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#23-the-shadow-framebuffer","grade":"named-only","row":3124,"section":"2.3 The shadow framebuffer","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":3144,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":3147,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":3161,"section":"Overlay drawing","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":3168,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":3178,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":3186,"section":"Overlay drawing","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":3200,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":3211,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":3381,"section":"BAR2: framebuffer and board registers","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":3382,"section":"7. Keyboard and pointer devices","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#43-the-overlay-visual-and-what-is-undecided","grade":"named-only","row":5571,"section":"4.3 The overlay visual and what is undecided","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#42-choosing-the-default-visual","grade":"named-only","row":7654,"section":"4.2 Choosing the default visual","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":8714,"section":"`rad4_prog`: the programming tool","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":8718,"section":"`rad4_prog`: the programming tool","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":8723,"section":"`rad4_prog`: the programming tool","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":8725,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":8730,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":8743,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":8744,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":8745,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":8746,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":8747,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":8748,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#interrupt-handler","grade":"understood","row":8758,"section":"Interrupt handler","state":"Done"}
-{"doc":"software/rad4/kernel-driver.md#registration-and-probe","grade":"named-only","row":8760,"section":"Registration and probe","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#registration-and-probe","grade":"named-only","row":8762,"section":"Registration and probe","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#mapping-read-and-write","grade":"named-only","row":8768,"section":"Mapping, read and write","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":8772,"section":"Terminal (`ttyrdN`)","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#dma","grade":"named-only","row":8778,"section":"DMA","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#dma","grade":"named-only","row":8779,"section":"DMA","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":8780,"section":"Rectangle fill and copy, read in full","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#attach-sequence-in-order","grade":"named-only","row":8788,"section":"Attach sequence, in order","state":"To do"}
-{"doc":"devices/rad4/modes.md#review-note","grade":"named-only","row":8789,"section":"Review note","state":"To do"}
-{"doc":"devices/rad4/modes.md#timing-words","grade":"named-only","row":8790,"section":"Timing words","state":"To do"}
-{"doc":"devices/rad4/modes.md#timing-words","grade":"named-only","row":8791,"section":"Timing words","state":"To do"}
-{"doc":"software/firmware/rad4-option-rom.md#command-0-initialisation","grade":"named-only","row":8794,"section":"Command 0: initialisation","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#initialisation-init_duart-established","grade":"named-only","row":8795,"section":"Initialisation (`init_duart`, established)","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":8796,"section":"Transmit and receive","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":8797,"section":"Transmit and receive","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":8798,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":8800,"section":"Transmit and receive","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":8801,"section":"Transmit and receive","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":8802,"section":"Transmit and receive","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":8803,"section":"Transmit and receive","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":8804,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":8805,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":8806,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":8807,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":8808,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":8810,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#not-covered--unknown","grade":"named-only","row":8813,"section":"Not covered / unknown","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":8814,"section":"Transmit and receive","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":8815,"section":"Transmit and receive","state":"To do"}
-{"doc":"software/firmware/console-selection.md#items-not-examined","grade":"named-only","row":8818,"section":"Items not examined","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":8819,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/firmware/console-selection.md#items-not-examined","grade":"named-only","row":8836,"section":"Items not examined","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":8838,"section":"Terminal (`ttyrdN`)","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":8843,"section":"Terminal (`ttyrdN`)","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":8851,"section":"`rad4_prog`: the programming tool","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_rom-s-record-text-holding-a-two-image-pci-expansion-rom","grade":"named-only","row":8852,"section":"`rad4_rom`: S-record text holding a two-image PCI expansion ROM","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":8856,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":8857,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":8858,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":8859,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":8860,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":8861,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#tporta-textport","grade":"named-only","row":8890,"section":"`tport.a` (textport)","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":8893,"section":"Hand-over to the kernel","state":"To do"}
+{"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":1,"section":"What it implies for a board model","state":"To do"}
+{"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":2,"section":"What it implies for a board model","state":"To do"}
+{"doc":"software/rad1/kernel-driver.md#review-note","grade":"named-only","row":3,"section":"Review note","state":"To do"}
+{"doc":"software/firmware/rad4-option-rom.md#command-0-initialisation","grade":"named-only","row":23,"section":"Command 0: initialisation","state":"To do"}
+{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":30,"section":"Hand-over to the kernel","state":"To do"}
+{"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":46,"section":"What it implies for a board model","state":"To do"}
+{"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":47,"section":"What it implies for a board model","state":"To do"}
+{"doc":"software/rad1/kernel-driver.md#review-note","grade":"named-only","row":48,"section":"Review note","state":"To do"}
+{"doc":"software/firmware/rad4-option-rom.md#command-0-initialisation","grade":"named-only","row":68,"section":"Command 0: initialisation","state":"To do"}
+{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":75,"section":"Hand-over to the kernel","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":94,"section":"`rad4_prog`: the programming tool","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":96,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":97,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":98,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":99,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":100,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":101,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":102,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":103,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":113,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":114,"section":"BAR2: framebuffer and board registers","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":115,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":118,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":119,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":120,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":121,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":122,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":124,"section":"BAR2: framebuffer and board registers","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":131,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#43-the-overlay-visual-and-what-is-undecided","grade":"named-only","row":139,"section":"4.3 The overlay visual and what is undecided","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#41-visual-set","grade":"named-only","row":140,"section":"4.1 Visual set","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":141,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":144,"section":"6. Start-up and the scripts","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":145,"section":"6. Start-up and the scripts","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":146,"section":"6. Start-up and the scripts","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":149,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#5-cursor-blanking-and-the-refresh-daemon","grade":"named-only","row":150,"section":"5. Cursor, blanking and the refresh daemon","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#5-cursor-blanking-and-the-refresh-daemon","grade":"named-only","row":151,"section":"5. Cursor, blanking and the refresh daemon","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":154,"section":"7. Keyboard and pointer devices","state":"To do"}
+{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":155,"section":"BAR2: framebuffer and board registers","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#81-unbuffered-several-boards-in-one-server--nr-2-or--nr-3","grade":"named-only","row":156,"section":"8.1 Unbuffered, several boards in one server (`-nr 2` or `-nr 3`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":157,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":158,"section":"7. Keyboard and pointer devices","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":166,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":170,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":173,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#plane-mask-use","grade":"named-only","row":175,"section":"Plane mask use","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":176,"section":"3.3 Window ID bytes (established)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":177,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"devices/rad4/README.md#identity","grade":"named-only","row":178,"section":"Identity","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":179,"section":"3.3 Window ID bytes (established)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":180,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#23-the-shadow-framebuffer","grade":"named-only","row":205,"section":"2.3 The shadow framebuffer","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":225,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":228,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":242,"section":"Overlay drawing","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":249,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":259,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":269,"section":"Overlay drawing","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":284,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":299,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":482,"section":"BAR2: framebuffer and board registers","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":483,"section":"7. Keyboard and pointer devices","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":629,"section":"Rectangle fill and copy, read in full","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":630,"section":"Rectangle fill and copy, read in full","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#42-choosing-the-default-visual","grade":"named-only","row":686,"section":"4.2 Choosing the default visual","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":690,"section":"`rad4_prog`: the programming tool","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":709,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":723,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":725,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":745,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1241,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#43-the-overlay-visual-and-what-is-undecided","grade":"named-only","row":1243,"section":"4.3 The overlay visual and what is undecided","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#41-visual-set","grade":"named-only","row":1244,"section":"4.1 Visual set","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1245,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":1247,"section":"6. Start-up and the scripts","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":1248,"section":"6. Start-up and the scripts","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":1249,"section":"6. Start-up and the scripts","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1252,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#5-cursor-blanking-and-the-refresh-daemon","grade":"named-only","row":1253,"section":"5. Cursor, blanking and the refresh daemon","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#5-cursor-blanking-and-the-refresh-daemon","grade":"named-only","row":1254,"section":"5. Cursor, blanking and the refresh daemon","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":1257,"section":"7. Keyboard and pointer devices","state":"To do"}
+{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":1258,"section":"BAR2: framebuffer and board registers","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#81-unbuffered-several-boards-in-one-server--nr-2-or--nr-3","grade":"named-only","row":1259,"section":"8.1 Unbuffered, several boards in one server (`-nr 2` or `-nr 3`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1260,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":1261,"section":"7. Keyboard and pointer devices","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1267,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":1268,"section":"BAR2: framebuffer and board registers","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1269,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1272,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1273,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1274,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1275,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1276,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":1278,"section":"BAR2: framebuffer and board registers","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":1279,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1282,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1283,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#plane-mask-use","grade":"named-only","row":1285,"section":"Plane mask use","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":1286,"section":"3.3 Window ID bytes (established)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1287,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":1288,"section":"3.3 Window ID bytes (established)","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1289,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1297,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#23-the-shadow-framebuffer","grade":"named-only","row":1464,"section":"2.3 The shadow framebuffer","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1484,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1487,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":1501,"section":"Overlay drawing","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1508,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1518,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":1526,"section":"Overlay drawing","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1540,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1551,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":1721,"section":"BAR2: framebuffer and board registers","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":1722,"section":"7. Keyboard and pointer devices","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#43-the-overlay-visual-and-what-is-undecided","grade":"named-only","row":3911,"section":"4.3 The overlay visual and what is undecided","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#42-choosing-the-default-visual","grade":"named-only","row":5994,"section":"4.2 Choosing the default visual","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":6001,"section":"`rad4_prog`: the programming tool","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":6005,"section":"`rad4_prog`: the programming tool","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":6010,"section":"`rad4_prog`: the programming tool","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6012,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6017,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6030,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6031,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6032,"section":"Keyboard, pointer and escape sequences","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6033,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6034,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6035,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#interrupt-handler","grade":"understood","row":6045,"section":"Interrupt handler","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#registration-and-probe","grade":"named-only","row":6047,"section":"Registration and probe","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#registration-and-probe","grade":"named-only","row":6049,"section":"Registration and probe","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#mapping-read-and-write","grade":"named-only","row":6055,"section":"Mapping, read and write","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":6059,"section":"Terminal (`ttyrdN`)","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#dma","grade":"named-only","row":6065,"section":"DMA","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#dma","grade":"named-only","row":6066,"section":"DMA","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":6067,"section":"Rectangle fill and copy, read in full","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#attach-sequence-in-order","grade":"named-only","row":6075,"section":"Attach sequence, in order","state":"To do"}
+{"doc":"devices/rad4/modes.md#review-note","grade":"named-only","row":6076,"section":"Review note","state":"To do"}
+{"doc":"devices/rad4/modes.md#timing-words","grade":"named-only","row":6077,"section":"Timing words","state":"To do"}
+{"doc":"devices/rad4/modes.md#timing-words","grade":"named-only","row":6078,"section":"Timing words","state":"To do"}
+{"doc":"software/firmware/rad4-option-rom.md#command-0-initialisation","grade":"named-only","row":6081,"section":"Command 0: initialisation","state":"To do"}
+{"doc":"devices/rad4/km-controller.md#initialisation-init_duart-established","grade":"named-only","row":6082,"section":"Initialisation (`init_duart`, established)","state":"To do"}
+{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6083,"section":"Transmit and receive","state":"To do"}
+{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6084,"section":"Transmit and receive","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6085,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
+{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6087,"section":"Transmit and receive","state":"To do"}
+{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6088,"section":"Transmit and receive","state":"To do"}
+{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6089,"section":"Transmit and receive","state":"To do"}
+{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6090,"section":"Transmit and receive","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6091,"section":"Keyboard, pointer and escape sequences","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6092,"section":"Keyboard, pointer and escape sequences","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6093,"section":"Keyboard, pointer and escape sequences","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6094,"section":"Keyboard, pointer and escape sequences","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6095,"section":"Keyboard, pointer and escape sequences","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6097,"section":"Keyboard, pointer and escape sequences","state":"To do"}
+{"doc":"software/rad4/xserver-paths.md#not-covered--unknown","grade":"named-only","row":6100,"section":"Not covered / unknown","state":"To do"}
+{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6101,"section":"Transmit and receive","state":"To do"}
+{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6102,"section":"Transmit and receive","state":"To do"}
+{"doc":"software/firmware/console-selection.md#items-not-examined","grade":"named-only","row":6105,"section":"Items not examined","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6106,"section":"Keyboard, pointer and escape sequences","state":"To do"}
+{"doc":"software/firmware/console-selection.md#items-not-examined","grade":"named-only","row":6123,"section":"Items not examined","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":6125,"section":"Terminal (`ttyrdN`)","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":6130,"section":"Terminal (`ttyrdN`)","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":6138,"section":"`rad4_prog`: the programming tool","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#rad4_rom-s-record-text-holding-a-two-image-pci-expansion-rom","grade":"named-only","row":6139,"section":"`rad4_rom`: S-record text holding a two-image PCI expansion ROM","state":"To do"}
+{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6143,"section":"Hand-over to the kernel","state":"To do"}
+{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6144,"section":"Hand-over to the kernel","state":"To do"}
+{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6145,"section":"Hand-over to the kernel","state":"To do"}
+{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6146,"section":"Hand-over to the kernel","state":"To do"}
+{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6147,"section":"Hand-over to the kernel","state":"To do"}
+{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6148,"section":"Hand-over to the kernel","state":"To do"}
+{"doc":"software/rad4/proms-and-kernel.md#tporta-textport","grade":"named-only","row":6177,"section":"`tport.a` (textport)","state":"To do"}
+{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6180,"section":"Hand-over to the kernel","state":"To do"}
