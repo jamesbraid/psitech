@@ -4,7 +4,7 @@ The negative results, with what was searched, so nobody repeats it. Ratings as i
 
 ## Origin 300 and later (IP35) PROMs
 
-Searched: every image from 6.37-test (27 Sep 1999) to 6.211 (25 Jan 2008), 31 builds. All carry the name `PSITECH` and, from 6.81 (5 Jun 2001), `PSITECH_RAD1` (established). None carries the identity words, the install message, a mode-record message or code that calls a board ROM.
+Searched: every image from 6.37-test (27 Sep 1999) to 6.211 (25 Jan 2008), 31 builds. All carry the name `PSITECH` and, from 6.81 (5 Jun 2001), `PSITECH_RAD1` (established). None carries the identity words, the install message or a mode-record message, and none calls a PsiTech board ROM (the 6.210 image runs x86 BIOS ROMs of VGA cards, below).
 
 The two names sit in diagnostic text: a table of PCI device type names printed by the I/O configuration test ("Device %d Type %s", with `SGI_RAD`, `UNIVERSE_VME`, `FIBERCHANNEL` and `QLOGIC_FIBER2` among them) and a second table of eight-character names printed in a "PCI slot %d pciid %08x" listing next to `RAD`, `UNIVME`, `USB` and `IEEE1394`. Both are lists for naming devices in a report.
 
@@ -13,6 +13,8 @@ The two names sit in diagnostic text: a table of PCI device type names printed b
 Why earlier searches found no reference: the routines never address the strings directly. They load a pointer from the image's global-pointer table (`gp` minus 29008 and minus 29016 hold pointers to the string areas; the table is inside the image, near its end) and add constant displacements, so a scan for string addresses or for `lui` and `addiu` pairs misses them. The same method resolves every other name in the two tables. The nested base I/O image carries the same strings; its routines were not read again (inferred to match).
 
 So an Origin 300 PROM can name a PsiTech board in a configuration report but cannot use it as a console (inferred from the absence of console code).
+
+**The IP35 VGA console path (6.210).** The nested base I/O image does carry console code for another kind of card: an x86 BIOS emulation (`xf86InitInt10`, "Card BIOS on non-PC like platform not loaded"), a VESA mode switch to `0x107` (1280 by 1024) or `0x105` (1024 by 768), a linear-framebuffer and legacy I/O mapping and an install message "graphics install: console is VGA". The CPU image's PCI discovery routine (payload `0x1fc47fe8`) creates the VGA entry only for a function whose class word reads base 3, subclass 0, interface 0, after its own table of known vendor and device words, and only on a board of one type. A RAD4 or RAD4-KM declares class `0x038000` and carries no x86 ROM, so it falls to the unknown-device case ([../../devices/rad4/text-console.md](../../devices/rad4/text-console.md#no-vga-path)). Read from decompiler output of the two routines, not in full (inferred; the decompiler output is navigation). Unverified. The IO6 and IP27 6.156 images carry the name `PCI VGA Graphics` but none of the BIOS-emulation or VESA messages (established, string scan with the IP35 image as the positive control).
 
 ## Octane (IP30), O2 (IP32) and Challenge/Onyx (IO4) PROMs
 

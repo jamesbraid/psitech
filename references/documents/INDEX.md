@@ -17,6 +17,10 @@ Public documents this workspace reads, by title and public URL only. Nothing her
 - 93AA46/93LC46/93C46 1K Microwire serial EEPROM, DS21749H (Microchip Technology): https://ww1.microchip.com/downloads/en/DeviceDoc/21749H.pdf
 - SCC68681 Dual asynchronous receiver/transmitter, product data, 6 April 2004 (Philips Semiconductors, for the RAD4-KM controller's register layout): https://www.nxp.com/docs/en/data-sheet/SCC68681.pdf
 
+## PCI class codes
+
+- Linux `include/linux/pci_ids.h` (public class names: `PCI_CLASS_DISPLAY_VGA` 0x0300, `PCI_CLASS_DISPLAY_OTHER` 0x0380; read 10 December 2026, master): https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/include/linux/pci_ids.h
+
 ## The RAD1's chip and software
 
 - xf86-video-glint, `src/glint_regs.h` (X.Org; public names of the Permedia 2 and Permedia 2V registers; revision c8b440e96b76): https://gitlab.freedesktop.org/xorg/driver/xf86-video-glint
