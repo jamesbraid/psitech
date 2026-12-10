@@ -15,7 +15,7 @@ The 1.3k package ships the contents of the board's expansion ROM as `var/rad4/ra
 | Content | position-independent MIPS code (big-endian, 64-bit), a font, the banner text and, in image 2, keyboard translation tables; the code is entered at image offset 0x74 | established |
 | Banner text | "RAD4 Console Ready   Copyright 1998 PsiTech, Inc." at image 1 offset 0x4004 (file offset 0x9b2c in image 2); the initialiser draws it, see below | established |
 
-The decoded data stops 508 bytes short of image 2's declared length; the missing bytes are padding (inferred). A physical ROM chip's capacity is not stated anywhere and stays unknown.
+The decoded data stops 508 bytes short of image 2's declared length; the S-records end at `0xa204` and the declared end is `0xa400`, so the tail is missing from the held file. That it is padding is inferred, not known. A physical ROM chip's capacity is not stated anywhere and stays unknown.
 
 ## Entry convention
 
