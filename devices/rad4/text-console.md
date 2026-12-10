@@ -20,7 +20,7 @@ Whether a RAD4 or RAD4-KM can show text in a firmware or loader context, what dr
 | Class | `0x038000`: base class 3 (display controller), subclass `0x80` (other), programming interface 0. Both PCI data structures in the expansion ROM carry it (image 1 at ROM offset `0`, device `0104`; image 2 at `0x4600`, device `0105`), and so does the shipped RAD4-KM serial EEPROM image | established (parsed again for this page) |
 | Difference from the RAD4 | the keyboard and mouse controller at BAR2 plus `0xe00000` ([km-controller.md](km-controller.md)); ROM image 2 (length `0x5e00`) carries the keyboard initialiser and key reader that image 1 (length `0x4600`) does not | established |
 | ROM image 2 as held | the S-records stop at `0xa204`, short of image 2's declared end `0xa400`; the last 508 bytes are missing from the held file, so whether they are padding or code is not known (the text console draw and keyboard code read so far lie before `0xa204`) | established (the gap), unknown (the tail) |
-| Subsystem IDs, revision of a real card | unknown (README, Limits) | unknown |
+| Subsystem IDs, revision of a real card | subsystem IDs inferred 0 (the PCI 9060 has no such registers, README Limits); revision unknown | inferred |
 
 ## What PsiTech's PROM recognises and initialises
 
@@ -75,7 +75,7 @@ Either way there is no VGA fall-back to lean on: a loader built for VGA text mem
 
 ## What stays unknown, and the smallest probe
 
-- Real-card configuration space: BAR types and sizes beyond BAR0, BAR2 and the ROM, subsystem IDs, whether any BAR is I/O-mapped, and whether the card claims legacy VGA ranges. Unknown: no shipped software or published source depends on them.
+- Real-card configuration space: BAR types and sizes beyond BAR0, BAR2 and the ROM, whether any BAR is I/O-mapped, and whether the card claims legacy VGA ranges. Unknown: no shipped software or published source depends on them. Subsystem IDs are inferred 0 from the PCI 9060 data sheet (README, Limits); the smallest probe for all of these is one configuration-space read of offsets `0x00` to `0x3c`, which needs a card. A BAR size probe writes the registers and is not read-only.
 - What the stock PROMs do to an unknown card's BARs.
 - The mailbox words 1 and 2 and the key channel on a real card with devices attached.
 
