@@ -1,12 +1,12 @@
 {"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":1,"section":"What it implies for a board model","state":"To do"}
 {"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":2,"section":"What it implies for a board model","state":"To do"}
 {"doc":"software/rad1/kernel-driver.md#review-note","grade":"named-only","row":3,"section":"Review note","state":"To do"}
-{"doc":"software/firmware/rad4-option-rom.md#command-0-initialisation","grade":"named-only","row":23,"section":"Command 0: initialisation","state":"To do"}
+{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":23,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":30,"section":"Hand-over to the kernel","state":"To do"}
 {"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":46,"section":"What it implies for a board model","state":"To do"}
 {"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":47,"section":"What it implies for a board model","state":"To do"}
 {"doc":"software/rad1/kernel-driver.md#review-note","grade":"named-only","row":48,"section":"Review note","state":"To do"}
-{"doc":"software/firmware/rad4-option-rom.md#command-0-initialisation","grade":"named-only","row":68,"section":"Command 0: initialisation","state":"To do"}
+{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":68,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":75,"section":"Hand-over to the kernel","state":"To do"}
 {"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":94,"section":"`rad4_prog`: the programming tool","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":96,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
@@ -17,7 +17,7 @@
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":101,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":102,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":103,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":113,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":113,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":114,"section":"BAR2: framebuffer and board registers","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":115,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":118,"section":"1. Where each driver request is issued","state":"To do"}
@@ -84,7 +84,7 @@
 {"doc":"software/rad4/xserver-paths.md#81-unbuffered-several-boards-in-one-server--nr-2-or--nr-3","grade":"named-only","row":1259,"section":"8.1 Unbuffered, several boards in one server (`-nr 2` or `-nr 3`)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1260,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":1261,"section":"7. Keyboard and pointer devices","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1267,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":1267,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":1268,"section":"BAR2: framebuffer and board registers","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1269,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1272,"section":"1. Where each driver request is issued","state":"To do"}
@@ -127,18 +127,19 @@
 {"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6034,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
 {"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6035,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#interrupt-handler","grade":"understood","row":6045,"section":"Interrupt handler","state":"Done"}
-{"doc":"software/rad4/kernel-driver.md#registration-and-probe","grade":"named-only","row":6047,"section":"Registration and probe","state":"To do"}
+{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6047,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#registration-and-probe","grade":"named-only","row":6049,"section":"Registration and probe","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#mapping-read-and-write","grade":"named-only","row":6055,"section":"Mapping, read and write","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":6059,"section":"Terminal (`ttyrdN`)","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#dma","grade":"named-only","row":6065,"section":"DMA","state":"To do"}
+{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6060,"section":"Is there a drawing engine?","state":"To do"}
+{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6065,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#dma","grade":"named-only","row":6066,"section":"DMA","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":6067,"section":"Rectangle fill and copy, read in full","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#attach-sequence-in-order","grade":"named-only","row":6075,"section":"Attach sequence, in order","state":"To do"}
-{"doc":"devices/rad4/modes.md#review-note","grade":"named-only","row":6076,"section":"Review note","state":"To do"}
+{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6076,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"devices/rad4/modes.md#timing-words","grade":"named-only","row":6077,"section":"Timing words","state":"To do"}
 {"doc":"devices/rad4/modes.md#timing-words","grade":"named-only","row":6078,"section":"Timing words","state":"To do"}
-{"doc":"software/firmware/rad4-option-rom.md#command-0-initialisation","grade":"named-only","row":6081,"section":"Command 0: initialisation","state":"To do"}
+{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6081,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"devices/rad4/km-controller.md#initialisation-init_duart-established","grade":"named-only","row":6082,"section":"Initialisation (`init_duart`, established)","state":"To do"}
 {"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6083,"section":"Transmit and receive","state":"To do"}
 {"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6084,"section":"Transmit and receive","state":"To do"}
