@@ -1,7 +1,7 @@
 // @generated from devices/rad4/registers.toml by defs-gen - do not edit, change the source
 // SPDX-License-Identifier: BSD-3-Clause
 // defs-gen 5
-// input sha256 1f566d6a73be8d0db1c8af89dc03a1c4d254462d3492359700aad1efeef2c17e
+// input sha256 62ca9c31996377dd31b09833f3dc389788e77268d62b47267f92cce9c3457a9e
 // RAD4 graphics head registers
 #![allow(dead_code)]
 #![allow(clippy::doc_markdown)]

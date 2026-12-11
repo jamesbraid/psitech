@@ -2,7 +2,7 @@
  * the source */
 /* SPDX-License-Identifier: BSD-3-Clause */
 /* defs-gen 5 */
-/* input sha256 1f566d6a73be8d0db1c8af89dc03a1c4d254462d3492359700aad1efeef2c17e */
+/* input sha256 62ca9c31996377dd31b09833f3dc389788e77268d62b47267f92cce9c3457a9e */
 /* RAD4 graphics head registers */
 #ifndef RAD4_GEN_H
 #define RAD4_GEN_H
@@ -264,9 +264,10 @@
  * to the request mask before a DMA upload and restores the previous one after
  * the transfer has finished, which is how the mask is kept live for DMA data
  * (inferred). That a store merges as old under the inverse mask or value under
- * the mask is the generic plane-mask convention. Which mask bit reaches which
- * board plane is unknown: the software only treats bits 23 to 0 as colour, 27
- * to 24 as overlay and 31 to 28 as window type.
+ * the mask is the generic plane-mask convention. Every mask any shipped program
+ * writes is a union of the groups bits 23 to 0, 27 to 24 and 31 to 28 (the X
+ * plane mask never reaches the register), so the order of bits inside a group
+ * is invisible to software and unknown.
  */
 /* plane_mask: rw32, space bar2, reset unknown; PsiTech RAD4 release 1.3k driver
  * and standalone X server */

@@ -2,7 +2,7 @@
 <!-- generated from devices/rad4/registers.toml by defs-gen - do not edit, change the source -->
 <!-- SPDX-License-Identifier: BSD-3-Clause -->
 <!-- defs-gen 5 -->
-<!-- input sha256 1f566d6a73be8d0db1c8af89dc03a1c4d254462d3492359700aad1efeef2c17e -->
+<!-- input sha256 62ca9c31996377dd31b09833f3dc389788e77268d62b47267f92cce9c3457a9e -->
 <genxml unit="rad4" prefix="RAD4" title="RAD4 graphics head registers" from="PLX PCI 9060 Data Sheet, version 1.2">
   <doc>Registers of the PsiTech RAD4 PCI graphics board (PCI 12d1:0104) as the vendor's IRIX 6.5 driver and X server use them: a PLX PCI 9060-compatible bus interface, board-local framebuffer, timing and control registers, and the RAMDAC's indexed registers. Grades here are the three the definition format allows. established covers what a public datasheet or the shipped binaries state outright, including what the driver does, and each doc says which. inferred covers inferences and approximations, with the limit stated in the doc.</doc>
   <space name="bar0" unit="byte"/>
@@ -85,7 +85,7 @@
     <field name="frame_end" start="0" size="1" type="uint" grade="inferred"/>
   </struct>
   <struct name="PLANE_MASK" size="4" grade="inferred" from="PsiTech RAD4 release 1.3k driver and standalone X server" register="yes" offset="0xd00000" access="rw" space="bar2" reset="unknown">
-    <doc>Pixel write mask. Software use: the driver programs 0xffffffff at attach and around its DMA descriptor stores; the X server programs 0x0fffffff at screen start, then 0x00ffffff for colour drawing and 0x0f000000 for the overlay nibble before stores, and paints the window-type nibble under 0xf0000000 through the rectangle-fill request. The driver's buffered path sets the mask to the request mask before a DMA upload and restores the previous one after the transfer has finished, which is how the mask is kept live for DMA data (inferred). That a store merges as old under the inverse mask or value under the mask is the generic plane-mask convention. Which mask bit reaches which board plane is unknown: the software only treats bits 23 to 0 as colour, 27 to 24 as overlay and 31 to 28 as window type.</doc>
+    <doc>Pixel write mask. Software use: the driver programs 0xffffffff at attach and around its DMA descriptor stores; the X server programs 0x0fffffff at screen start, then 0x00ffffff for colour drawing and 0x0f000000 for the overlay nibble before stores, and paints the window-type nibble under 0xf0000000 through the rectangle-fill request. The driver's buffered path sets the mask to the request mask before a DMA upload and restores the previous one after the transfer has finished, which is how the mask is kept live for DMA data (inferred). That a store merges as old under the inverse mask or value under the mask is the generic plane-mask convention. Every mask any shipped program writes is a union of the groups bits 23 to 0, 27 to 24 and 31 to 28 (the X plane mask never reaches the register), so the order of bits inside a group is invisible to software and unknown.</doc>
   </struct>
   <struct name="KM_MR" size="4" grade="inferred" from="PsiTech RAD4 release 1.3k driver; Philips SCC68681 product data, 6 April 2004" register="yes" offset="0xe00000" access="rw" space="bar2" reset="unknown">
     <doc>Channel A mode register: the first write after a command-register mode-pointer reset goes to mode register 1, the next to mode register 2. The driver writes 0x07 twice at initialisation, and 0x47 then 0x07 after finding a mouse. Low eight bits of the store.</doc>

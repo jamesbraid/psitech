@@ -41,7 +41,7 @@ The server's `hfbInit` opens the device and maps the pixel storage; the driver's
 
 ## Plane mask use
 
-The server writes the mask through request 120: `0x0fffffff` once at screen start (`init_ramdac`), then in GC validation `0x00ffffff` for ordinary colour drawing and `0x0f000000` for the overlay nibble. The window-type nibble (bits 31 to 28) is painted through the rectangle-fill request under its own mask `0xf0000000`, which is why the ordinary masks leave it alone. The driver's own CPU helpers restore the full mask `0xffffffff` after a masked operation, and that value is its startup and saved full-mask value (established). A contract that accepted only the full mask would drop essentially all real rendering. Mask arithmetic and the greyed-label quirk are in [README.md](README.md#framebuffer-pixel-and-plane-mask).
+The server writes the mask through request 120: `0x0fffffff` once at screen start (`init_ramdac`), then in GC validation `0x00ffffff` for ordinary colour drawing and `0x0f000000` for the overlay nibble. The window-type nibble (bits 31 to 28) is painted through the rectangle-fill request under its own mask `0xf0000000`, which is why the ordinary masks leave it alone. The driver's own CPU helpers restore the full mask `0xffffffff` after a masked operation, and that value is its startup and saved full-mask value (established). A contract that accepted only the full mask would drop essentially all real rendering. Mask arithmetic and the greyed-label quirk are in [README.md](README.md#framebuffer-pixel-and-plane-mask). Every mask value any program writes, with the instruction that writes it, and what the mask can and cannot decide are in [README.md](README.md#plane-mask-what-the-software-decides).
 
 ## Overlay drawing
 

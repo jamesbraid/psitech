@@ -172,8 +172,8 @@ The RGB561 is reached through the four BAR2 ports as an indexed register file. T
 
 | Index | Use | Rating |
 |---|---|---|
-| 0x20 | sync control: the mode routine writes 1, or 0x23 when the EEPROM selector field is 2 | established (register), established (values) |
-| 0x21 | PLL VCO divider M (bits 5 to 0, plus 65) and range code (bits 7 to 6) | established (M); range code position inferred |
+| 0x20 | sync control: the mode routine writes 1 (blanking pedestal on), or 0x23 (pedestal, composite sync on green and the HSYNC pin forced on) when the EEPROM selector field is 2; bit decode in [modes.md](modes.md#sync-control-register) | established (register, values and decode: data sheet p. 35) |
+| 0x21 | PLL VCO divider M (bits 5 to 0, plus 65) and frequency range PFR (bits 7 to 6) | established (data sheet p. 36) |
 | 0x22 | PLL reference divider N (bits 4 to 0) | established |
 | 0x30 | cursor enable (bit 0) | established |
 | 0x34, 0x35 | cursor hot spot x, y, six bits each | established |
@@ -207,7 +207,7 @@ Under device `0x105` the driver also initialises a keyboard and mouse controller
 ## Limits
 
 - Subsystem IDs of a real card: inferred to read 0 (the PCI 9060 has no such registers, data sheet page 38); no captured value exists. Revision, class code and BAR sizes are what the shipped serial EEPROM image declares, not a card's own values. The reset values of the PLX part's own registers are in the data sheet's tables (version 1.2, section 4); reset behaviour of the board-local registers (BAR2 plus `0xa00000` and up), and cold, warm and PCI reset: unknown. Smallest test, read-only, needing a card: a configuration-space read of offsets `0x00` to `0x3c` before any driver loads, then reads of the board control word at `0xf00000` and the mask register at `0xd00000`; whether a read of those two has a side effect is itself unknown, so the configuration read comes first.
-- Timing bank depths and the board's frame rate: unknown. The timing words' bit rules and a reading of them are in [modes.md](modes.md#timing-words).
+- Timing bank depths: bounded, not decided (at least 781 horizontal and 1656 vertical words, [modes.md](modes.md#timing-words)). The board's frame rate: unknown. The timing words' bit rules and a reading of them are in [modes.md](modes.md#timing-words).
 - The mailbox's producer and power-on value on a real card: unknown.
 - More than one card in a machine: not examined in the driver.
 
