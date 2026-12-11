@@ -2,7 +2,7 @@
  * the source */
 /* SPDX-License-Identifier: BSD-3-Clause */
 /* defs-gen 5 */
-/* input sha256 41966f1bd72c1959f7ae6ad7fe24ed136ae73f0c96d4b97155353c46d9c3d511 */
+/* input sha256 1f566d6a73be8d0db1c8af89dc03a1c4d254462d3492359700aad1efeef2c17e */
 /* RAD4 graphics head registers */
 #ifndef RAD4_GEN_H
 #define RAD4_GEN_H
@@ -152,8 +152,10 @@
  * modes). The words are computed from the mode record by the loader, read in
  * full, and bank 1 and the vertical bank are written the same way; the field
  * names below are the loader's structure read against VESA-style timings
- * (modes.md, timing words), not a hardware statement. The bank depth is not
- * known: 1024 words is the room before the next bank.
+ * (modes.md, timing words), not a hardware statement. The bank holds at least
+ * 781 words (the largest count a shipped mode stores); 1024 words is the room
+ * before the next bank, an upper bound only if the decode does not alias.
+ * Entries are 32-bit stores whose value uses only the low eight bits.
  */
 /* timing_h0: rw32, space bar2, reset unknown; PsiTech RAD4 release 1.3k driver
  */
@@ -230,9 +232,10 @@
 /*
  * Vertical timing bank. Software use: one word per line of the vertical total,
  * at most 1656 for the driver's modes, computed by the loader from the record.
- * The depth is not known; 1656 is the largest count any shipped mode needs. The
- * field names are the loader's structure read against VESA-style timings
- * (modes.md, timing words).
+ * The depth is unknown above 1656, the largest count any shipped mode needs;
+ * the count of 2048 is room a model reserves, not a finding. Entries are 32-bit
+ * stores whose value uses only the low eight bits. The field names are the
+ * loader's structure read against VESA-style timings (modes.md, timing words).
  */
 /* timing_v: rw32, space bar2, reset unknown; PsiTech RAD4 release 1.3k driver
  */
@@ -405,22 +408,36 @@
 #define RAD4_BOARD_CONTROL_FRAME_REQUEST_INPLACE (RAD4_BOARD_CONTROL_FRAME_REQUEST_MASK << RAD4_BOARD_CONTROL_FRAME_REQUEST_SHIFT)
 
 /*
- * Sync control. The mode routine writes 1, or 0x23 when the EEPROM selector
- * field equals 2.
+ * Sync control (the data sheet's DTG control register). The mode routine writes
+ * 1 (pedestal only), or 0x23 (pedestal, sync on green, HSYNC forced on) when
+ * the EEPROM selector field equals 2. It never sets the polarity bit, so
+ * composite sync is active low.
  */
 /* rgb561_sync_ctl: rw8, space rgb561, reset unknown; IBM RGB561 Architecture,
- * preliminary revision 1.1, p. 27 */
+ * preliminary revision 1.1, pp. 27, 35 */
 #define RAD4_RGB561_SYNC_CTL_OFFSET                  0x20u /* established */
+#define RAD4_RGB561_SYNC_CTL_HOE_SHIFT               5 /* established */
+#define RAD4_RGB561_SYNC_CTL_HOE_MASK                0x1u
+#define RAD4_RGB561_SYNC_CTL_HOE_INPLACE (RAD4_RGB561_SYNC_CTL_HOE_MASK << RAD4_RGB561_SYNC_CTL_HOE_SHIFT)
+#define RAD4_RGB561_SYNC_CTL_HPC_SHIFT               3 /* established */
+#define RAD4_RGB561_SYNC_CTL_HPC_MASK                0x1u
+#define RAD4_RGB561_SYNC_CTL_HPC_INPLACE (RAD4_RGB561_SYNC_CTL_HPC_MASK << RAD4_RGB561_SYNC_CTL_HPC_SHIFT)
+#define RAD4_RGB561_SYNC_CTL_SOG_SHIFT               1 /* established */
+#define RAD4_RGB561_SYNC_CTL_SOG_MASK                0x1u
+#define RAD4_RGB561_SYNC_CTL_SOG_INPLACE (RAD4_RGB561_SYNC_CTL_SOG_MASK << RAD4_RGB561_SYNC_CTL_SOG_SHIFT)
+#define RAD4_RGB561_SYNC_CTL_BPE_SHIFT               0 /* established */
+#define RAD4_RGB561_SYNC_CTL_BPE_MASK                0x1u
+#define RAD4_RGB561_SYNC_CTL_BPE_INPLACE (RAD4_RGB561_SYNC_CTL_BPE_MASK << RAD4_RGB561_SYNC_CTL_BPE_SHIFT)
 
 /*
- * PLL VCO divider. M is bits 5 to 0 plus 65. Bits 7 to 6 hold the range code;
- * that position is inferred, since it reproduces the clock field of all 13
- * driver modes to the hertz.
+ * PLL VCO divider. M is bits 5 to 0 plus 65. Bits 7 to 6 are the frequency
+ * range PFR: 0 is L = 4 (16.25 to 32 MHz), 1 is L = 2 (32.5 to 64), 2 is L = 1
+ * (65 to 128), 3 is L = 1 (128 to 256, no divide by two).
  */
 /* rgb561_pll_vco: rw8, space rgb561, reset unknown; IBM RGB561 Architecture,
  * preliminary revision 1.1, pp. 27, 36 */
 #define RAD4_RGB561_PLL_VCO_OFFSET                   0x21u /* established */
-#define RAD4_RGB561_PLL_VCO_RANGE_CODE_SHIFT         6 /* inferred */
+#define RAD4_RGB561_PLL_VCO_RANGE_CODE_SHIFT         6 /* established */
 #define RAD4_RGB561_PLL_VCO_RANGE_CODE_MASK          0x3u
 #define RAD4_RGB561_PLL_VCO_RANGE_CODE_INPLACE (RAD4_RGB561_PLL_VCO_RANGE_CODE_MASK << RAD4_RGB561_PLL_VCO_RANGE_CODE_SHIFT)
 #define RAD4_RGB561_PLL_VCO_M_MINUS_65_SHIFT         0 /* established */

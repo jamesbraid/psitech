@@ -1,7 +1,7 @@
 {
  "license": "BSD-3-Clause",
  "generator": "defs-gen 5",
- "input_sha256": "41966f1bd72c1959f7ae6ad7fe24ed136ae73f0c96d4b97155353c46d9c3d511",
+ "input_sha256": "1f566d6a73be8d0db1c8af89dc03a1c4d254462d3492359700aad1efeef2c17e",
  "schema": "defs-flat/1",
  "source": "devices/rad4/registers.toml",
  "profile": "public",
@@ -766,7 +766,43 @@
    "space": "rgb561",
    "reset": "unknown",
    "grade": "established",
-   "from": "IBM RGB561 Architecture, preliminary revision 1.1, p. 27"
+   "from": "IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 35"
+  },
+  {
+   "unit": "rad4",
+   "kind": "field",
+   "name": "rgb561_sync_ctl.hoe",
+   "hi": 5,
+   "lo": 5,
+   "grade": "established",
+   "from": "IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 35"
+  },
+  {
+   "unit": "rad4",
+   "kind": "field",
+   "name": "rgb561_sync_ctl.hpc",
+   "hi": 3,
+   "lo": 3,
+   "grade": "established",
+   "from": "IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 35"
+  },
+  {
+   "unit": "rad4",
+   "kind": "field",
+   "name": "rgb561_sync_ctl.sog",
+   "hi": 1,
+   "lo": 1,
+   "grade": "established",
+   "from": "IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 35"
+  },
+  {
+   "unit": "rad4",
+   "kind": "field",
+   "name": "rgb561_sync_ctl.bpe",
+   "hi": 0,
+   "lo": 0,
+   "grade": "established",
+   "from": "IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 35"
   },
   {
    "unit": "rad4",
@@ -788,7 +824,7 @@
    "name": "rgb561_pll_vco.range_code",
    "hi": 7,
    "lo": 6,
-   "grade": "inferred",
+   "grade": "established",
    "from": "IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 36"
   },
   {

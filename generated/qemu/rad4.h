@@ -2,7 +2,7 @@
  * the source */
 /* SPDX-License-Identifier: BSD-3-Clause */
 /* defs-gen 5 */
-/* input sha256 41966f1bd72c1959f7ae6ad7fe24ed136ae73f0c96d4b97155353c46d9c3d511 */
+/* input sha256 1f566d6a73be8d0db1c8af89dc03a1c4d254462d3492359700aad1efeef2c17e */
 /* RAD4 graphics head registers */
 /* Names are RAD4_BOARD_*; name source: ours. */
 #ifndef HW_RAD4_BOARD_REGS_H
@@ -136,9 +136,13 @@ FIELD(RAD4_BOARD_BOARD_CONTROL, MODE_GATE_FRAME_STATUS, 5, 1) /* inferred */
 FIELD(RAD4_BOARD_BOARD_CONTROL, FRAME_REQUEST, 1, 1) /* inferred */
 
 REG8(RAD4_BOARD_RGB561_SYNC_CTL, 0x20) /* established */
+FIELD(RAD4_BOARD_RGB561_SYNC_CTL, HOE, 5, 1) /* established */
+FIELD(RAD4_BOARD_RGB561_SYNC_CTL, HPC, 3, 1) /* established */
+FIELD(RAD4_BOARD_RGB561_SYNC_CTL, SOG, 1, 1) /* established */
+FIELD(RAD4_BOARD_RGB561_SYNC_CTL, BPE, 0, 1) /* established */
 
 REG8(RAD4_BOARD_RGB561_PLL_VCO, 0x21) /* established */
-FIELD(RAD4_BOARD_RGB561_PLL_VCO, RANGE_CODE, 6, 2) /* inferred */
+FIELD(RAD4_BOARD_RGB561_PLL_VCO, RANGE_CODE, 6, 2) /* established */
 FIELD(RAD4_BOARD_RGB561_PLL_VCO, M_MINUS_65, 0, 6) /* established */
 
 REG8(RAD4_BOARD_RGB561_PLL_REF, 0x22) /* established */

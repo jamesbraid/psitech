@@ -1,7 +1,7 @@
 <!-- generated from devices/rad4/registers.toml by defs-gen - do not edit, change the source -->
 <!-- SPDX-License-Identifier: BSD-3-Clause -->
 <!-- defs-gen 5 -->
-<!-- input sha256 41966f1bd72c1959f7ae6ad7fe24ed136ae73f0c96d4b97155353c46d9c3d511 -->
+<!-- input sha256 1f566d6a73be8d0db1c8af89dc03a1c4d254462d3492359700aad1efeef2c17e -->
 
 # RAD4 graphics head registers
 
@@ -54,7 +54,7 @@ Every item has a grade: established, inferred or unknown. A grade says how the i
 | `km_opr_set` | 0xee0000 | rw | 32 |  | bar2 | unknown | inferred | PsiTech RAD4 release 1.3k driver; Philips SCC68681 product data, 6 April 2004 |
 | `km_opr_reset` | 0xef0000 | rw | 32 |  | bar2 | unknown | inferred | PsiTech RAD4 release 1.3k driver; Philips SCC68681 product data, 6 April 2004 |
 | `board_control` | 0xf00000 | rw | 32 |  | bar2 | unknown | inferred | PsiTech RAD4 release 1.3k driver |
-| `rgb561_sync_ctl` | 0x20 | rw | 8 |  | rgb561 | unknown | established | IBM RGB561 Architecture, preliminary revision 1.1, p. 27 |
+| `rgb561_sync_ctl` | 0x20 | rw | 8 |  | rgb561 | unknown | established | IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 35 |
 | `rgb561_pll_vco` | 0x21 | rw | 8 |  | rgb561 | unknown | established | IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 36 |
 | `rgb561_pll_ref` | 0x22 | rw | 8 |  | rgb561 | unknown | established | IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 36 |
 | `rgb561_cursor_ctl` | 0x30 | rw | 8 |  | rgb561 | unknown | established | IBM RGB561 Architecture, preliminary revision 1.1, pp. 3, 37 |
@@ -141,7 +141,7 @@ RAMDAC multi-cycle data port for tables whose entries are wider than a byte: two
 
 ### Register `timing_h0`
 
-Horizontal timing bank 0. Software use: the mode loader writes one word per four-pixel group of the horizontal total (at most 781 words in the driver's modes). The words are computed from the mode record by the loader, read in full, and bank 1 and the vertical bank are written the same way; the field names below are the loader's structure read against VESA-style timings (modes.md, timing words), not a hardware statement. The bank depth is not known: 1024 words is the room before the next bank.
+Horizontal timing bank 0. Software use: the mode loader writes one word per four-pixel group of the horizontal total (at most 781 words in the driver's modes). The words are computed from the mode record by the loader, read in full, and bank 1 and the vertical bank are written the same way; the field names below are the loader's structure read against VESA-style timings (modes.md, timing words), not a hardware statement. The bank holds at least 781 words (the largest count a shipped mode stores); 1024 words is the room before the next bank, an upper bound only if the decode does not alias. Entries are 32-bit stores whose value uses only the low eight bits.
 
 Array of 1024 registers, stride 4.
 
@@ -182,7 +182,7 @@ Array of 1024 registers, stride 4.
 
 ### Register `timing_v`
 
-Vertical timing bank. Software use: one word per line of the vertical total, at most 1656 for the driver's modes, computed by the loader from the record. The depth is not known; 1656 is the largest count any shipped mode needs. The field names are the loader's structure read against VESA-style timings (modes.md, timing words).
+Vertical timing bank. Software use: one word per line of the vertical total, at most 1656 for the driver's modes, computed by the loader from the record. The depth is unknown above 1656, the largest count any shipped mode needs; the count of 2048 is room a model reserves, not a finding. Entries are 32-bit stores whose value uses only the low eight bits. The field names are the loader's structure read against VESA-style timings (modes.md, timing words).
 
 Array of 2048 registers, stride 4.
 
@@ -266,15 +266,22 @@ Board control and status. Software use: the driver clears bit 5 while it program
 
 ### Register `rgb561_sync_ctl`
 
-Sync control. The mode routine writes 1, or 0x23 when the EEPROM selector field equals 2.
-
-### Register `rgb561_pll_vco`
-
-PLL VCO divider. M is bits 5 to 0 plus 65. Bits 7 to 6 hold the range code; that position is inferred, since it reproduces the clock field of all 13 driver modes to the hertz.
+Sync control (the data sheet's DTG control register). The mode routine writes 1 (pedestal only), or 0x23 (pedestal, sync on green, HSYNC forced on) when the EEPROM selector field equals 2. It never sets the polarity bit, so composite sync is active low.
 
 | Bits | Field | Grade | Values | Source | Description |
 |---|---|---|---|---|---|
-| 7:6 | `range_code` | inferred |  | IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 36 |  |
+| 5 | `hoe` | established |  | IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 35 |  |
+| 3 | `hpc` | established |  | IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 35 |  |
+| 1 | `sog` | established |  | IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 35 |  |
+| 0 | `bpe` | established |  | IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 35 |  |
+
+### Register `rgb561_pll_vco`
+
+PLL VCO divider. M is bits 5 to 0 plus 65. Bits 7 to 6 are the frequency range PFR: 0 is L = 4 (16.25 to 32 MHz), 1 is L = 2 (32.5 to 64), 2 is L = 1 (65 to 128), 3 is L = 1 (128 to 256, no divide by two).
+
+| Bits | Field | Grade | Values | Source | Description |
+|---|---|---|---|---|---|
+| 7:6 | `range_code` | established |  | IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 36 |  |
 | 5:0 | `m_minus_65` | established |  | IBM RGB561 Architecture, preliminary revision 1.1, pp. 27, 36 |  |
 
 ### Register `rgb561_pll_ref`

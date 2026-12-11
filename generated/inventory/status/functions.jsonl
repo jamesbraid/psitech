@@ -17,11 +17,12 @@
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":101,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":102,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":103,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":111,"section":"Plane mask: what the software decides","state":"To do"}
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":113,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":114,"section":"BAR2: framebuffer and board registers","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":115,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":118,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":119,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":118,"section":"Plane mask: what the software decides","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":119,"section":"Plane mask: what the software decides","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":120,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":121,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":122,"section":"1. Where each driver request is issued","state":"To do"}
@@ -42,9 +43,9 @@
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":157,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":158,"section":"7. Keyboard and pointer devices","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":166,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":170,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":173,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#plane-mask-use","grade":"named-only","row":175,"section":"Plane mask use","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":170,"section":"Plane mask: what the software decides","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":173,"section":"Plane mask: what the software decides","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":175,"section":"Plane mask: what the software decides","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":176,"section":"3.3 Window ID bytes (established)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":177,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"devices/rad4/README.md#identity","grade":"named-only","row":178,"section":"Identity","state":"To do"}
@@ -55,7 +56,7 @@
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":228,"section":"No-DMA desktop path","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":242,"section":"Overlay drawing","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":249,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":259,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":259,"section":"Plane mask: what the software decides","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":269,"section":"Overlay drawing","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":284,"section":"No-DMA desktop path","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":299,"section":"No-DMA desktop path","state":"To do"}
@@ -87,27 +88,28 @@
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":1267,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":1268,"section":"BAR2: framebuffer and board registers","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1269,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1272,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1273,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":1272,"section":"Plane mask: what the software decides","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":1273,"section":"Plane mask: what the software decides","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1274,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1275,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1276,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":1278,"section":"BAR2: framebuffer and board registers","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":1279,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1282,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1283,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"devices/rad4/xserver-decode.md#plane-mask-use","grade":"named-only","row":1285,"section":"Plane mask use","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":1282,"section":"Plane mask: what the software decides","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":1283,"section":"Plane mask: what the software decides","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":1285,"section":"Plane mask: what the software decides","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":1286,"section":"3.3 Window ID bytes (established)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1287,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":1288,"section":"3.3 Window ID bytes (established)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1289,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1297,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":1296,"section":"Plane mask: what the software decides","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":1297,"section":"Plane mask: what the software decides","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#23-the-shadow-framebuffer","grade":"named-only","row":1464,"section":"2.3 The shadow framebuffer","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1484,"section":"No-DMA desktop path","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1487,"section":"No-DMA desktop path","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":1501,"section":"Overlay drawing","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1508,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1518,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":1518,"section":"Plane mask: what the software decides","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":1526,"section":"Overlay drawing","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1540,"section":"No-DMA desktop path","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1551,"section":"No-DMA desktop path","state":"To do"}

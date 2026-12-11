@@ -1,7 +1,7 @@
 // @generated from devices/rad4/registers.toml by defs-gen - do not edit, change the source
 // SPDX-License-Identifier: BSD-3-Clause
 // defs-gen 5
-// input sha256 41966f1bd72c1959f7ae6ad7fe24ed136ae73f0c96d4b97155353c46d9c3d511
+// input sha256 1f566d6a73be8d0db1c8af89dc03a1c4d254462d3492359700aad1efeef2c17e
 // RAD4 graphics head registers
 #![allow(dead_code)]
 #![allow(clippy::doc_markdown)]
@@ -542,16 +542,56 @@ pub mod board_control {
         }
     }
 }
-/// Sync control. The mode routine writes 1, or 0x23 when the EEPROM selector field equals 2. (established)
+/// Sync control (the data sheet's DTG control register). The mode routine writes 1 (pedestal only), or 0x23 (pedestal, sync on green, HSYNC forced on) wh (established)
 pub mod rgb561_sync_ctl {
     pub const WIDTH: u32 = 8;
     pub const OFFSET: u64 = 0x20;
+    pub mod hoe { // bits 5:5, established
+        pub const SHIFT: u32 = 5;
+        pub const MASK: u32 = 0x1;
+        pub const fn get(v: u32) -> u32 {
+            (v >> SHIFT) & MASK
+        }
+        pub const fn set(v: u32, x: u32) -> u32 {
+            (v & !(MASK << SHIFT)) | ((x & MASK) << SHIFT)
+        }
+    }
+    pub mod hpc { // bits 3:3, established
+        pub const SHIFT: u32 = 3;
+        pub const MASK: u32 = 0x1;
+        pub const fn get(v: u32) -> u32 {
+            (v >> SHIFT) & MASK
+        }
+        pub const fn set(v: u32, x: u32) -> u32 {
+            (v & !(MASK << SHIFT)) | ((x & MASK) << SHIFT)
+        }
+    }
+    pub mod sog { // bits 1:1, established
+        pub const SHIFT: u32 = 1;
+        pub const MASK: u32 = 0x1;
+        pub const fn get(v: u32) -> u32 {
+            (v >> SHIFT) & MASK
+        }
+        pub const fn set(v: u32, x: u32) -> u32 {
+            (v & !(MASK << SHIFT)) | ((x & MASK) << SHIFT)
+        }
+    }
+    pub mod bpe { // bits 0:0, established
+        pub const SHIFT: u32 = 0;
+        pub const MASK: u32 = 0x1;
+        pub const fn get(v: u32) -> u32 {
+            (v >> SHIFT) & MASK
+        }
+        pub const fn set(v: u32, x: u32) -> u32 {
+            (v & !(MASK << SHIFT)) | ((x & MASK) << SHIFT)
+        }
+    }
 }
-/// PLL VCO divider. M is bits 5 to 0 plus 65. Bits 7 to 6 hold the range code; that position is inferred, since it reproduces the clock field of all 13 d (established)
+/// PLL VCO divider. M is bits 5 to 0 plus 65. Bits 7 to 6 are the frequency range PFR: 0 is L = 4 (16.25 to 32 MHz), 1 is L = 2 (32.5 to 64), 2 is L = 1  (established)
 pub mod rgb561_pll_vco {
     pub const WIDTH: u32 = 8;
     pub const OFFSET: u64 = 0x21;
-    pub mod range_code { // bits 7:6, inferred
+    pub mod range_code { // bits 7:6, established
         pub const SHIFT: u32 = 6;
         pub const MASK: u32 = 0x3;
         pub const fn get(v: u32) -> u32 {
