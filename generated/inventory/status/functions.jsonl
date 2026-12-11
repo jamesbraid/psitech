@@ -137,7 +137,7 @@
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6065,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#dma","grade":"named-only","row":6066,"section":"DMA","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":6067,"section":"Rectangle fill and copy, read in full","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#attach-sequence-in-order","grade":"named-only","row":6075,"section":"Attach sequence, in order","state":"To do"}
+{"doc":"devices/rad4/README.md#the-top-byte-overlay-and-window-id","grade":"named-only","row":6075,"section":"The top byte: overlay and window ID","state":"To do"}
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6076,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"devices/rad4/modes.md#timing-words","grade":"named-only","row":6077,"section":"Timing words","state":"To do"}
 {"doc":"devices/rad4/modes.md#timing-words","grade":"named-only","row":6078,"section":"Timing words","state":"To do"}

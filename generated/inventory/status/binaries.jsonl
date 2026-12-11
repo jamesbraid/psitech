@@ -8,5 +8,5 @@
 {"doc":"software/firmware/rad4-option-rom.md#the-rad4-and-rad4-km-expansion-rom-image","grade":"named-only","row":18,"section":"The RAD4 and RAD4-KM expansion ROM image","state":"To do"}
 {"doc":"devices/rad4/README.md#sources","grade":"named-only","row":19,"section":"Sources","state":"To do"}
 {"doc":"software/firmware/console-selection.md#the-patch-against-stock","grade":"named-only","row":20,"section":"The patch against stock","state":"To do"}
-{"doc":"devices/rad4/modes.md#review-note","grade":"named-only","row":21,"section":"Review note","state":"To do"}
+{"doc":"devices/rad4/README.md#the-top-byte-overlay-and-window-id","grade":"named-only","row":21,"section":"The top byte: overlay and window ID","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":22,"section":"Hand-over to the kernel","state":"To do"}
