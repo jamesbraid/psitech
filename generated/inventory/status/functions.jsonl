@@ -131,6 +131,8 @@
 {"doc":"software/rad4/kernel-driver.md#interrupt-handler","grade":"understood","row":6045,"section":"Interrupt handler","state":"Done"}
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6047,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#registration-and-probe","grade":"named-only","row":6049,"section":"Registration and probe","state":"To do"}
+{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6053,"section":"Is there a drawing engine?","state":"To do"}
+{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6054,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#mapping-read-and-write","grade":"named-only","row":6055,"section":"Mapping, read and write","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":6059,"section":"Terminal (`ttyrdN`)","state":"To do"}
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6060,"section":"Is there a drawing engine?","state":"To do"}
