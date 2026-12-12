@@ -31,19 +31,24 @@
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":113,"section":"Loadable module","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":114,"section":"Loadable module","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":115,"section":"Loadable module","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":116,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"","grade":"named-only","row":117,"section":"","state":"To do"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":118,"section":"Loadable module","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":119,"section":"Loadable module","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":120,"section":"Loadable module","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":121,"section":"Loadable module","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":122,"section":"Loadable module","state":"Done"}
+{"doc":"","grade":"named-only","row":123,"section":"","state":"To do"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":124,"section":"Loadable module","state":"Done"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":131,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#43-the-overlay-visual-and-what-is-undecided","grade":"named-only","row":139,"section":"4.3 The overlay visual and what is undecided","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#41-visual-set","grade":"named-only","row":140,"section":"4.1 Visual set","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":141,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"","grade":"named-only","row":143,"section":"","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":144,"section":"6. Start-up and the scripts","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":145,"section":"6. Start-up and the scripts","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":146,"section":"6. Start-up and the scripts","state":"To do"}
+{"doc":"","grade":"named-only","row":148,"section":"","state":"To do"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":149,"section":"Loadable module","state":"Done"}
 {"doc":"software/rad4/xserver-paths.md#5-cursor-blanking-and-the-refresh-daemon","grade":"named-only","row":150,"section":"5. Cursor, blanking and the refresh daemon","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#5-cursor-blanking-and-the-refresh-daemon","grade":"named-only","row":151,"section":"5. Cursor, blanking and the refresh daemon","state":"To do"}
@@ -52,82 +57,151 @@
 {"doc":"software/rad4/xserver-paths.md#81-unbuffered-several-boards-in-one-server--nr-2-or--nr-3","grade":"named-only","row":156,"section":"8.1 Unbuffered, several boards in one server (`-nr 2` or `-nr 3`)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":157,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":158,"section":"7. Keyboard and pointer devices","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":162,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":166,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"","grade":"named-only","row":167,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":168,"section":"","state":"To do"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":170,"section":"Loadable module","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":171,"section":"Loadable module","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":173,"section":"Loadable module","state":"Done"}
+{"doc":"","grade":"named-only","row":174,"section":"","state":"To do"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":175,"section":"Loadable module","state":"Done"}
 {"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":176,"section":"3.3 Window ID bytes (established)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":177,"section":"1. Where each driver request is issued","state":"To do"}
 {"doc":"software/rad4/xserver-routines.md#loadable-module","grade":"understood","row":178,"section":"Loadable module","state":"Done"}
 {"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":179,"section":"3.3 Window ID bytes (established)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":180,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":183,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"","grade":"named-only","row":188,"section":"","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":198,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#23-the-shadow-framebuffer","grade":"named-only","row":205,"section":"2.3 The shadow framebuffer","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":216,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":217,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":220,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":225,"section":"No-DMA desktop path","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":228,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":231,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":242,"section":"Overlay drawing","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":249,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":257,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":259,"section":"Plane mask: what the software decides","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":260,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":269,"section":"Overlay drawing","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":284,"section":"No-DMA desktop path","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":299,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":385,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":410,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":411,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":416,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":452,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":453,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":455,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":470,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":482,"section":"BAR2: framebuffer and board registers","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":483,"section":"7. Keyboard and pointer devices","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":484,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":487,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":629,"section":"Rectangle fill and copy, read in full","state":"To do"}
 {"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"named-only","row":630,"section":"Terminal on the board","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#42-choosing-the-default-visual","grade":"named-only","row":686,"section":"4.2 Choosing the default visual","state":"To do"}
 {"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":690,"section":"`rad4_prog`: the programming tool","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":691,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":703,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":709,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":723,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":725,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":733,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":745,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1241,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#43-the-overlay-visual-and-what-is-undecided","grade":"named-only","row":1243,"section":"4.3 The overlay visual and what is undecided","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#41-visual-set","grade":"named-only","row":1244,"section":"4.1 Visual set","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1245,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":1247,"section":"6. Start-up and the scripts","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":1248,"section":"6. Start-up and the scripts","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#6-start-up-and-the-scripts","grade":"named-only","row":1249,"section":"6. Start-up and the scripts","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":869,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":978,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":987,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1072,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1090,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1108,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1157,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1162,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1168,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1169,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1170,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1205,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1241,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1243,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1244,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1245,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1246,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1247,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1248,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1249,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1251,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1252,"section":"Standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-paths.md#5-cursor-blanking-and-the-refresh-daemon","grade":"named-only","row":1253,"section":"5. Cursor, blanking and the refresh daemon","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#5-cursor-blanking-and-the-refresh-daemon","grade":"named-only","row":1254,"section":"5. Cursor, blanking and the refresh daemon","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1254,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":1257,"section":"7. Keyboard and pointer devices","state":"To do"}
-{"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":1258,"section":"BAR2: framebuffer and board registers","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#81-unbuffered-several-boards-in-one-server--nr-2-or--nr-3","grade":"named-only","row":1259,"section":"8.1 Unbuffered, several boards in one server (`-nr 2` or `-nr 3`)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1260,"section":"1. Where each driver request is issued","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1258,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1259,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1260,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":1261,"section":"7. Keyboard and pointer devices","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1263,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1267,"section":"Standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1268,"section":"Standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1269,"section":"Standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1270,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1271,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1272,"section":"Standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1273,"section":"Standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1274,"section":"Standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1275,"section":"Standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1276,"section":"Standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1277,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1278,"section":"Standalone server","state":"Done"}
-{"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":1279,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1279,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1280,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1281,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1282,"section":"Standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1283,"section":"Standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1284,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1285,"section":"Standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":1286,"section":"3.3 Window ID bytes (established)","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"named-only","row":1287,"section":"1. Where each driver request is issued","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#33-window-id-bytes-established","grade":"named-only","row":1288,"section":"3.3 Window ID bytes (established)","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1287,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1288,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1289,"section":"Standalone server","state":"Done"}
-{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":1296,"section":"Plane mask: what the software decides","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1292,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1296,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#standalone-server","grade":"understood","row":1297,"section":"Standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1300,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1353,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1361,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1363,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1457,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#23-the-shadow-framebuffer","grade":"named-only","row":1464,"section":"2.3 The shadow framebuffer","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1475,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1476,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1479,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1484,"section":"No-DMA desktop path","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1487,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1490,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":1501,"section":"Overlay drawing","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1508,"section":"No-DMA desktop path","state":"To do"}
-{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":1518,"section":"Plane mask: what the software decides","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1516,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":1518,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1519,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#overlay-drawing","grade":"named-only","row":1526,"section":"Overlay drawing","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1540,"section":"No-DMA desktop path","state":"To do"}
 {"doc":"devices/rad4/xserver-decode.md#no-dma-desktop-path","grade":"named-only","row":1551,"section":"No-DMA desktop path","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1633,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1657,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1658,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1663,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1687,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1688,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1690,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1717,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":1721,"section":"BAR2: framebuffer and board registers","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":1722,"section":"7. Keyboard and pointer devices","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1723,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"named-only","row":1725,"section":"Screen, input and drawing glue in the standalone server","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#43-the-overlay-visual-and-what-is-undecided","grade":"named-only","row":3911,"section":"4.3 The overlay visual and what is undecided","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#42-choosing-the-default-visual","grade":"named-only","row":5994,"section":"4.2 Choosing the default visual","state":"To do"}
+{"doc":"software/rad4/xserver-routines.md#screen-input-and-drawing-glue-in-the-standalone-server","grade":"understood","row":5994,"section":"Screen, input and drawing glue in the standalone server","state":"Done"}
 {"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":6001,"section":"`rad4_prog`: the programming tool","state":"To do"}
 {"doc":"software/rad4/xserver-routines.md#command-line-tools","grade":"understood","row":6005,"section":"Command-line tools","state":"Done"}
 {"doc":"software/rad4/xserver-routines.md#command-line-tools","grade":"understood","row":6010,"section":"Command-line tools","state":"Done"}

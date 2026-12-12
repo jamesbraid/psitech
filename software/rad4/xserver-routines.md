@@ -1,6 +1,6 @@
 # The X server's board layer, routine by routine
 
-The routines of the standalone X server and its loadable module that send driver requests. Both builds carry the same names; they differ only in addresses, and the module has no fill in `hfbInit`. Everything else in these two files is stock X server code (core requests, GLX, PEX, fonts, transports, the cfb and mfb drawing code) and is out of scope of the inventory because none of it stores a board register. A request number below is the driver's, and its effect is the row of the same number in the [request table](kernel-driver.md#request-handlers-by-address); the argument shapes and call conditions are in [xserver-paths.md](xserver-paths.md#1-where-each-driver-request-is-issued).
+The routines of the standalone X server and its loadable module that send driver requests, followed by the standalone server's screen, input and drawing glue, whose call lists were resolved through its import table; the module's copy of that glue has not been read. Both builds carry the same names; they differ only in addresses, and the module has no fill in `hfbInit`. Everything else in these two files is stock X server code (core requests, GLX, PEX, fonts, transports, the cfb and mfb drawing code) and is out of scope of the inventory because none of it stores a board register. A request number below is the driver's, and its effect is the row of the same number in the [request table](kernel-driver.md#request-handlers-by-address); the argument shapes and call conditions are in [xserver-paths.md](xserver-paths.md#1-where-each-driver-request-is-issued).
 
 Each entry names the address of the instruction that loads the request number into the argument register; the call itself is a jump-and-link through the ioctl stub within the next few instructions (the load sometimes sits in the delay slot of that jump). The request numbers and addresses were read from the listing of each build; the argument shapes come from the earlier call-site reading and were not re-read.
 
@@ -119,6 +119,99 @@ Each entry names the address of the instruction that loads the request number in
 - `paint_solid` in `rad4x-1.3k/usr/lib/X11/dyDDX/psitech.so` at 0x3fcaf7e8
   **Inferred.** sends request 119 (RECT_FILL) at 0x3fcaf90c to fill a window with a solid colour under
   the mask 0x00ffffff, or 0x0f000000 for an overlay window.
+
+## Screen, input and drawing glue in the standalone server
+
+These routines send no request themselves. Their call lists were resolved through the server's import table; the roles are read from the calls and, for the empty routines, from the instructions.
+
+- `AbortDDX` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x486560
+  **Established.** is empty: it is 8 bytes, a `jr ra` at 0x486560 and a no-op, so the server's abort
+  path sends no request and stores no register.
+- `ddxGiveUp` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x487e90
+  **Established.** is empty in the same way: 8 bytes, a `jr ra` at 0x487e90 and a no-op, so shutting
+  the server down sends no request and stores no register.
+- `InitInput` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x486e4c
+  **Inferred.** sets up the input side of the server: it calls `AddInputDevice` twice,
+  `RegisterKeyboardDevice`, `RegisterPointerDevice` and `miRegisterPointerDevice`, `mieqInit`,
+  `SetInputCheck`, `BSDsignal` (the SIGIO handler), `RegisterBlockAndWakeupHandlers`, `MakeAtom`,
+  `ChangeWindowProperty` and `miPointerAbsoluteCursor`. It sends no driver request itself.
+- `InitOutput` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x487218
+  **Inferred.** creates the screens: it calls `AddScreen` and `FatalError` (the failure path) and
+  nothing else, so the per-screen work is in the initialiser it hands to `AddScreen`.
+- `ProcessInputEvents` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x48738c
+  **Inferred.** drains the input queue: it calls `mieqProcessInputEvents` and `miPointerUpdate` and
+  nothing else in its 92 bytes.
+- `ddxProcessArgument` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x487e98
+  **Inferred.** parses the server's own command-line options with `strcmp` fifteen times and `atoi`
+  seven times; it sends no request.
+- `ddxUseMsg` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x488204
+  **Inferred.** prints the option help with `ErrorF` nine times; it sends no request.
+- `init_screen` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x4882e0
+  **Inferred.** initialises one screen: it calls `malloc`, `hfbInit` (which reads the mode and clears
+  the screen), `init_ramdac` (mask and screen on), `cfb32ScreenInit` twice,
+  `AllocateScreenPrivateIndex`, `miPointerInitialize` and `cfbCreateDefColormap`, and logs six
+  messages with `ErrorF`.
+- `close_screen` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x488680
+  **Inferred.** closes the screen: its only call is `close`, on the board device's descriptor, in 100
+  bytes.
+- `flush_screen` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x4887cc
+  **Inferred.** calls `BSDsignal`, `alarm` and `install_colormap`: its call list shows a timer signal
+  arming a colormap install; what it flushes beyond that was not read.
+- `move_cursor` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x4889a8
+  **Inferred.** calls `rad4_move_cursor` and nothing else in 52 bytes, which is how a pointer move
+  reaches the driver's cursor position request.
+- `cursor_off_screen` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x4889dc
+  **Established.** moves the pointer between neighbouring screens without a call: it compares the
+  screen index with the screen count at +68 of the screen table, picks the next or previous screen
+  entry at +76 or +68 and adds or subtracts the screen's width (halfword at +8) to the x coordinate
+  (0x488a28 to 0x488a74).
+- `cross_screen` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x488a80
+  **Inferred.** calls `rad4_cursor_onoff` and nothing else in 52 bytes, which is the cursor on or off
+  request when the pointer crosses to another screen, per the call-site page.
+- `hfbconstrain_cursor` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x48a358
+  **Established.** is empty: it stores its three arguments to the stack at 0x48a358 to 0x48a360 and
+  returns at 0x48a364, so no pointer constraint is applied.
+- `rad4_getline` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x489164
+  **Inferred.** reads a scanline by calling `rad4_getrect` three times; it is a wrapper of 1512 bytes
+  whose branches were not traced.
+- `rad4_putline` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x48974c
+  **Inferred.** writes a scanline by calling `rad4_putrect` three times and `ErrorF` three times; it
+  is a wrapper of 1544 bytes whose branches were not traced.
+- `rad4PostKbdEvent` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x48a650
+  **Inferred.** turns a key from the board into X events: it calls `LookupKeyboardDevice`,
+  `GetTimeInMillis` and `mieqEnqueue` four times.
+- `rad4PaintWindow` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x48aa80
+  **Inferred.** paints a window background and calls `paint_win_type` once, after reading a screen-
+  private pointer from the global table; it sends no request itself.
+- `rad4ClearToBackground` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x48ab04
+  **Inferred.** clears a window area to its background through three reads of the screen-private
+  pointer in the global table and no call, in 608 bytes.
+- `rad4GetSpans` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x48c0f0
+  **Inferred.** reads scanline spans from the screen: it calls `rad4_getline`, `mfbGetSpans`,
+  `cfb32GetSpans` and `FatalError`, choosing the reader by the drawable's depth.
+- `generate_palette` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x48c7b8
+  **Inferred.** builds the colour palette for a colormap and calls only `ErrorF` in 2832 bytes;
+  `install_colormap` calls it twice before the request 102 is sent.
+- `g1TellLostMap` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x48d498
+  **Inferred.** handles a colormap being uninstalled: it calls `FindWindowWithOptional`,
+  `LookupIDByType`, `repaint_win_type` and `TellLostMap`, repainting the window types of the
+  affected windows.
+- `install_colormap` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x48d984
+  **Inferred.** installs a colormap: it calls `generate_palette` twice, `WalkTree` four times and
+  `next_window_type`, and reads the screen-private pointer in the global table twice.
+- `rad4CopyWindow` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x48e2f0
+  **Inferred.** copies a window's contents without any call in 276 bytes; it reads the screen-private
+  pointer in the global table twice.
+- `rad4KbdGetMapping` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x48edc0
+  **Inferred.** returns the keyboard mapping in 444 bytes without any call.
+- `cfb32ValidateGC` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x4aaaa8
+  **Inferred.** validates a graphics context for 32-bit drawing: it calls `rad4_setmask` twice, which
+  sets the plane mask by request 120, and the stock `cfb32CopyPixmap`, `cfb32PadPixmap`,
+  `cfb32CopyRotatePixmap`, `cfb32ReduceRasterOp`, `cfb32MatchCommon`, `miComputeCompositeClip`,
+  `miCreateGCOps` and `miDestroyGCOps`.
+- `rad4InitVisuals` in `rad4x-1.3k/var/rad4/Xradsgi` at 0x783840
+  **Inferred.** builds the screen's visual list: it calls `Xalloc` three times, `memcpy` twice,
+  `ErrorF` and `FakeClientID`.
 
 ## Command-line tools
 
