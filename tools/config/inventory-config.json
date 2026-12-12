@@ -119,5 +119,31 @@
       "software/rad4/*.md",
       "software/rad1/*.md"
     ]
-  }
+  },
+  "scope": [
+    {
+      "binaries": [
+        "rad4x-1.3k/var/rad4/Xradsgi",
+        "rad4x-1.3k/usr/lib/X11/dyDDX/psitech.so"
+      ],
+      "patterns": [
+        "(?!(?:rad4.*|RAD4.*|hfb.*|ProcessInputEvents|SigIOHandler|cross_screen|g1TellGainedMap|g1TellLostMap|generate_palette|init_ramdac|install_bt463|install_colormap|move_cursor|paint_solid|paint_tile|paint_win_type|paint_window|repaint_win_type|save_screen|InitOutput|InitInput|AbortDDX|ddxGiveUp|ddxProcessArgument|ddxUseMsg|close_screen|init_screen|flush_screen|cursor_off_screen|cfb32ValidateGC|set_gamma)$).*"
+      ],
+      "reason": "X server core, GL, PEX, fonts, transports and stock cfb and mfb drawing code from public X11 sources: they reach the board only through the rad4 and hfb hooks and the routines kept in scope, which send driver requests or set up the screen"
+    },
+    {
+      "binaries": [
+        "rad4x-1.3k/usr/bin/rad4setres",
+        "rad4x-1.3k/var/rad4/rad4_X_knp",
+        "rad4x-1.3k/var/rad4/rad4_prog",
+        "rad4x-1.3k/var/rad4/rad4d"
+      ],
+      "names": [
+        "__start",
+        "_mcount",
+        "__istart"
+      ],
+      "reason": "C start-up and profiling stubs of the toolchain; they never touch the board"
+    }
+  ]
 }

@@ -2,9 +2,9 @@
   "elf_images": 19,
   "families": {},
   "images": 23,
-  "key": "a3afd7993dd6a588950026610d593b3a813da960b6eb4b5f04a7c987bab986f4",
+  "key": "cf3c730f5248a392074a976e096893caf28230268aad0ce2d0b41374bf4196a6",
   "parts": {
-    "config": "62ddeaf75e2ba6381b16b5176759704948ee84d69bc3242130ee221ad6fea8db",
+    "config": "fce08281af7d7235df3bb5d5622b566d4929f187fa37e9d81e700cf0b9ce2661",
     "families": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "inputs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "manifest": "1b7d606027d259b6114582371b23af5b4d2180b08714e73da5da87c8516677f2",
@@ -24,11 +24,24 @@
     "ucode": 0
   },
   "schema": 2,
-  "scope_report": [],
+  "scope_report": [
+    {
+      "binaries": "rad4x-1.3k/var/rad4/Xradsgi, rad4x-1.3k/usr/lib/X11/dyDDX/psitech.so",
+      "reason": "X server core, GL, PEX, fonts, transports and stock cfb and mfb drawing code from public X11 sources: they reach the board only through the rad4 and hfb hooks and the routines kept in scope, which send driver requests or set up the screen",
+      "rows": 5805,
+      "rule": 1
+    },
+    {
+      "binaries": "rad4x-1.3k/usr/bin/rad4setres, rad4x-1.3k/var/rad4/rad4_X_knp, rad4x-1.3k/var/rad4/rad4_prog, rad4x-1.3k/var/rad4/rad4d",
+      "reason": "C start-up and profiling stubs of the toolchain; they never touch the board",
+      "rows": 12,
+      "rule": 2
+    }
+  ],
   "sha256": {
     "binaries.jsonl": "ac960b38a0ed20689155248b35732aacb5e41f7c61505313de322698641ced7a",
     "families-check.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "functions.jsonl": "9262c1d726cc959c833e1631952ec45dee142191792eab94b5db7bf339ad5f17",
+    "functions.jsonl": "f783566ebc6fe9bb0e6b05283271253e2f3f7a6c1719787befcc2ca45503497d",
     "ioctls.jsonl": "ca6948966272e1c73b1b8440e13de7d7cc0b762e6c8771e6aa7259e17eca7992",
     "mmio.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "spec-registers.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
