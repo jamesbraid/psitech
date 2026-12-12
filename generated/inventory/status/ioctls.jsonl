@@ -1,9 +1,30 @@
-{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":3,"section":"Is there a drawing engine?","state":"To do"}
-{"doc":"devices/rad4/README.md#colour-output-chain-and-gamma","grade":"named-only","row":16,"section":"Colour output chain and gamma","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":17,"section":"`rad4_prog`: the programming tool","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":18,"section":"`rad4_prog`: the programming tool","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":19,"section":"`rad4_prog`: the programming tool","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":20,"section":"`rad4_prog`: the programming tool","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":21,"section":"`rad4_prog`: the programming tool","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":25,"section":"Rectangle fill and copy, read in full","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":29,"section":"Rectangle fill and copy, read in full","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":0,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":1,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":2,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":3,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":4,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":5,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":6,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":7,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":8,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":9,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":10,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":11,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":12,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":13,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":14,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":15,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":16,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":17,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":18,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":19,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":20,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":21,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":22,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":23,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":24,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":25,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":26,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":27,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":28,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":29,"section":"Request handlers by address","state":"Done"}

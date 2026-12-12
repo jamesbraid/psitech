@@ -56,6 +56,31 @@ Read in full from `rad4pciattach` (established unless stated). The BAR numbering
 
 Reading the init order gives these board accesses before first use (all established from the code unless noted): BAR0 `0x14`, `0x18`, `0x6c`, `0x40` read, `0x68`; board control through `init_RGB561` and the timing loaders; gamma tables; mask; framebuffer clear.
 
+### Register pointer block layout
+
+The block `rad4pciattach` fills (0x47c; the stores run from 0xed4 to 0x1098) is reached through the board record's field at +104 and holds 64-bit pointers into BAR2, each written as the base plus a constant. Every request handler below loads a port through it, so a program that wants to find register stores looks for two dependent loads, record +104 and then the block field, not for a constant offset. Read in full from the attach code (established); which fields the rest of the object loads was found by searching the disassembly for the load pairs, so "no load found" is inferred. The register names are those of [registers.toml](../../devices/rad4/registers.toml).
+
+| Block offset | Points at (BAR2 offset) | Register | Used by |
+|--:|---|---|---|
+| +0 and +8 | 0x800000 | flash window base | flash requests, attach (0xed4) |
+| +16 | 0x900000 | `rgb561_index_lo` | every RAMDAC access, for example the cursor handlers at 0x4f6c |
+| +24 | 0x910000 | `rgb561_index_hi` | the same, the high byte of the index |
+| +32 | 0x920000 | `rgb561_data` | single-cycle data port |
+| +40 | 0x930000 | `rgb561_data_multi` | multi-cycle data port (LUT, gamma and cursor tables) |
+| +48 | 0xa00000 | `timing_h0` | no load found in the object; +56 carries the same address and is the one the loader reads |
+| +56 | 0xa00000 | `timing_h0` | `load_horiz_video_timing_ram`, read at 0xb998 |
+| +64 | 0xa01000 | `timing_h1` | the same loader, 0xbb50 |
+| +72 | 0xa02000 | no register defined | no load found in the object |
+| +80 | 0xa03000 | `timing_h3` | the same loader, 0xbc9c |
+| +88 | 0xb00000 | `timing_v` | `load_vert_video_timing_ram`, read at 0xb7e8 |
+| +96 | 0xc00000 | no register defined | no load found in the object |
+| +104 | 0xd00000 | `plane_mask` | request 120, DMA start and end |
+| +112 | 0xe00000 | `km_mr` | the keyboard and mouse controller routines, for example `init_duart` at 0xc374 and `read_serial_A` at 0xcdd8, which adds 0x10000 for the channel A status register |
+| +120 and +128 | 0xf00000 | `board_control` | write pointer and read pointer, the same address |
+| +136 | none | 32-bit shadow of `board_control` | read and updated before each store through +120 |
+
+Two fields collide with the board record's own: the record's +56, +64 and +72 hold the BAR2, expansion ROM and BAR0 mappings, and its +104 holds this block. An automatic scan of register stores keyed on a displacement alone therefore cannot tell the mask pointer (block +104) from the block pointer (record +104); see [open-questions.md](../../questions/open-questions.md).
+
 ### Initialisation of the RAMDAC, in order
 
 `init_RGB561` writes the following through the index and data ports. Values are written one per register, the index advancing, through the single-cycle port for the first group (established, read in full). Register names and fields are the public RGB561 specification's (preliminary revision 1.1, pages 28 to 47, read for this page; the decode is established for the part and for the driver's writes):
@@ -148,6 +173,44 @@ On the buffered device every request that changes a register is applied to every
 | 134 | `RAD4_SET_OVERLAY_START` | rewrite all 256 entries of the overlay window attribute table (index 0x1400) with `((arg & 0xf) << 6) | 0x31` |
 | 135 | `RAD4_GETTIMING_EX` | return any record's geometry, or the current one for a negative index |
 | 140 | `RAD4_RECT_COPY` | rectangle copy (DMA only) |
+
+### Request handlers by address
+
+`rad4pciioctl` at 0x3138 subtracts 101 from the request, bounds it at 40 at 0x32b4 and jumps through a table of 40 eight-byte code pointers at offset 0x6d0 of the object's read-only data (read from the file and its relocations; established). The table below gives each entry's target and what the handler stores, with the record fields and pointer-block fields of the attach page. "Kind 3" is the buffered device (record +16 equal to 3). Ratings: established where the handler's stores and constants were read in the listing for this table, inferred where only the call sequence and constants were checked and the effect rests on the fuller reading above.
+
+| Request | Case address | What the case does | Grade |
+|--:|---|---|---|
+| 101 | 0x3314 | copies 256 words from the caller into the LUT shadow at record +2440, sets the load-pending flag at +2432 when it was clear, sets bit 1 of the `board_control` shadow (block +136), stores the shadow through block +120, and arms a 400,000 microsecond timer (constant at 0x3450, `itimeout` called at 0x347c). Kind 3 repeats it for every board at 0x333c | established |
+| 102 | 0x3668 | the same sequence with a start index clamped to 1023 at 0x369c and a count clamped to 1024 at 0x36bc | established |
+| 103 to 112 | 0x3a58, one shared case | builds a window attribute entry from a depth field (0x10, 0x20 and 0x30 at 0x3ae8, 0x3b18 and 0x3b28; 0 for 8 bits), type bits 2, 4 and 6 (at 0x3b64, 0x3bcc and 0x3bb8) and the LUT start shifted left 6 at 0x3bd8, stores it in the window shadow, and arms the frame-synchronised load of 101 with `itimeout` at 0x3d5c and 0x3f00 | inferred |
+| 113 | 0x3f54 | stores width (record +112), height (+116) and label (+120) at offsets 0, 4 and 8 of the caller's block; kind 3 stores the merged width and height from the driver's globals at 0x3f6c | established |
+| 114 | 0x4170 | takes the mode index from the low seven bits, calls `set_video_timing` at 0xb628 and `init_RGB561` at 0xb060 under the locks, clears the screen with `fill_fb` at 0xc19c and saves 40 bytes at serial EEPROM byte 88 with `seprom_write` at 0x439c | inferred |
+| 115 | 0x43bc | stores 0x36 to `rgb561_index_lo` and 0 to `rgb561_index_hi`, then x and y as low and high bytes to `rgb561_data` at 0x44a4; kind 3 also writes the cursor control register, 0x21 on the board that holds x and 0 on the others at 0x4520 | established |
+| 116 | 0x46e0 | stores index 0x0a11 (low) and 0x0a (high), then six colour bytes from the caller's block to `rgb561_data_multi` at 0x4760 | established |
+| 117 | 0x4984 | stores index 0x34 and the hot spot x and y low bytes to `rgb561_data` at 0x4a1c, then index 0x2000 and the pixel map through the single-cycle port, built from the caller's mask and image planes one bit at a time at 0x4ac4 | established |
+| 118 | 0x5630 | copies the 32-byte request block in at 0x563c, then runs `rect_bigx_move` at 0x7400 on kind 3 and `rad4_rect_dma_move` at 0x8000 otherwise, in the write direction | established |
+| 119 | 0x56a4 | runs `rect_bigx_fill` at 0x7b98 on kind 3 and `rad4_rect_dma_fill` at 0x8bf4 otherwise | established |
+| 120 | 0x5714 | returns when the argument equals the saved mask at record +136; otherwise stores it to `plane_mask` (block +104, 0x5768 to 0x5778) and saves it; kind 3 first runs `bigx_update` at 0xa640 twice and then stores the mask on every board at 0x5804 | established |
+| 121 | 0x5590 | copies the 32-byte request in at 0x559c, then stores the rectangle into the caller's buffer: calls `rect_bigx_move` on kind 3 at 0x55d8, otherwise `rad4_rect_dma_move` at 0x5604 or `rect_pio_move` at 0x5620 | inferred |
+| 122 | 0x4f30 | stores 0x30 to `rgb561_index_lo`, 0 to `rgb561_index_hi` and 0x21 to `rgb561_data` under the two locks at 0x4f64 | established |
+| 123 | 0x4fcc | the same index 0x30 at 0x5044 with data 0; kind 3 loops over the boards | established |
+| 124 | 0x5160 | for each board stores index 2, reads `rgb561_data`, selects index 2 again and stores the value with bit 0 set at 0x51d8 | established |
+| 125 | 0x5374 | for each board stores index 2, reads `rgb561_data`, selects index 2 again and stores the value ANDed with `-2`, which clears bit 0 of configuration 2, at 0x544c | established |
+| 126 | 0x58d8 | accepts the argument only when it is 6, 12 or 14 at 0x58dc, then replaces the low four bits of BAR0 offset 0x6c with it at 0x590c | established |
+| 127 | 0x5a54 | for the three gamma tables at index 0x3000, 0x3400 and 0x3800 stores 256 entries to `rgb561_data_multi`, each as `(v >> 2) & 0xff` then `(v << 6) & 0xff` at 0x5a88 | established |
+| 128 | 0x32e8 | on kind 3 only, calls `daemon` at 0xa47c with the argument; elsewhere does nothing | established |
+| 129 | 0x5cc8 | copies the request (16 bytes) and 128 data bytes in, stores 0xf84003c0 to BAR0 offset 0x18, sends the unlock bytes 0xaa, 0x55 and 0xa0 at 0x5db4, programs the sector with the address lanes swapped (`xori 3`, 0x5e08) and polls for completion up to 0x80000 times at 0x5e58; a failure returns 14 | established |
+| 130 | 0x602c | the same descriptor value at 0x60f0 and lane swap at 0x6144, reads 128 bytes of flash and copies them out at 0x61b4 | established |
+| 131 | 0x61e0 | copies the request and the buffer in, then calls `seprom_write` at 0x6230 | inferred |
+| 132 | 0x6264 | calls `seprom_read` at 0x62a0, copies the bytes out at 0x62d8, returns 14 on failure | inferred |
+| 133 | 0x6304 | stores the argument in the driver's `debug_level` word at 0x6308 and logs it with `cmn_err` at 0x631c | established |
+| 134 | 0x5944 | stores index 0x1400 (low) and 0x14 (high), then writes 256 entries of `((arg & 0xf) << 6) | 0x31` through `rgb561_data_multi` as `(v >> 2)` then `(v << 6)` at 0x5980 | established |
+| 135 | 0x3fc4 | takes the record index from the low seven bits at 0x3fd4, treats a negative index as the current record (0x4078, 0x4090) and stores that record's width, height and label in the caller's block at 0x4004 and 0x4028 | inferred |
+| 136 | 0x632c | shares the case of 136 to 139: logs "bad ioctl cmd" with `cmn_err` at 0x633c and stores the error 6 at 0x6344, so no register is touched | established |
+| 137 | 0x632c | shares the case of 136 to 139: logs "bad ioctl cmd" with `cmn_err` at 0x633c and stores the error 6 at 0x6344, so no register is touched | established |
+| 138 | 0x632c | shares the case of 136 to 139: logs "bad ioctl cmd" with `cmn_err` at 0x633c and stores the error 6 at 0x6344, so no register is touched | established |
+| 139 | 0x632c | shares the case of 136 to 139: logs "bad ioctl cmd" with `cmn_err` at 0x633c and stores the error 6 at 0x6344, so no register is touched | established |
+| 140 | 0x56e4 | returns without work on kind 3, otherwise calls `rad4_rect_dma_copy` at 0x5704 | established |
 
 The shipped header's mode names (`RAD4_1280_1K_72` is 0 and `RAD4_1280_1K_60` is 1, and so on up to index 6) disagree with the driver's mode table, where mode 0 is the 60 Hz label and mode 1 the 72 Hz label ([modes.md](../../devices/rad4/modes.md#the-mode-table)). The header lists only seven of the thirteen modes. Which is right for a real card is unknown; `rad4setres` and the factory-default note (index 1) agree with the table.
 

@@ -15,10 +15,10 @@ Done is a role written, graded and cited; Partial is located but not yet explain
 | Table | Rows | To do | Partial | Done | % Done | Copies |
 |---|---:|---:|---:|---:|---:|---:|
 | binaries | 23 | 23 | 0 | 0 | 0.0 | - |
-| functions | 360 | 359 | 0 | 1 | 0.3 | 364 (1) |
+| functions | 360 | 358 | 0 | 2 | 0.6 | 364 (2) |
 | mmio | 0 | 0 | 0 | 0 | 0.0 | - |
 | tokens | 0 | 0 | 0 | 0 | 0.0 | - |
-| ioctls | 30 | 30 | 0 | 0 | 0.0 | - |
+| ioctls | 30 | 0 | 0 | 30 | 100.0 | - |
 | ucode | 0 | 0 | 0 | 0 | 0.0 | - |
 | spec-registers | 0 | 0 | 0 | 0 | 0.0 | - |
 

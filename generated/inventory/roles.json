@@ -252,6 +252,7 @@
 "rad4d":["id is the refresh daemon", "id whole program read"],
 "rad4pci":["probe and attach in order the interrupt handler dma every ioctl mapping the character devices and the board s two helper paths the c configuration eeprom and the flash"],
 "rad4pciinit":["id registers the driver with the pci layer twice for id and id and then picks the dma mapping flags from the prefetch tunable established"],
+"rad4pciioctl":["id at # subtracts # from the request bounds it at # at # and jumps through a table of # eight byte code pointers at offset # of the object s read only data read from the file and its relocations"],
 "rad4pciopen":["a # by # pixel character cell terminal drawn by the cpu into the framebuffer with foreground id and background # # columns by # rows when the screen is large enough columns are the width over # rows the height over # with an upper cap of # and # centred"],
 "rad4setres":["id sets the mode through request # see modes md", "optional device argument id or id by default a mode number and options id id id id id with no number it lists modes request # per index"],
 "repaint_win_type":["id is what id and id call when a colormap is installed or removed"],

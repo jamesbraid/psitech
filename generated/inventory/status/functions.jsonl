@@ -1,11 +1,19 @@
 {"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":1,"section":"What it implies for a board model","state":"To do"}
 {"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":2,"section":"What it implies for a board model","state":"To do"}
 {"doc":"software/rad1/kernel-driver.md#review-note","grade":"named-only","row":3,"section":"Review note","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":15,"section":"Request handlers by address","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":17,"section":"Request handlers by address","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":21,"section":"Request handlers by address","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":22,"section":"Request handlers by address","state":"To do"}
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":23,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":30,"section":"Hand-over to the kernel","state":"To do"}
 {"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":46,"section":"What it implies for a board model","state":"To do"}
 {"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":47,"section":"What it implies for a board model","state":"To do"}
 {"doc":"software/rad1/kernel-driver.md#review-note","grade":"named-only","row":48,"section":"Review note","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":60,"section":"Request handlers by address","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":62,"section":"Request handlers by address","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":66,"section":"Request handlers by address","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":67,"section":"Request handlers by address","state":"To do"}
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":68,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":75,"section":"Hand-over to the kernel","state":"To do"}
 {"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":94,"section":"`rad4_prog`: the programming tool","state":"To do"}
@@ -134,11 +142,17 @@
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6053,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6054,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#mapping-read-and-write","grade":"named-only","row":6055,"section":"Mapping, read and write","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":6057,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":6059,"section":"Terminal (`ttyrdN`)","state":"To do"}
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6060,"section":"Is there a drawing engine?","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6061,"section":"Request handlers by address","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6062,"section":"Request handlers by address","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6064,"section":"Request handlers by address","state":"To do"}
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6065,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#dma","grade":"named-only","row":6066,"section":"DMA","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":6067,"section":"Rectangle fill and copy, read in full","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6073,"section":"Request handlers by address","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6074,"section":"Request handlers by address","state":"To do"}
 {"doc":"devices/rad4/README.md#the-top-byte-overlay-and-window-id","grade":"named-only","row":6075,"section":"The top byte: overlay and window ID","state":"To do"}
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6076,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"devices/rad4/modes.md#timing-words","grade":"named-only","row":6077,"section":"Timing words","state":"To do"}
@@ -166,8 +180,8 @@
 {"doc":"software/firmware/console-selection.md#items-not-examined","grade":"named-only","row":6123,"section":"Items not examined","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":6125,"section":"Terminal (`ttyrdN`)","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":6130,"section":"Terminal (`ttyrdN`)","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":6138,"section":"`rad4_prog`: the programming tool","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#rad4_rom-s-record-text-holding-a-two-image-pci-expansion-rom","grade":"named-only","row":6139,"section":"`rad4_rom`: S-record text holding a two-image PCI expansion ROM","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6138,"section":"Request handlers by address","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6139,"section":"Request handlers by address","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6143,"section":"Hand-over to the kernel","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6144,"section":"Hand-over to the kernel","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6145,"section":"Hand-over to the kernel","state":"To do"}

@@ -23,6 +23,12 @@
       "questions/README.md"
     ],
     "dumps": [],
+    "context": {
+      "ioctls": [
+        "ioctl",
+        "request"
+      ]
+    },
     "skip": [
       "generated/inventory/*",
       "devices/*/registers.md",
