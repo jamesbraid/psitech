@@ -185,7 +185,7 @@
 "RAD4InitBoard":["inferred looks the board up with id at # and stores # at record # # marking it initialised"],
 "RAD4InitCursor":["established is empty the body only saves its argument and returns # bytes with no calls"],
 "RAD4Reset":["established stores # at record # of the board list entry its argument names # clearing the initialised flag"],
-"RAD4TpBlankscreen":["established stores index # to id and # to id # # reads the data port at block # # reselects index # and writes the value back with bit # cleared by the mask # when its flag argument is non zero # and set with # when it is zero #"],
+"RAD4TpBlankscreen":["established the object has no symbol at #"],
 "RAD4TpCmov2i":["inferred sets the current drawing position words in id from its two arguments"],
 "RAD4TpColor":["inferred selects the drawing colour by loading the pixel value from the colour table into the current colour word in id"],
 "RAD4TpDrawbitmap":["inferred draws a # bit glyph in # bit rows bit # leftmost into the early buffer in the current colour and advances the current position by the glyph s advances"],
