@@ -3,8 +3,8 @@
 {"doc":"software/rad1/kernel-driver.md#review-note","grade":"named-only","row":3,"section":"Review note","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":15,"section":"Request handlers by address","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":17,"section":"Request handlers by address","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":21,"section":"Request handlers by address","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":22,"section":"Request handlers by address","state":"To do"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"named-only","row":21,"section":"Rectangle transfers, DMA and the buffered device","state":"To do"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"named-only","row":22,"section":"Rectangle transfers, DMA and the buffered device","state":"To do"}
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":23,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":30,"section":"Hand-over to the kernel","state":"To do"}
 {"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":46,"section":"What it implies for a board model","state":"To do"}
@@ -12,8 +12,8 @@
 {"doc":"software/rad1/kernel-driver.md#review-note","grade":"named-only","row":48,"section":"Review note","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":60,"section":"Request handlers by address","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":62,"section":"Request handlers by address","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":66,"section":"Request handlers by address","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":67,"section":"Request handlers by address","state":"To do"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"named-only","row":66,"section":"Rectangle transfers, DMA and the buffered device","state":"To do"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"named-only","row":67,"section":"Rectangle transfers, DMA and the buffered device","state":"To do"}
 {"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":68,"section":"Is there a drawing engine?","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":75,"section":"Hand-over to the kernel","state":"To do"}
 {"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":94,"section":"`rad4_prog`: the programming tool","state":"To do"}
@@ -71,7 +71,7 @@
 {"doc":"devices/rad4/README.md#bar2-framebuffer-and-board-registers","grade":"named-only","row":482,"section":"BAR2: framebuffer and board registers","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#7-keyboard-and-pointer-devices","grade":"named-only","row":483,"section":"7. Keyboard and pointer devices","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":629,"section":"Rectangle fill and copy, read in full","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":630,"section":"Rectangle fill and copy, read in full","state":"To do"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"named-only","row":630,"section":"Terminal on the board","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#42-choosing-the-default-visual","grade":"named-only","row":686,"section":"4.2 Choosing the default visual","state":"To do"}
 {"doc":"software/rad4/proms-and-kernel.md#rad4_prog-the-programming-tool","grade":"named-only","row":690,"section":"`rad4_prog`: the programming tool","state":"To do"}
 {"doc":"software/rad4/xserver-paths.md#84-merged-server-psitechso","grade":"named-only","row":709,"section":"8.4 Merged server (`psitech.so`)","state":"To do"}
@@ -132,61 +132,123 @@
 {"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6017,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
 {"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6030,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
 {"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6031,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6032,"section":"Keyboard, pointer and escape sequences","state":"To do"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"named-only","row":6032,"section":"Keyboard and mouse controller and its serial channels","state":"To do"}
 {"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6033,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6034,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":6034,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
 {"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6035,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#interrupt-handler","grade":"understood","row":6045,"section":"Interrupt handler","state":"Done"}
-{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6047,"section":"Is there a drawing engine?","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#registration-and-probe","grade":"named-only","row":6049,"section":"Registration and probe","state":"To do"}
-{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6053,"section":"Is there a drawing engine?","state":"To do"}
-{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6054,"section":"Is there a drawing engine?","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#mapping-read-and-write","grade":"named-only","row":6055,"section":"Mapping, read and write","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":6057,"section":"Request handlers by address","state":"Done"}
-{"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":6059,"section":"Terminal (`ttyrdN`)","state":"To do"}
-{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6060,"section":"Is there a drawing engine?","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6061,"section":"Request handlers by address","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6062,"section":"Request handlers by address","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6064,"section":"Request handlers by address","state":"To do"}
-{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6065,"section":"Is there a drawing engine?","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#dma","grade":"named-only","row":6066,"section":"DMA","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#rectangle-fill-and-copy-read-in-full","grade":"named-only","row":6067,"section":"Rectangle fill and copy, read in full","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6073,"section":"Request handlers by address","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6074,"section":"Request handlers by address","state":"To do"}
-{"doc":"devices/rad4/README.md#the-top-byte-overlay-and-window-id","grade":"named-only","row":6075,"section":"The top byte: overlay and window ID","state":"To do"}
-{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6076,"section":"Is there a drawing engine?","state":"To do"}
-{"doc":"devices/rad4/modes.md#timing-words","grade":"named-only","row":6077,"section":"Timing words","state":"To do"}
-{"doc":"devices/rad4/modes.md#timing-words","grade":"named-only","row":6078,"section":"Timing words","state":"To do"}
-{"doc":"devices/rad4/README.md#is-there-a-drawing-engine","grade":"named-only","row":6081,"section":"Is there a drawing engine?","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#initialisation-init_duart-established","grade":"named-only","row":6082,"section":"Initialisation (`init_duart`, established)","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6083,"section":"Transmit and receive","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6084,"section":"Transmit and receive","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6085,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6087,"section":"Transmit and receive","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6088,"section":"Transmit and receive","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6089,"section":"Transmit and receive","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6090,"section":"Transmit and receive","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6091,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6092,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6093,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6094,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6095,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6097,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#not-covered--unknown","grade":"named-only","row":6100,"section":"Not covered / unknown","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6101,"section":"Transmit and receive","state":"To do"}
-{"doc":"devices/rad4/km-controller.md#transmit-and-receive","grade":"named-only","row":6102,"section":"Transmit and receive","state":"To do"}
-{"doc":"software/firmware/console-selection.md#items-not-examined","grade":"named-only","row":6105,"section":"Items not examined","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#keyboard-pointer-and-escape-sequences","grade":"named-only","row":6106,"section":"Keyboard, pointer and escape sequences","state":"To do"}
-{"doc":"software/firmware/console-selection.md#items-not-examined","grade":"named-only","row":6123,"section":"Items not examined","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":6125,"section":"Terminal (`ttyrdN`)","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#terminal-ttyrdn","grade":"named-only","row":6130,"section":"Terminal (`ttyrdN`)","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6138,"section":"Request handlers by address","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":6139,"section":"Request handlers by address","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6143,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6144,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6145,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6146,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6147,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6148,"section":"Hand-over to the kernel","state":"To do"}
-{"doc":"software/rad4/proms-and-kernel.md#tporta-textport","grade":"named-only","row":6177,"section":"`tport.a` (textport)","state":"To do"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6046,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6047,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6048,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6049,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6050,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6051,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":6052,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6053,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6054,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6055,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6056,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6057,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6058,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6059,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6060,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":6061,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":6062,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":6063,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":6064,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":6065,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":6066,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":6067,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#ramdac-timing-and-framebuffer-set-up","grade":"understood","row":6068,"section":"RAMDAC, timing and framebuffer set-up","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#ramdac-timing-and-framebuffer-set-up","grade":"understood","row":6069,"section":"RAMDAC, timing and framebuffer set-up","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#ramdac-timing-and-framebuffer-set-up","grade":"understood","row":6070,"section":"RAMDAC, timing and framebuffer set-up","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":6071,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":6072,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":6073,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":6074,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#ramdac-timing-and-framebuffer-set-up","grade":"understood","row":6075,"section":"RAMDAC, timing and framebuffer set-up","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#ramdac-timing-and-framebuffer-set-up","grade":"understood","row":6076,"section":"RAMDAC, timing and framebuffer set-up","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#ramdac-timing-and-framebuffer-set-up","grade":"understood","row":6077,"section":"RAMDAC, timing and framebuffer set-up","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#ramdac-timing-and-framebuffer-set-up","grade":"understood","row":6078,"section":"RAMDAC, timing and framebuffer set-up","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#ramdac-timing-and-framebuffer-set-up","grade":"understood","row":6079,"section":"RAMDAC, timing and framebuffer set-up","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#ramdac-timing-and-framebuffer-set-up","grade":"located","row":6080,"section":"RAMDAC, timing and framebuffer set-up","state":"Partial"}
+{"doc":"software/rad4/driver-routines.md#ramdac-timing-and-framebuffer-set-up","grade":"located","row":6081,"section":"RAMDAC, timing and framebuffer set-up","state":"Partial"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6082,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6083,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6084,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6085,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6086,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6087,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6088,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6089,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6090,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6091,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6092,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6093,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6094,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6095,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6096,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6097,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6098,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6099,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6100,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6101,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6102,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6103,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#keyboard-and-mouse-controller-and-its-serial-channels","grade":"understood","row":6104,"section":"Keyboard and mouse controller and its serial channels","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6105,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6106,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6107,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6108,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6109,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6110,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6111,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6112,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6113,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6114,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6115,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6116,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6117,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6118,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6119,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6120,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6121,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6122,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6123,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6124,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6125,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6126,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6127,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6128,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6129,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6130,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6131,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6132,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6133,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6134,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6135,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6136,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#terminal-on-the-board","grade":"understood","row":6137,"section":"Terminal on the board","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#serial-eeprom","grade":"understood","row":6138,"section":"Serial EEPROM","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#serial-eeprom","grade":"understood","row":6139,"section":"Serial EEPROM","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#serial-eeprom","grade":"understood","row":6140,"section":"Serial EEPROM","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#serial-eeprom","grade":"understood","row":6141,"section":"Serial EEPROM","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#serial-eeprom","grade":"understood","row":6142,"section":"Serial EEPROM","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6143,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6144,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6145,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6146,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6147,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6148,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6149,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6150,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6151,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6152,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6153,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6154,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6155,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6156,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6157,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#early-textport-table","grade":"understood","row":6158,"section":"Early textport table","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":6177,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":6180,"section":"Hand-over to the kernel","state":"To do"}

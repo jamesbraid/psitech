@@ -26,6 +26,7 @@
 
 | Page | Title | Summary |
 |---|---|---|
+| [driver-routines.md](rad4/driver-routines.md) | rad4pci: the driver's routines, grouped | What each routine of the RAD4 kernel driver does, in the groups the object falls into, with the register stores of... |
 | [kernel-driver.md](rad4/kernel-driver.md) | rad4pci: the kernel driver, read through | What PsiTech's kernel driver for the RAD4 does, from the driver object in release 1.3k: probe and attach in order... |
 | [package.md](rad4/package.md) | PsiTech RAD4 release 1.3k package for IRIX 6.5 | What the vendor package contains and how its parts fit together. |
 | [proms-and-kernel.md](rad4/proms-and-kernel.md) | RAD4 in firmware images and kernel objects | Which firmware images and IRIX kernel objects know the PsiTech RAD4 (`12d1:0104`) and RAD4-KM (`12d1:0105`), how... |

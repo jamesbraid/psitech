@@ -1,7 +1,7 @@
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":0,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":1,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":2,"section":"Request handlers by address","state":"Done"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":3,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#ramdac-timing-and-framebuffer-set-up","grade":"understood","row":3,"section":"RAMDAC, timing and framebuffer set-up","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":4,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":5,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":6,"section":"Request handlers by address","state":"Done"}
@@ -27,4 +27,4 @@
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":26,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":27,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":28,"section":"Request handlers by address","state":"Done"}
-{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":29,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"understood","row":29,"section":"Rectangle transfers, DMA and the buffered device","state":"Done"}
