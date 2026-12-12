@@ -463,7 +463,7 @@ The 93C46 configuration EEPROM is bit-banged through the control register at BAR
   **Inferred.** sets the current drawing position words in `.sbss` from its two arguments; 52 bytes,
   no calls.
 - `RAD4TpBlankscreen` in `rad4x-1.3k/var/sysgen/boot/rad4pci.o` at 0x13904
-  **Established.** stores index 2 to `rgb561_index_lo` and 0 to `rgb561_index_hi` (0x13940, 0x13950),
+  **Established.** (The object has no symbol at 0x13904; the name is the inventory's label for this routine.) Stores index 2 to `rgb561_index_lo` and 0 to `rgb561_index_hi` (0x13940, 0x13950),
   reads the data port at block +32 (0x13960), reselects index 2 and writes the value back with bit 0
   cleared by the mask -2 when its flag argument is non-zero (0x1399c) and set with 0x1 when it is
   zero (0x139c0).
