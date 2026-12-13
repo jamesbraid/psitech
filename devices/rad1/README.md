@@ -1,5 +1,7 @@
 # rad1: PsiTech RAD1 board identity and register map
 
+Not the SGI RAD audio chip: the Octane's onboard audio ASIC and the PCI Digital Audio Board (PCI `10a9:0005`, hinv "Iris Audio Processor: version RAD") share the name only. Their analog audio (Octane and Octane2 onboard, board 12; none on the PCI board, board 13) and its converters are on [the chips repository's RAD1 audio page](https://github.com/jamesbraid/chips/blob/main/devices/rad1/facts-outside-registers.md).
+
 The RAD1 is PsiTech's low-cost PCI graphics card for the Origin 200: 8 MB of SGRAM, an HD-15 connector and a TI or 3Dlabs Permedia 2 family chip that carries its own RAMDAC. It has no bus bridge and no separate RAMDAC, which is the main difference from the [RAD4](../rad4/README.md). This page is the board's identity, address map and register summary. The register definitions are [registers.toml](registers.toml) and the generated table [registers.md](registers.md). The display modes and the settings sector are in [modes.md](modes.md). The software that drives the board is in [../../software/rad1/](../../software/rad1/package.md).
 
 Every fact carries one of three ratings: **established** (a published document, or a shipped binary or driver read in full, cited), **inferred** (a reasoned reading: what the software assumes about the board where the read was partial, approximations, and emulator runs, which show model behaviour and not hardware) and **unknown** (nothing published or shipped decides it). `registers.toml` uses the same three grades, and each entry's doc text names its source.

@@ -1,6 +1,6 @@
 # rad4: PsiTech RAD4 board identity and register map
 
-The RAD4 is a PCI graphics card with an 8 MB framebuffer, a PLX PCI 9060-compatible bus interface and an IBM RGB561-compatible RAMDAC. Its PCI IDs are `12d1:0104`; the RAD4-KM variant, with keyboard and mouse connectors on the card, is `12d1:0105`. This page is the board's identity, address map and register summary. The register definitions are [registers.toml](registers.toml) and the generated table [registers.md](registers.md). The display modes and the configuration EEPROM are in [modes.md](modes.md), the X server and driver findings in [xserver-decode.md](xserver-decode.md), and what draws text on the board, and why there is no VGA path, in [text-console.md](text-console.md).
+The RAD4 is a PCI graphics card with an 8 MB framebuffer, a PLX PCI 9060-compatible bus interface and an IBM RGB561-compatible RAMDAC. Its PCI IDs are `12d1:0104`; the RAD4-KM variant, with keyboard and mouse connectors on the card, is `12d1:0105`. This page is the board's identity, address map and register summary. The register definitions are [registers.toml](registers.toml) and the generated table [registers.md](registers.md). The display modes and the configuration EEPROM are in [modes.md](modes.md), the X server and driver findings in [xserver-decode.md](xserver-decode.md), and what draws text on the board, and why there is no VGA path, in [text-console.md](text-console.md). It is not the SGI RAD audio chip (PCI `10a9:0005`) of the Octane and the PCI Digital Audio Board, whose analog audio and converters are on [the chips repository's RAD1 audio page](https://github.com/jamesbraid/chips/blob/main/devices/rad1/facts-outside-registers.md).
 
 Every fact carries one of three ratings: **established** (a published document, or a shipped binary or driver read in full, cited), **inferred** (a reasoned reading: what the software assumes about the board where the read was partial, approximations, and emulator runs, which show model behaviour and not hardware) and **unknown** (nothing published or shipped decides it). `registers.toml` uses the same three grades, and each entry's doc text names its source.
 
@@ -190,6 +190,8 @@ The complete ordered list of the general initialisation, with every register dec
 The multi-cycle port loads every table with more than one byte per entry: two cycles for a window attribute or gamma entry (bits 9 to 2, then bits 1 to 0 in bits 7 to 6) and three for a colour or cursor table entry. The index advances once per complete entry, and writing either index register restarts a partial entry (established, RGB561 specification pages 1 and 4).
 
 ## Colour output chain and gamma
+
+In short: yes, the RAMDAC applies its gamma tables to every pixel whose window attribute selects them (everything but the cursor), and the driver's window table entries select them (datasheet pp. 1 to 3, driver initialisation). What ramp is loaded after the X server starts is unknown, and no desktop frame capture is held, so whether any frame was taken with a non-identity ramp cannot be said.
 
 Ratings as above. Datasheet pages are the printed pages of the IBM RGB561 architecture preliminary revision 1.1 (23 January 1995); the Library copy is image-only, so these were read from page images.
 
