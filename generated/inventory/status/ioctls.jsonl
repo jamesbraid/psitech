@@ -1,27 +1,27 @@
-{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":0,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"understood","row":1,"section":"1. Where each driver request is issued","state":"Done"}
-{"doc":"devices/rad4/modes.md#how-software-learns-and-changes-the-mode","grade":"named-only","row":2,"section":"How software learns and changes the mode","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":0,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":1,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":2,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/driver-routines.md#ramdac-timing-and-framebuffer-set-up","grade":"understood","row":3,"section":"RAMDAC, timing and framebuffer set-up","state":"Done"}
-{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":4,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
-{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":5,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
-{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":6,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
-{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"named-only","row":7,"section":"Rectangle transfers, DMA and the buffered device","state":"To do"}
-{"doc":"devices/rad4/README.md#plane-mask-what-the-software-decides","grade":"named-only","row":8,"section":"Plane mask: what the software decides","state":"To do"}
-{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":9,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":4,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":5,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":6,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":7,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":8,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":9,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":10,"section":"Request handlers by address","state":"Done"}
-{"doc":"software/rad4/xserver-paths.md#1-where-each-driver-request-is-issued","grade":"understood","row":11,"section":"1. Where each driver request is issued","state":"Done"}
-{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":12,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
-{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":13,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
-{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":14,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#ioctl-interface","grade":"named-only","row":15,"section":"Ioctl interface","state":"To do"}
-{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":16,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":11,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":12,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":13,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":14,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":15,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":16,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":17,"section":"Request handlers by address","state":"Done"}
-{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"named-only","row":18,"section":"Rectangle transfers, DMA and the buffered device","state":"To do"}
-{"doc":"software/rad4/driver-routines.md#rectangle-transfers-dma-and-the-buffered-device","grade":"named-only","row":19,"section":"Rectangle transfers, DMA and the buffered device","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":18,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":19,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":20,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":21,"section":"Request handlers by address","state":"Done"}
-{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":22,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
-{"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":23,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":22,"section":"Request handlers by address","state":"Done"}
+{"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":23,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":24,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":25,"section":"Request handlers by address","state":"Done"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"understood","row":26,"section":"Request handlers by address","state":"Done"}

@@ -213,7 +213,7 @@
 {"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6033,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
 {"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"named-only","row":6034,"section":"Registration, attach, detach and the four entry points of a node","state":"To do"}
 {"doc":"software/rad4/proms-and-kernel.md#ioc3_pckmo-keyboard-and-mouse-driver","grade":"named-only","row":6035,"section":"`ioc3_pckm.o` (keyboard and mouse driver)","state":"To do"}
-{"doc":"software/rad4/kernel-driver.md#interrupt-handler","grade":"named-only","row":6045,"section":"Interrupt handler","state":"To do"}
+{"doc":"software/rad4/kernel-driver.md#interrupt-handler","grade":"understood","row":6045,"section":"Interrupt handler","state":"Done"}
 {"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6046,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
 {"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6047,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
 {"doc":"software/rad4/driver-routines.md#registration-attach-detach-and-the-four-entry-points-of-a-node","grade":"understood","row":6048,"section":"Registration, attach, detach and the four entry points of a node","state":"Done"}
