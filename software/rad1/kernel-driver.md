@@ -123,7 +123,7 @@ The board node serves the framebuffer as a flat file: read and write at a 4-byte
 The settings sector is 128 bytes, offset 0xff00 of the 64 KiB flash. Programming one sector (software expectation, routine read in full):
 
 1. Reject an odd offset. (The check is meant to reject unaligned sectors; as built it tests bit 0 only, so a misaligned even offset is accepted.)
-2. Under the hardware and board locks, write byte 0xaa to byte 0x5556, 0x55 to byte 0x2aa9, and 0xa0 to byte 0x5556: the standard NOR-flash unlock and program command, with the addresses written XOR 3 because the bus lane swapping on this platform turns them into 0x5555 and 0x2aaa (inferred).
+2. Under the hardware and board locks, write byte 0xaa to byte 0x5556, 0x55 to byte 0x2aa9, and 0xa0 to byte 0x5556: the standard NOR-flash unlock and program command, with the addresses written XOR 3 because the bus lane swapping on this platform turns them into 0x5555 and 0x2aaa (inferred). The arithmetic fits exactly for a one-byte access: with the low two address bits XORed with 3, 0x5555 becomes 0x5556 and 0x2aaa becomes 0x2aa9, which are the literal offsets in the driver (inferred; whether the real Bridge applies that rule to this window is the Bridge page's question and was not measured on a RAD1).
 3. Write the 128 bytes of the sector, each at its offset, taking the source bytes with the index exclusive-ored with 3.
 4. Poll the last byte of the sector, up to 0x80000 times, until it reads back the byte just written (data polling).
 5. Verify the whole sector; a timeout or mismatch returns a fault. There is no erase.
