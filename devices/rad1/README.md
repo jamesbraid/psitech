@@ -37,7 +37,7 @@ No manual for the board was published, and no board photograph, schematic, parts
 | Board reference clock | 14.31818 MHz | inferred | every clock formula in the software uses 14318180 Hz, see [modes.md](modes.md) |
 | Flash | 64 KiB, byte-wide, JEDEC-style program sequence | established (size, sequence); inferred (the part) | the driver's own request size and unlock bytes |
 
-The chip register names are those of the public Permedia 2 documentation; the TI TVP4020 programmer's manual was not read for this page (the chip's reset, interrupt and error facts are in [behaviour.md](behaviour.md), from the Issue 6 hardware reference manual), so register meanings the public drivers and the shipped software do not show are unknown rather than filled from the manual.
+The chip register names are those of the public Permedia 2 documentation; the TI TVP4020 programmer's manual was not read for this page (the chip's reset, interrupt and error facts are in [behaviour.md](behaviour.md), from the Issue 6 hardware reference manual, Library root `irix-artifacts`, path `web.archive.org/vgamuseum.info/20241106143625/tvp4020_permedia_2_hardware_reference_manual_issue6.pdf`, read with `read_library`; Permedia 2 programmer's manual: root `irix-artifacts`, path `bitsavers.org/components/ti/TVP4020/local-copy/2156_TVP4020_PERMEDIA_2_Programmers_Reference_Manual_.pdf`), so register meanings the public drivers and the shipped software do not show are unknown rather than filled from the manual.
 
 ## Where it runs
 
@@ -78,7 +78,7 @@ The chip's register region follows the public Permedia 2 layout. Blocks the soft
 | 0x63c4 | SVGA | one write that turns the legacy VGA core off |
 | 0x8000 to 0x93ff | graphics processor registers | the rectangle, point and trapezoid fills, copy, texture-copy and read-back setup |
 
-The software never touches the video-stream block, the reserved block or the byte-swapped alias of the graphics registers (established). Every offset the stock software uses appears in the shipped objects as a load or store offset or an index immediate; the one exception is the vertical-interrupt line register, which the shipped objects never access (inferred: the code that would use it is not built).
+The software never touches the video-stream block, the reserved block or the byte-swapped alias of the graphics registers (software expectation). Every offset the stock software uses appears in the shipped objects as a load or store offset or an index immediate; the one exception is the vertical-interrupt line register, which the shipped objects never access (inferred: the code that would use it is not built).
 
 ## What is not known
 

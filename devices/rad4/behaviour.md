@@ -8,7 +8,7 @@ Reset state, interrupts, errors, ordering, byte order and the arithmetic the RAD
 |---|---|---|
 | PLX interrupt control and status (BAR0 0x68) | bits 8 (PCI interrupt enable) and 16 (local interrupt output enable) set, the rest clear | established for the chip (9060 data sheet Table 45) |
 | DMA command and status (0x128: channel 0 in bits 7 to 0, channel 1 in bits 15 to 8) | Done bit (bit 4 of each channel) set | established for the chip (9060 data sheet Table 57) |
-| PLX mailbox word 0 | zero with the shipped serial EEPROM image, which loads zero; a real card's value is unknown | established for the image, unknown for a card |
+| PLX mailbox word 0 | zero with the shipped serial EEPROM image, which loads zero; a real card's value is unknown | software expectation for the image, unknown for a card |
 | Board-local registers (BAR2 from 0xa00000: timing banks, board control 0xf00000, mask 0xd00000, RAMDAC state) | unknown | unknown |
 | Cold, warm and PCI-function reset | unknown | unknown |
 
