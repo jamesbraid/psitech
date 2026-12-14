@@ -75,7 +75,7 @@ The chip's register region follows the public Permedia 2 layout. Blocks the soft
 | 0x2000 | output FIFO | sync tags and read-back words |
 | 0x3000 to 0x3080 | video timing | screen base, stride, horizontal and vertical counts, video control |
 | 0x4000 to 0x407f | RAMDAC ports | palette, indexed-register ports, cursor ports; the two chips lay these out differently |
-| 0x63c4 | SVGA | one write that turns the legacy VGA core off |
+| 0x6000 to 0x6fff | SVGA control | only offset 0x63c4 is written (one write that turns the legacy VGA core off); the rest of the block is never accessed by the stock software (software expectation) |
 | 0x8000 to 0x93ff | graphics processor registers | the rectangle, point and trapezoid fills, copy, texture-copy and read-back setup |
 
 The software never touches the video-stream block, the reserved block or the byte-swapped alias of the graphics registers (software expectation). Every offset the stock software uses appears in the shipped objects as a load or store offset or an index immediate; the one exception is the vertical-interrupt line register, which the shipped objects never access (inferred: the code that would use it is not built).

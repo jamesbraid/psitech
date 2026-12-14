@@ -14,7 +14,7 @@ The driver holds 13 mode records of 40 bytes, big-endian, in its data; the count
 | 16 to 23 | horizontal total, blank, parameter 2, parameter 3, in four-pixel words | horizontal timing loader |
 | 24 to 31 | vertical total, blank, parameter 2, parameter 3, in lines | vertical timing loader |
 | 32 to 35 | pixel clock in Hz | no reader found |
-| 36, 37 | RGB561 index 0x21 and 0x22 bytes (PLL) | the mode routine |
+| 36, 37 | RGB561 index 0x21 and 0x22 bytes (PLL) | the mode routine, `set_video_timing` at 0xb628: the index store is at 0xb678 and the data stores at 0xb698 and 0xb6ac ([driver-routines.md](../../software/rad4/driver-routines.md)) |
 
 | Mode | Geometry | Label (Hz) | Row stride (bytes) | PLL bytes (0x21, 0x22) | Clock field (Hz) | H total, V total |
 |--:|---|--:|--:|---|--:|---|
