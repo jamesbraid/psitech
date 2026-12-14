@@ -37,7 +37,7 @@ No manual for the board was published, and no board photograph, schematic, parts
 | Board reference clock | 14.31818 MHz | inferred | every clock formula in the software uses 14318180 Hz, see [modes.md](modes.md) |
 | Flash | 64 KiB, byte-wide, JEDEC-style program sequence | established (size, sequence); inferred (the part) | the driver's own request size and unlock bytes |
 
-The chip register names are those of the public Permedia 2 documentation; the TI TVP4020 programmer's manual was not read for this page, so register meanings the public drivers and the shipped software do not show are unknown rather than filled from the manual.
+The chip register names are those of the public Permedia 2 documentation; the TI TVP4020 programmer's manual was not read for this page (the chip's reset, interrupt and error facts are in [behaviour.md](behaviour.md), from the Issue 6 hardware reference manual), so register meanings the public drivers and the shipped software do not show are unknown rather than filled from the manual.
 
 ## Where it runs
 
