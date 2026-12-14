@@ -4,6 +4,8 @@ Not the SGI RAD audio chip: the Octane's onboard audio ASIC and the PCI Digital 
 
 The RAD1 is PsiTech's low-cost PCI graphics card for the Origin 200: 8 MB of SGRAM, an HD-15 connector and a TI or 3Dlabs Permedia 2 family chip that carries its own RAMDAC. It has no bus bridge and no separate RAMDAC, which is the main difference from the [RAD4](../rad4/README.md). This page is the board's identity, address map and register summary. The register definitions are [registers.toml](registers.toml) and the generated table [registers.md](registers.md). The display modes and the settings sector are in [modes.md](modes.md). The software that drives the board is in [../../software/rad1/](../../software/rad1/package.md).
 
+Also called: RAD1 Graphics Head, `rad1pci`, the Permedia 2 board. Behaviour (reset, interrupts, errors, ordering): [behaviour.md](behaviour.md).
+
 Every fact carries one of three ratings: **established** (a published document, or a shipped binary or driver read in full, cited), **inferred** (a reasoned reading: what the software assumes about the board where the read was partial, approximations, and emulator runs, which show model behaviour and not hardware) and **unknown** (nothing published or shipped decides it). `registers.toml` uses the same three grades, and each entry's doc text names its source.
 
 ## Sources
@@ -85,3 +87,24 @@ See [../../questions/open-questions.md](../../questions/open-questions.md) for t
 ## Review note
 
 Independent review, 2026-11-21 (not the author). The ratings converted from the retired six-rating scheme were sampled (see [../../AGENTS.md](../../AGENTS.md)); the sampled rows in this page read consistently with their evidence. The 6.5.4 first-release claim rests on media listings this review could not re-open (only the 6.5.22 discs and the 6.5.30 first disc are on hand), so it is carried as written; the 6.5.30 archive hash and size in `references/binaries.md` were re-checked.
+
+## Behaviour checklist
+
+| Section | Answer |
+|---|---|
+| register map | [Region Zero](#region-zero) and [registers.md](registers.md#registers) |
+| reset values | [Reset values](behaviour.md#reset-values) |
+| bring-up sequence | [Chip initialisation](../../software/rad1/kernel-driver.md#chip-initialisation) and [PROM board initialisation](../../software/rad1/textport.md#prom-board-initialisation) |
+| interrupts | [Interrupts](behaviour.md#interrupts) |
+| DMA and descriptor formats | [Bypass DMA registers](behaviour.md#bypass-dma-registers); no descriptor chain exists, [DMA](../../software/rad1/kernel-driver.md#dma) |
+| byte order | [Byte order](behaviour.md#byte-order) |
+| error behaviour | [Error behaviour](behaviour.md#error-behaviour) |
+| timing and ordering | [Timing and ordering](behaviour.md#timing-and-ordering) |
+| revision differences | [Revision differences](behaviour.md#revision-differences) |
+| software expectations | [Kernel driver](../../software/rad1/kernel-driver.md) and [textport](../../software/rad1/textport.md) |
+| pixel formats and arithmetic | [Pixel formats and arithmetic](behaviour.md#pixel-formats-and-arithmetic) |
+| algorithms | [Algorithms](behaviour.md#algorithms) |
+| errata and driver workarounds | [Errata and driver workarounds](behaviour.md#errata-and-driver-workarounds) |
+| board wiring | [Board wiring](behaviour.md#board-wiring) |
+
+Checklist: complete
