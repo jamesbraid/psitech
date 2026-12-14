@@ -4,7 +4,7 @@ How the driver picks and programs a display mode, from the driver and the `rad4s
 
 ## The mode table
 
-The driver holds 13 mode records of 40 bytes, big-endian, in its data; the count, 13, sits beside them (established, read from the binary). Each record:
+The driver holds 13 mode records of 40 bytes, big-endian, in its data; the count, 13, sits beside them (established, read from the binary). In the Origin 200 and Octane-class driver object the records start at file offset 0x14aa0 and the count is at 0x16280. Each record:
 
 | Bytes | Field | Use found in the driver |
 |---|---|---|
