@@ -11,7 +11,7 @@ Established for the chip (manual, Region 0 control registers, section 3.2):
 | ResetStatus | 0x00 | 0; writing it starts a software reset of everything except the PCI interface; bit 31 reads 1 until the reset finishes |
 | IntEnable | 0x08 | 0 (every interrupt source disabled) |
 | IntFlags | 0x10 | 0 |
-| InFIFOSpace | 0x18 | 0x20 (32 free words); the same manual calls the input FIFO 256 words deep, so the reset count and the depth disagree and which a fresh chip reads is unknown. Both stock drivers wait for 100 free entries before the first initialisation, so the count must reach at least 100 on the board (inferred) |
+| InFIFOSpace | 0x18 | 0x20 (32 free words); the same manual calls the input FIFO 256 words deep, so the reset count and the depth disagree and which a fresh chip reads is unknown: a read of the register on a freshly reset board before any write, or a chip errata note on the FIFO depth, would settle it (the model's choice is its own). Both stock drivers wait for 100 free entries before the first initialisation, so the count must reach at least 100 on the board (inferred) |
 | OutFIFOWords | 0x20 | 0; the output FIFO is 8 words deep (manual section 2.2) |
 | VClkCtl | 0x40 | 0 (bits 0 and 1 select the pixel-clock PLL register set, bits 2 to 9 are the PCI clocks counted between RAMDAC accesses; section 3.2.9) |
 | ErrorFlags | 0x38 | 0 |
