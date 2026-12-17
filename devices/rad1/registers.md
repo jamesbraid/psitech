@@ -1,7 +1,7 @@
 <!-- generated from devices/rad1/registers.toml by defs-gen - do not edit, change the source -->
 <!-- SPDX-License-Identifier: BSD-3-Clause -->
 <!-- defs-gen 5 -->
-<!-- input sha256 a9a892a647d6a57b2df92f69c6bbdb08055de7deec89f257a352440128d5323d -->
+<!-- input sha256 fd4da3172908ffba0d358e42281b8ac6d605c90b12aeb33c8111c53bfe43cf57 -->
 
 # RAD1 graphics head registers
 
@@ -539,7 +539,7 @@ Palette read address. Software use: written 0 before a palette load.
 
 ### Register `vga_control`
 
-SVGA control (name ours). Software use: written 0x40 before the mode is set, to turn the legacy VGA core off.
+SVGA sequencer index port (legacy port 0x3c4, aliased into the register window; manual section 3.5.2). Software use: one 32-bit store of 0x40 before the mode is set, intended to turn the legacy VGA core off. In the manual the extended SVGA control register is sequencer index 5 reached through this port and its data port at 0x3c5 (section 3.5.3), and 0x40 is the value with only its EnableVTG bit set; how one store of 0x40 to the index port selects index 5 is not stated, so the effect is unknown.
 
 ### Register `start_x_dom`
 
@@ -735,7 +735,7 @@ Dither mode. Written with the unit enable bit set at init.
 
 ### Register `fb_software_write_mask`
 
-Framebuffer software write mask. Written all ones at init; the rectangle fill and copy paths put the caller's mask here.
+Framebuffer software write mask. Written all ones once, at init, and never again; the caller's plane mask goes to the hardware write mask instead.
 
 ### Register `logical_op_mode`
 
@@ -791,7 +791,7 @@ Framebuffer write mode: write enable, and the upload-to-host bit for a read-back
 
 ### Register `fb_hard_write_mask`
 
-Framebuffer hardware write mask. Written all ones at init and 0x00ffffff afterwards.
+Framebuffer hardware write mask. Written all ones at init. The programmed-I/O rectangle move and the patched fill and copy then write the caller's mask here, and every path restores 0x00ffffff afterwards.
 
 ### Register `fb_block_color`
 

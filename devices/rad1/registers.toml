@@ -597,7 +597,7 @@ width = 32
 grade = "inferred"
 name_source = "ours"
 from = "PsiTech RAD1 kernel driver and IO6 PROM textport (IRIX 6.5.30)"
-doc = "SVGA control (name ours). Software use: written 0x40 before the mode is set, to turn the legacy VGA core off."
+doc = "SVGA sequencer index port (legacy port 0x3c4, aliased into the register window; manual section 3.5.2). Software use: one 32-bit store of 0x40 before the mode is set, intended to turn the legacy VGA core off. In the manual the extended SVGA control register is sequencer index 5 reached through this port and its data port at 0x3c5 (section 3.5.3), and 0x40 is the value with only its EnableVTG bit set; how one store of 0x40 to the index port selects index 5 is not stated, so the effect is unknown."
 
 # Region Zero: GP registers
 
@@ -1089,7 +1089,7 @@ width = 32
 grade = "established"
 name_source = "public"
 name_cite = "xf86-video-glint src/glint_regs.h (X.Org); Linux include/video/permedia2.h"
-doc = "Framebuffer software write mask. Written all ones at init; the rectangle fill and copy paths put the caller's mask here."
+doc = "Framebuffer software write mask. Written all ones once, at init, and never again; the caller's plane mask goes to the hardware write mask instead."
 
 [registers.logical_op_mode]
 space = "rz"
@@ -1229,7 +1229,7 @@ width = 32
 grade = "established"
 name_source = "public"
 name_cite = "xf86-video-glint src/glint_regs.h (X.Org); Linux include/video/permedia2.h"
-doc = "Framebuffer hardware write mask. Written all ones at init and 0x00ffffff afterwards."
+doc = "Framebuffer hardware write mask. Written all ones at init. The programmed-I/O rectangle move and the patched fill and copy then write the caller's mask here, and every path restores 0x00ffffff afterwards."
 
 [registers.fb_block_color]
 space = "rz"

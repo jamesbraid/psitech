@@ -2,7 +2,7 @@
 <!-- generated from devices/rad1/registers.toml by defs-gen - do not edit, change the source -->
 <!-- SPDX-License-Identifier: BSD-3-Clause -->
 <!-- defs-gen 5 -->
-<!-- input sha256 a9a892a647d6a57b2df92f69c6bbdb08055de7deec89f257a352440128d5323d -->
+<!-- input sha256 fd4da3172908ffba0d358e42281b8ac6d605c90b12aeb33c8111c53bfe43cf57 -->
 <genxml unit="rad1" prefix="RAD1" title="RAD1 graphics head registers">
   <doc>Registers of the PsiTech RAD1 PCI graphics board as the stock IRIX 6.5 kernel driver and the IO6 PROM textport use them. The board's chip is a TI TVP4020 (Permedia 2) or a 3Dlabs Permedia 2V, so every register here is a chip register: Region Zero (the 128 KiB register region) and the RAMDAC registers the chip holds behind its index ports. Names come from public X.Org and Linux drivers for those chips; the offsets are confirmed against the shipped objects. Grades here are the three the definition format allows: established covers what a public source or the shipped binaries state outright (the doc says which), inferred covers inferences and approximations, with the limit stated in the doc.</doc>
   <space name="rz" unit="byte"/>
@@ -264,7 +264,7 @@
     <doc>Palette read address. Software use: written 0 before a palette load.</doc>
   </struct>
   <struct name="VGA_CONTROL" size="4" grade="inferred" register="yes" offset="0x63c4" access="rw" space="rz" reset="unknown">
-    <doc>SVGA control (name ours). Software use: written 0x40 before the mode is set, to turn the legacy VGA core off.</doc>
+    <doc>SVGA sequencer index port (legacy port 0x3c4, aliased into the register window; manual section 3.5.2). Software use: one 32-bit store of 0x40 before the mode is set, intended to turn the legacy VGA core off. In the manual the extended SVGA control register is sequencer index 5 reached through this port and its data port at 0x3c5 (section 3.5.3), and 0x40 is the value with only its EnableVTG bit set; how one store of 0x40 to the index port selects index 5 is not stated, so the effect is unknown.</doc>
   </struct>
   <struct name="START_X_DOM" size="4" grade="established" register="yes" offset="0x8000" access="rw" space="rz" reset="unknown">
     <doc>Start X of the dominant edge, 16.16 signed; also the X of a point.</doc>
@@ -411,7 +411,7 @@
     <doc>Dither mode. Written with the unit enable bit set at init.</doc>
   </struct>
   <struct name="FB_SOFTWARE_WRITE_MASK" size="4" grade="established" register="yes" offset="0x8820" access="rw" space="rz" reset="unknown">
-    <doc>Framebuffer software write mask. Written all ones at init; the rectangle fill and copy paths put the caller's mask here.</doc>
+    <doc>Framebuffer software write mask. Written all ones once, at init, and never again; the caller's plane mask goes to the hardware write mask instead.</doc>
   </struct>
   <struct name="LOGICAL_OP_MODE" size="4" grade="established" register="yes" offset="0x8828" access="rw" space="rz" reset="unknown">
     <doc>Logical operation mode: enable, operation, and the constant-write-data bit that makes fills use the write-data register. Software use.</doc>
@@ -453,7 +453,7 @@
     <doc>Framebuffer write mode: write enable, and the upload-to-host bit for a read-back.</doc>
   </struct>
   <struct name="FB_HARD_WRITE_MASK" size="4" grade="established" register="yes" offset="0x8ac0" access="rw" space="rz" reset="unknown">
-    <doc>Framebuffer hardware write mask. Written all ones at init and 0x00ffffff afterwards.</doc>
+    <doc>Framebuffer hardware write mask. Written all ones at init. The programmed-I/O rectangle move and the patched fill and copy then write the caller's mask here, and every path restores 0x00ffffff afterwards.</doc>
   </struct>
   <struct name="FB_BLOCK_COLOR" size="4" grade="established" register="yes" offset="0x8ac8" access="rw" space="rz" reset="unknown">
     <doc>Block colour for a fast fill.</doc>
