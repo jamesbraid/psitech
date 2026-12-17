@@ -6,16 +6,16 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 10,
+        "named-only": 11,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 15
+        "undocumented": 14
       },
       "multi_unit": 0,
       "out_of_scope": 0,
       "partial": 0,
       "pct_done": "0.0",
-      "pct_mentioned": "40.0",
+      "pct_mentioned": "44.0",
       "pct_partial_or_done": "0.0",
       "reused": 0,
       "rows": 25,
@@ -31,16 +31,16 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 1,
+        "named-only": 2,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 3
+        "undocumented": 2
       },
       "multi_unit": 0,
       "out_of_scope": 0,
       "partial": 0,
       "pct_done": "0.0",
-      "pct_mentioned": "25.0",
+      "pct_mentioned": "50.0",
       "pct_partial_or_done": "0.0",
       "reused": 0,
       "rows": 4,
@@ -106,16 +106,16 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 10,
+        "named-only": 11,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 15
+        "undocumented": 14
       },
       "multi_unit": 0,
       "out_of_scope": 0,
       "partial": 0,
       "pct_done": "0.0",
-      "pct_mentioned": "40.0",
+      "pct_mentioned": "44.0",
       "pct_partial_or_done": "0.0",
       "reused": 0,
       "rows": 25,
@@ -131,16 +131,16 @@
       "done": 0,
       "grades": {
         "located": 0,
-        "named-only": 1,
+        "named-only": 2,
         "no-software-dependency": 0,
         "understood": 0,
-        "undocumented": 3
+        "undocumented": 2
       },
       "multi_unit": 0,
       "out_of_scope": 0,
       "partial": 0,
       "pct_done": "0.0",
-      "pct_mentioned": "25.0",
+      "pct_mentioned": "50.0",
       "pct_partial_or_done": "0.0",
       "reused": 0,
       "rows": 4,
@@ -468,17 +468,17 @@
       "done": 174,
       "grades": {
         "located": 2,
-        "named-only": 70,
+        "named-only": 74,
         "no-software-dependency": 0,
         "understood": 174,
-        "undocumented": 114
+        "undocumented": 110
       },
       "multi_unit": 0,
       "out_of_scope": 5817,
       "partial": 2,
       "pct_done": "48.3",
       "pct_done_copies": "47.8",
-      "pct_mentioned": "68.3",
+      "pct_mentioned": "69.4",
       "pct_partial_or_done": "48.9",
       "reused": 0,
       "rows": 360,
@@ -493,15 +493,15 @@
       "done": 159,
       "grades": {
         "located": 2,
-        "named-only": 24,
+        "named-only": 26,
         "no-software-dependency": 0,
         "understood": 159,
-        "undocumented": 85
+        "undocumented": 83
       },
       "out_of_scope": 5454,
       "partial": 2,
       "pct_done": "58.9",
-      "pct_mentioned": "68.5",
+      "pct_mentioned": "69.3",
       "pct_partial_or_done": "59.6",
       "reused": 0,
       "rows": 270,
