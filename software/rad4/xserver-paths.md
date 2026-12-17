@@ -180,7 +180,7 @@ Screen saver: `save_screen`, the screen-record save-screen hook, treats mode 0 (
 
 So in buffered mode the guest sees two upload paths: immediate rectangle uploads for the requests the server issues, and a continuous full-frame upload by the daemon. Plain cfb32 stores to the shadow reach the board only through the daemon (inferred; no server code signals the driver after such stores).
 
-`rad4setres` (whole program read): optional device argument (`/dev/rad4` or `/dev/rad1` by default), a mode number, and options `-gamma`, `-rcmd`, `-hsp`, `-vsp`, `-sync`. With no number it lists modes (request 135 per index). It sets the mode with 114 and polarity and sync fields in its option bits (see modes.md), PCI read command with 126 and gamma with 127 (256 integers computed as a power of the normalised index; the scale constants were not decoded, Unverified).
+`rad4setres` (whole program read): optional device argument (`/dev/rad4` or `/dev/rad1` by default), a mode number, and options `-gamma`, `-rcmd`, `-hsp`, `-vsp`, `-sync`. With no number it lists modes (request 135 per index). It sets the mode with 114 and polarity and sync fields in its option bits (see modes.md), PCI read command with 126 and gamma with 127 (256 integers, entry i = trunc(pow(i / 255.0, 1 / g) * 1023.5), with g raised to 1e-5 when smaller; constants read from the program's small-data section, established for the routine at 0x10001080, inferred for the callee being the C library power function).
 
 ## 6. Start-up and the scripts
 
@@ -262,7 +262,6 @@ The type-3 branches of the dispatcher, the buffered server's drawing paths and t
 | Bit 5 pulse at type-3 open (open question 1) | the board-control register effects, which no shipped code decides |
 | How the host server calls `psitech.so` and what `-nodriver psitech,1280,1024` fields mean | the host server's binary, which is not in the package |
 | Type-3 mode-index width multiplier in request 135 | a re-read of the handler against the board-count variable's other uses |
-| Contents of the gamma scale constants in `rad4setres` | the program's constant pool |
 
 ## Review note
 

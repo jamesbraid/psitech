@@ -1,7 +1,7 @@
 // @generated from devices/rad4/registers.toml by defs-gen - do not edit, change the source
 // SPDX-License-Identifier: BSD-3-Clause
 // defs-gen 5
-// input sha256 62ca9c31996377dd31b09833f3dc389788e77268d62b47267f92cce9c3457a9e
+// input sha256 936924f7ede9f225bf808a95e7bb88bedbf42247b8cad0352dcdd85ae85ab1c6
 // RAD4 graphics head registers
 #![allow(dead_code)]
 #![allow(clippy::doc_markdown)]
@@ -12,7 +12,7 @@ pub mod rom_remap {
     pub const WIDTH: u32 = 32;
     pub const OFFSET: u64 = 0x14;
 }
-/// Local bus region descriptor. Software use: the driver writes 0xf84303c3 at attach, which selects a 32-bit local bus. (established)
+/// Local bus region descriptor. Software use: the driver writes 0xf84303c3 at attach, which selects a 32-bit local bus. A DMA start clears bit 22 and set (established)
 pub mod bus_region_descriptor {
     pub const WIDTH: u32 = 32;
     pub const OFFSET: u64 = 0x18;
@@ -21,6 +21,16 @@ pub mod bus_region_descriptor {
 pub mod mailbox {
     pub const WIDTH: u32 = 32;
     pub const OFFSET: u64 = 0x40;
+}
+/// Mailbox 1. Software use: when mailbox 0 is nonzero the RAD4-KM driver reads it as the code of the device on channel A of the keyboard and mouse contro (established)
+pub mod mailbox1 {
+    pub const WIDTH: u32 = 32;
+    pub const OFFSET: u64 = 0x44;
+}
+/// Mailbox 2. Same use as mailbox 1 for channel B. Mailbox 3 (0x4c) and words 4 to 7 are not touched by any shipped software. (established)
+pub mod mailbox2 {
+    pub const WIDTH: u32 = 32;
+    pub const OFFSET: u64 = 0x48;
 }
 /// Interrupt control and status, with the bits the driver uses. The driver ORs 0x50900 into it at attach whether or not pixel DMA is enabled. (established)
 pub mod intcsr {

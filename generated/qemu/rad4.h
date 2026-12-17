@@ -2,7 +2,7 @@
  * the source */
 /* SPDX-License-Identifier: BSD-3-Clause */
 /* defs-gen 5 */
-/* input sha256 62ca9c31996377dd31b09833f3dc389788e77268d62b47267f92cce9c3457a9e */
+/* input sha256 936924f7ede9f225bf808a95e7bb88bedbf42247b8cad0352dcdd85ae85ab1c6 */
 /* RAD4 graphics head registers */
 /* Names are RAD4_BOARD_*; name source: ours. */
 #ifndef HW_RAD4_BOARD_REGS_H
@@ -18,6 +18,12 @@ REG32(RAD4_BOARD_BUS_REGION_DESCRIPTOR, 0x18)
 
 /* established; name source: public (PLX PCI 9060 Data Sheet, version 1.2) */
 REG32(RAD4_BOARD_MAILBOX, 0x40)
+
+/* established; name source: public (PLX PCI 9060 Data Sheet, version 1.2) */
+REG32(RAD4_BOARD_MAILBOX1, 0x44)
+
+/* established; name source: public (PLX PCI 9060 Data Sheet, version 1.2) */
+REG32(RAD4_BOARD_MAILBOX2, 0x48)
 
 /* established; name source: public (PLX PCI 9060 Data Sheet, version 1.2) */
 REG32(RAD4_BOARD_INTCSR, 0x68)

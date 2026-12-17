@@ -1,11 +1,11 @@
 <!-- generated from devices/rad4/registers.toml by defs-gen - do not edit, change the source -->
 <!-- SPDX-License-Identifier: BSD-3-Clause -->
 <!-- defs-gen 5 -->
-<!-- input sha256 62ca9c31996377dd31b09833f3dc389788e77268d62b47267f92cce9c3457a9e -->
+<!-- input sha256 936924f7ede9f225bf808a95e7bb88bedbf42247b8cad0352dcdd85ae85ab1c6 -->
 
 # RAD4 graphics head registers
 
-Registers of the PsiTech RAD4 PCI graphics board (PCI 12d1:0104) as the vendor's IRIX 6.5 driver and X server use them: a PLX PCI 9060-compatible bus interface, board-local framebuffer, timing and control registers, and the RAMDAC's indexed registers. Grades here are the three the definition format allows. established covers what a public datasheet or the shipped binaries state outright, including what the driver does, and each doc says which. inferred covers inferences and approximations, with the limit stated in the doc.
+Registers of the PsiTech RAD4 PCI graphics board (PCI 12d1:0104) as the vendor's IRIX 6.5 driver and X server use them: a PLX PCI 9060-compatible bus interface, board-local framebuffer, timing and control registers, and the RAMDAC's indexed registers. Grades here are the three the definition format allows, and they say how an item was derived. established covers what a public datasheet or the shipped binaries state outright, including what the driver does, and each doc says which. inferred covers inferences and approximations, and a software expectation that the board may not share (what the driver needs, read from the binary, which says nothing certain about the hardware), with the limit stated in the doc. unknown is the third grade of the format; an item nothing decides is not defined as a register, and each doc names what it leaves unknown.
 
 Unit `rad4`, macro prefix `RAD4`.
 Default source: PLX PCI 9060 Data Sheet, version 1.2.
@@ -28,6 +28,8 @@ Every item has a grade: established, inferred or unknown. A grade says how the i
 | `rom_remap` | 0x14 | rw | 32 |  | bar0 | unknown | established | PLX PCI 9060 Data Sheet, version 1.2 |
 | `bus_region_descriptor` | 0x18 | rw | 32 |  | bar0 | unknown | established | PLX PCI 9060 Data Sheet, version 1.2 |
 | `mailbox` | 0x40 | rw | 32 |  | bar0 | unknown | established | PLX PCI 9060 Data Sheet, version 1.2 |
+| `mailbox1` | 0x44 | rw | 32 |  | bar0 | unknown | established | PLX PCI 9060 Data Sheet, version 1.2 |
+| `mailbox2` | 0x48 | rw | 32 |  | bar0 | unknown | established | PLX PCI 9060 Data Sheet, version 1.2 |
 | `intcsr` | 0x68 | rw | 32 |  | bar0 | 0x10100 (established; PLX PCI 9060 Data Sheet, version 1.2, Table 45 (bits 8 and 16 reset set)) | established | PLX PCI 9060 Data Sheet, version 1.2 |
 | `eeprom_ctl` | 0x6c | rw | 32 |  | bar0 | unknown | established | PLX PCI 9060 Data Sheet, version 1.2 |
 | `flash` | 0x800000 | rw | 8 | 65536 | bar2 | unknown | inferred | PsiTech RAD4 release 1.3k driver (flash sector requests) |
@@ -70,11 +72,19 @@ Expansion ROM remap register. Software use: the driver writes it once at attach,
 
 ### Register `bus_region_descriptor`
 
-Local bus region descriptor. Software use: the driver writes 0xf84303c3 at attach, which selects a 32-bit local bus.
+Local bus region descriptor. Software use: the driver writes 0xf84303c3 at attach, which selects a 32-bit local bus. A DMA start clears bit 22 and sets bit 19 and the end restores them; the flash routines write 0xf84003c0 and put the old value back; the interrupt handler, only when no DMA is running, stores (old & 0xfaf7ffff) | 0x400300, which leaves an attach-state value unchanged. The option ROM writes 0xf84303c3 on entry and leaves 0xf84003c0 on return. What the board does with the other field values is unknown.
 
 ### Register `mailbox`
 
-Mailbox 0. Software use: the driver reads it at attach and skips its own mode and RAMDAC setup when it is nonzero, because it takes that to mean a firmware initialiser has run, and writes zero to it at the end of every attach. What a real card holds here after power-on is unknown.
+Mailbox 0. Software use: the driver reads it at attach and skips its own mode and RAMDAC setup when it is nonzero, because it takes that to mean a firmware initialiser has run, and writes zero to it at the end of every attach. What a real card holds here after power-on is unknown; reading BAR0 0x40 on a card that no driver or ROM has touched would settle it. The same register family has eight words, 0x40 to 0x5c (PLX data sheet, section 4.4); software uses words 0 to 2 only, see mailbox1 and mailbox2.
+
+### Register `mailbox1`
+
+Mailbox 1. Software use: when mailbox 0 is nonzero the RAD4-KM driver reads it as the code of the device on channel A of the keyboard and mouse controller instead of probing: 0 none, 1 keyboard-like (the device answered the reset with 0xaa and then anything but 0x00), 2 mouse-like (0xaa then 0x00). The option ROM's second image is the inferred writer. The driver never writes it.
+
+### Register `mailbox2`
+
+Mailbox 2. Same use as mailbox 1 for channel B. Mailbox 3 (0x4c) and words 4 to 7 are not touched by any shipped software.
 
 ### Register `intcsr`
 
@@ -141,7 +151,7 @@ RAMDAC multi-cycle data port for tables whose entries are wider than a byte: two
 
 ### Register `timing_h0`
 
-Horizontal timing bank 0. Software use: the mode loader writes one word per four-pixel group of the horizontal total (at most 781 words in the driver's modes). The words are computed from the mode record by the loader, read in full, and bank 1 and the vertical bank are written the same way; the field names below are the loader's structure read against VESA-style timings (modes.md, timing words), not a hardware statement. The bank holds at least 781 words (the largest count a shipped mode stores); 1024 words is the room before the next bank, an upper bound only if the decode does not alias. Entries are 32-bit stores whose value uses only the low eight bits.
+Horizontal timing bank 0. Software use: the mode loader writes one word per four-pixel group of the horizontal total (at most 781 words in the driver's modes). The words are computed from the mode record by the loader, read in full, and bank 1 and the vertical bank are written the same way; the field names below are the loader's structure read against VESA-style timings (modes.md, timing words), not a hardware statement. The bank holds at least 781 words (the largest count a shipped mode stores); 1024 words (the count above) is the room before the next bank at the 4 KiB spacing, an upper bound only if the decode does not alias; the bank map is in the page README. Entries are 32-bit stores whose value uses only the low eight bits.
 
 Array of 1024 registers, stride 4.
 
@@ -256,7 +266,7 @@ Reset output port bits, same bits as km_opr_set. Written 0xff at initialisation.
 
 ### Register `board_control`
 
-Board control and status. Software use: the driver clears bit 5 while it programs a mode and sets it afterwards, sets bit 1 to ask for an interrupt at the next frame and clears it around DMA transfers, and its interrupt handler tests bit 5. That bit 5 reports a frame event only while bit 1 is set is inferred. Bit 7 is set whenever the keyboard and mouse controller has any interrupt enabled and cleared when none is. The status in bit 5 is read only by the interrupt handler, through a stored pointer, and bit 1 is cleared there when it is set. The physical effects are unknown.
+Board control and status. Software use: the driver clears bit 5 while it programs a mode and sets it afterwards, sets bit 1 to ask for an interrupt at the next frame and clears it around DMA transfers, and its interrupt handler tests bit 5. That bit 5 reports a frame event only while bit 1 is set is inferred. Bit 7 is set whenever the keyboard and mouse controller has any interrupt enabled and cleared when none is. The status in bit 5 is read only by the interrupt handler, through a stored pointer, and bit 1 is cleared there when it is set. The physical effects are unknown; whether bit 5 latches a frame event while bit 1 is clear would be settled by reading this register on a card with bit 1 clear across a frame, which no shipped software does.
 
 | Bits | Field | Grade | Values | Source | Description |
 |---|---|---|---|---|---|

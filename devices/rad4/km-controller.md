@@ -23,7 +23,7 @@ Run at attach when the mailbox is zero and the device is `0x105`. In order:
 5. Both channels: command 0x05 (enable receiver and transmitter).
 6. For each channel, detect the attached device: send 0xff (the PS/2 reset command, see below) and read the reply. A first reply byte of 0xaa followed by 0x00 marks a mouse (code 2); 0xaa followed by anything else marks a keyboard (code 1); no reply leaves the code 0. For a mouse, the channel is then reconfigured: command 0x1a, mode register 0x47, mode register 0x07, command 0x05. The codes are stored in the board state; in the same order the driver treats channel A first, channel B second.
 
-When the mailbox is nonzero the driver does not run this: it takes the codes from mailbox words 1 and 2 instead (BAR0 offsets 0x44 and 0x48), which means a firmware initialiser that ran first stored them there (established).
+When the mailbox is nonzero the driver does not run this: it takes the codes from mailbox words 1 and 2 instead (BAR0 offsets 0x44 and 0x48, `mailbox1` and `mailbox2` in [registers.toml](registers.toml)), which means a firmware initialiser that ran first stored them there (established that the driver reads them; software expectation that the option ROM's second image is the writer, [text-console.md](text-console.md)).
 
 ## Transmit and receive
 

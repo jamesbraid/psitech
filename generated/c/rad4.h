@@ -2,7 +2,7 @@
  * the source */
 /* SPDX-License-Identifier: BSD-3-Clause */
 /* defs-gen 5 */
-/* input sha256 62ca9c31996377dd31b09833f3dc389788e77268d62b47267f92cce9c3457a9e */
+/* input sha256 936924f7ede9f225bf808a95e7bb88bedbf42247b8cad0352dcdd85ae85ab1c6 */
 /* RAD4 graphics head registers */
 #ifndef RAD4_GEN_H
 #define RAD4_GEN_H
@@ -20,7 +20,12 @@
 
 /*
  * Local bus region descriptor. Software use: the driver writes 0xf84303c3 at
- * attach, which selects a 32-bit local bus.
+ * attach, which selects a 32-bit local bus. A DMA start clears bit 22 and sets
+ * bit 19 and the end restores them; the flash routines write 0xf84003c0 and put
+ * the old value back; the interrupt handler, only when no DMA is running,
+ * stores (old & 0xfaf7ffff) | 0x400300, which leaves an attach-state value
+ * unchanged. The option ROM writes 0xf84303c3 on entry and leaves 0xf84003c0 on
+ * return. What the board does with the other field values is unknown.
  */
 /* bus_region_descriptor: rw32, space bar0, reset unknown; PLX PCI 9060 Data
  * Sheet, version 1.2 */
@@ -30,11 +35,34 @@
  * Mailbox 0. Software use: the driver reads it at attach and skips its own mode
  * and RAMDAC setup when it is nonzero, because it takes that to mean a firmware
  * initialiser has run, and writes zero to it at the end of every attach. What a
- * real card holds here after power-on is unknown.
+ * real card holds here after power-on is unknown; reading BAR0 0x40 on a card
+ * that no driver or ROM has touched would settle it. The same register family
+ * has eight words, 0x40 to 0x5c (PLX data sheet, section 4.4); software uses
+ * words 0 to 2 only, see mailbox1 and mailbox2.
  */
 /* mailbox: rw32, space bar0, reset unknown; PLX PCI 9060 Data Sheet, version
  * 1.2 */
 #define RAD4_MAILBOX_OFFSET                          0x40u /* established */
+
+/*
+ * Mailbox 1. Software use: when mailbox 0 is nonzero the RAD4-KM driver reads
+ * it as the code of the device on channel A of the keyboard and mouse
+ * controller instead of probing: 0 none, 1 keyboard-like (the device answered
+ * the reset with 0xaa and then anything but 0x00), 2 mouse-like (0xaa then
+ * 0x00). The option ROM's second image is the inferred writer. The driver never
+ * writes it.
+ */
+/* mailbox1: rw32, space bar0, reset unknown; PLX PCI 9060 Data Sheet, version
+ * 1.2 */
+#define RAD4_MAILBOX1_OFFSET                         0x44u /* established */
+
+/*
+ * Mailbox 2. Same use as mailbox 1 for channel B. Mailbox 3 (0x4c) and words 4
+ * to 7 are not touched by any shipped software.
+ */
+/* mailbox2: rw32, space bar0, reset unknown; PLX PCI 9060 Data Sheet, version
+ * 1.2 */
+#define RAD4_MAILBOX2_OFFSET                         0x48u /* established */
 
 /*
  * Interrupt control and status, with the bits the driver uses. The driver ORs
@@ -153,8 +181,9 @@
  * full, and bank 1 and the vertical bank are written the same way; the field
  * names below are the loader's structure read against VESA-style timings
  * (modes.md, timing words), not a hardware statement. The bank holds at least
- * 781 words (the largest count a shipped mode stores); 1024 words is the room
- * before the next bank, an upper bound only if the decode does not alias.
+ * 781 words (the largest count a shipped mode stores); 1024 words (the count
+ * above) is the room before the next bank at the 4 KiB spacing, an upper bound
+ * only if the decode does not alias; the bank map is in the page README.
  * Entries are 32-bit stores whose value uses only the low eight bits.
  */
 /* timing_h0: rw32, space bar2, reset unknown; PsiTech RAD4 release 1.3k driver
@@ -393,7 +422,9 @@
  * inferred. Bit 7 is set whenever the keyboard and mouse controller has any
  * interrupt enabled and cleared when none is. The status in bit 5 is read only
  * by the interrupt handler, through a stored pointer, and bit 1 is cleared
- * there when it is set. The physical effects are unknown.
+ * there when it is set. The physical effects are unknown; whether bit 5 latches
+ * a frame event while bit 1 is clear would be settled by reading this register
+ * on a card with bit 1 clear across a frame, which no shipped software does.
  */
 /* board_control: rw32, space bar2, reset unknown; PsiTech RAD4 release 1.3k
  * driver */
