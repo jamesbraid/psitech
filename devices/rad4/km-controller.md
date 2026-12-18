@@ -4,7 +4,7 @@ How the kernel driver of release 1.3k drives the keyboard and mouse controller o
 
 ## Where it is
 
-The controller is in BAR2 of the board, not in a separate region: its register block starts at BAR2 plus 0xe00000, and register `n` of the sixteen is at that base plus `n * 0x10000` (established: the driver builds the pointer in its register block at attach, and every access to the controller goes through it). The earlier notes placed it in a BAR3 and listed 0xe00000 as a pointer with no found use; both are corrected here. The driver accesses it with aligned 32-bit loads and stores and uses only the low eight bits.
+The controller is in BAR2 of the board, not in a separate region: its register block starts at BAR2 plus 0xe00000, and register `n` of the sixteen is at that base plus `n * 0x10000` (established: the driver builds the pointer in its register block at attach, and every access to the controller goes through it).  The driver accesses it with aligned 32-bit loads and stores and uses only the low eight bits.
 
 ## The part
 
@@ -52,7 +52,7 @@ Owner's Guide, software revision 1.3, 15 November 1997 (established for what it 
 
 - The guide presents the RAD4 and the RAD4-KM as one product line ("RAD4 Graphics Head"), describing the 8 MB frame buffer and 200 MHz RAMDAC once for both identities. That the KM board's frame buffer, memory and RAMDAC are the same parts as the `12d1:0104` board's is inferred from that presentation only.
 - Roles: on an Origin 200 the RAD4 is the primary display; on an Origin 2000, which has no native keyboard and mouse port, the RAD4-KM is. On an O2 or Octane the RAD4-KM is the standalone-server board when the keyboard and mouse must come from the card, selected by turning the `rad4X_merged_server` and `rad4X_second_server` chkconfig flags off. Additional heads on an Origin 200 or 2000 are a RAD4 for more screens or a RAD4-KM for more users. The guide's release-1.3 change list says the number of RAD4 boards in a system rose to 16 (the shipped 1.3k driver refuses a fifth board; see [README.md](README.md#supported-systems-and-releases)).
-- Connectors: the Origin 2000 installation step says to connect the keyboard and mouse (the SGI mouse preferred) to "either connector" on the RAD4-KM, so there are at least two, each taking either device. The guide names no connector type for them. Its phrase "round connector" belongs to the separate Origin 200 sequence and describes that chassis's native ports, not the card's (an earlier note had it wrong). The later RAD4C-KM sheet's 9-pin DIN connectors belong to a different product ([behaviour.md](behaviour.md#rad4c-km)).
+- Connectors: the Origin 2000 installation step says to connect the keyboard and mouse (the SGI mouse preferred) to "either connector" on the RAD4-KM, so there are at least two, each taking either device. The guide names no connector type for them. Its phrase "round connector" belongs to the separate Origin 200 sequence and describes that chassis's native ports, not the card's . The later RAD4C-KM sheet's 9-pin DIN connectors belong to a different product ([behaviour.md](behaviour.md#rad4c-km)).
 - Startup resolves the device names by walking the kernel hardware graph for vertices named `rad4_kbd` and `rad4_pntr` (with `.N` forms for further boards) and linking them under `/dev`; the standalone X server then takes `-kybd /dev/rad4_kbd -pntr /dev/rad4_pntr` for a KM board, against `/dev/input/keyboard` and `/dev/input/mouse` for native ports ([xserver-paths.md](../../software/rad4/xserver-paths.md)). That one driver binary serves both identities is inferred: the guide says only that the install procedure, the master file and the vertex naming are the same for both.
 
 ## PS/2 correspondence (inferred)
@@ -63,6 +63,6 @@ The command 0xff is the PS/2 "reset" command, 0xaa the self-test pass reply and 
 
 The controller part number, the board wiring of its output port bits, the interrupt routing from the UART to the PLX local interrupt input (the board-control register's bit 7 is the only board-level control the driver touches) and whether the RAD4-KM has a separate crystal. Unknown: no shipped software or published source depends on them, and they would be settled by a board photograph or schematic of a RAD4-KM, or by a continuity trace from the UART's interrupt pin. Routes tried: the whole controller path in the driver, including the terminal's keyboard and pointer paths; the option ROM's keyboard read (it polls bit 4 of the board-control register, which no driver path reads); the SCC68681 data sheet and the product sheet.
 
-## Review note
+## Source check
 
-Independent review, 2026-11-21 (not the author). The keyboard and pointer paths this page points to are reviewed in [../../software/rad4/kernel-driver.md](../../software/rad4/kernel-driver.md); the UART register layout and the unknowns were not re-read.
+Checked 2026-11-21, not by the author. The keyboard and pointer paths this page points to are reviewed in [../../software/rad4/kernel-driver.md](../../software/rad4/kernel-driver.md); the UART register layout and the unknowns were not re-read.

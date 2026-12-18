@@ -170,6 +170,6 @@ The two objects export **the identical set of 155 symbols and import the identic
 - **Retention of PSITECH names in IP35 and IO7**: the strings exist; which code uses them was not traced.
 - **Material not opened under the hard rule**: no restricted IRIX source tree, vendor source or restricted-root Library hit was opened. The only Library results were the public owner's guide family and an unrelated Cray-user-group proceedings file, which was not opened.
 
-## Review note
+## Source check
 
-Independent review, 2026-11-21 (not the author). The EEPROM decode was repeated from the shipped S-record file and matches every row of the table (device and vendor, class and revision, the zero mailboxes, the 16 MiB and 8 MiB ranges, the re-map words and the descriptor value, nothing set from offset 0x30). The datasheet table numbers and the reading of the descriptor bits were not re-read.
+Checked 2026-11-21, not by the author. The EEPROM decode was repeated from the shipped S-record file and matches every row of the table (device and vendor, class and revision, the zero mailboxes, the 16 MiB and 8 MiB ranges, the re-map words and the descriptor value, nothing set from offset 0x30). The datasheet table numbers and the reading of the descriptor bits were not re-read.

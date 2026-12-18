@@ -1,6 +1,6 @@
 {"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":1,"section":"What it implies for a board model","state":"To do"}
 {"doc":"devices/rad1/behaviour.md#reset-values","grade":"named-only","row":2,"section":"Reset values","state":"To do"}
-{"doc":"software/rad1/kernel-driver.md#review-note","grade":"named-only","row":3,"section":"Review note","state":"To do"}
+{"doc":"software/rad1/kernel-driver.md#source-check","grade":"named-only","row":3,"section":"Source check","state":"To do"}
 {"doc":"software/rad1/kernel-driver.md#attach","grade":"named-only","row":4,"section":"Attach","state":"To do"}
 {"doc":"devices/rad1/behaviour.md#graphics-processor-register-facts","grade":"named-only","row":12,"section":"Graphics processor register facts","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":15,"section":"Request handlers by address","state":"To do"}
@@ -14,7 +14,7 @@
 {"doc":"software/firmware/console-selection.md#hand-over-to-the-kernel","grade":"named-only","row":30,"section":"Hand-over to the kernel","state":"To do"}
 {"doc":"software/rad1/textport.md#what-it-implies-for-a-board-model","grade":"named-only","row":46,"section":"What it implies for a board model","state":"To do"}
 {"doc":"devices/rad1/behaviour.md#reset-values","grade":"named-only","row":47,"section":"Reset values","state":"To do"}
-{"doc":"software/rad1/kernel-driver.md#review-note","grade":"named-only","row":48,"section":"Review note","state":"To do"}
+{"doc":"software/rad1/kernel-driver.md#source-check","grade":"named-only","row":48,"section":"Source check","state":"To do"}
 {"doc":"software/rad1/kernel-driver.md#attach","grade":"named-only","row":49,"section":"Attach","state":"To do"}
 {"doc":"devices/rad1/behaviour.md#graphics-processor-register-facts","grade":"named-only","row":57,"section":"Graphics processor register facts","state":"To do"}
 {"doc":"software/rad4/kernel-driver.md#request-handlers-by-address","grade":"named-only","row":60,"section":"Request handlers by address","state":"To do"}
