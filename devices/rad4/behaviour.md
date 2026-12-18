@@ -36,7 +36,7 @@ Established for the chip (9060 data sheet Table 45); the driver's use is a softw
 - Cursor: the cursor moves when the Y-high location register is written, so it is written last (RGB561 data sheet, [README.md](README.md#bar2-framebuffer-and-board-registers)).
 - RAMDAC multi-cycle tables: two cycles for a window attribute or gamma entry, three for a colour or cursor entry; writing either index register restarts a partial entry ([README.md](README.md#ramdac-registers-the-software-uses)).
 - DMA start: clear board-control bit 1 first, write the descriptor pointer, then mode 0x7c3, then command 3; the interrupt handler services only completion while a DMA runs ([xserver-decode.md](xserver-decode.md#dma)).
-- A frame event is raised only while board-control bit 1 is set (inferred, [README.md](README.md#board-control)). The achieved DMA rate and the board's frame rate are unknown ([modes.md](modes.md#pixel-clock-arithmetic)).
+- A frame event is raised only while board-control bit 1 is set (inferred, [README.md](README.md#board-control)). The achieved DMA rate and the board's physical frame rate are unknown ([modes.md](modes.md#pixel-clock-arithmetic) gives the clock-derived rate, inferred); a timed transfer and a vertical-sync measurement on a real card would settle them.
 
 ## Revision differences
 
