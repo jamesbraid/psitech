@@ -1,0 +1,6 @@
+# Old findings of lint-ratings. PATH<TAB>RULE<TAB>COUNT<TAB>REASON; fix the page and lower the count.
+README.md	partial-list	1	existing when the check was added
+devices/rad4/README.md	partial-list	1	existing when the check was added
+software/rad4/kernel-driver.md	table-cell	1	existing when the check was added
+software/rad4/proms-and-kernel.md	table-cell	1	existing when the check was added
+software/rad4/xserver-paths.md	table-cell	1	existing when the check was added
