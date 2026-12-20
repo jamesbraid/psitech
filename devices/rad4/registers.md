@@ -10,7 +10,7 @@ Registers of the PsiTech RAD4 PCI graphics board (PCI 12d1:0104) as the vendor's
 Unit `rad4`, macro prefix `RAD4`.
 Default source: PLX PCI 9060 Data Sheet, version 1.2.
 
-Every item has a grade: established, inferred or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
+Every item has a grade: established, observed, software expectation, inferred, approximation or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
 
 ## Address spaces
 
