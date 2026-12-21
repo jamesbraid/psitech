@@ -6,7 +6,7 @@ The RAD1 is PsiTech's low-cost PCI graphics card for the Origin 200: 8 MB of SGR
 
 Also called: RAD1 Graphics Head, `rad1pci`, the Permedia 2 board. Behaviour (reset, interrupts, errors, ordering): [behaviour.md](behaviour.md).
 
-Every fact carries one of three ratings: **established** (a published document, or a shipped binary or driver read in full, cited), **inferred** (a reasoned reading: what the software assumes about the board where the read was partial, approximations, and emulator runs, which show model behaviour and not hardware) and **unknown** (nothing published or shipped decides it). `registers.toml` uses the same three grades, and each entry's doc text names its source.
+Every fact carries one of six ratings: **established** (a published document, or a shipped binary or driver read in full, cited), **software expectation** (what a shipped driver, server or ROM does or needs, read from the binary or seen when the binary runs on an emulator; established for the software, inferred for the hardware), **observed** (what a published capture or dump from real hardware shows, for that machine only), **inferred** (a reasoned reading: what the software assumes about the board where the read was partial, and results that rest on our model alone, which show model behaviour and not hardware), **approximation** (a simplification with its limit stated) and **unknown** (nothing published or shipped decides it). `registers.toml` uses the same six grades, and each entry's doc text names its source.
 
 ## Sources
 
