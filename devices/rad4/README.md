@@ -280,7 +280,7 @@ Checklist: complete
 
 ## Cold read
 
-Last read at 7b01063065fc on 2026-12-21: 4 gaps fixed, 24 hardware-only, 8 model approximations listed below. Partial: this page, behaviour.md and text-console.md were read in full; registers.md and the other same-repo files were read only where this page points into them.
+Last read at 2eb7a6ff3cdd on 2026-12-21: 5 gaps fixed, 33 hardware-only, 18 model approximations listed below. Partial: the software pages this page links (`kernel-driver.md`, `driver-routines.md`, `xserver-paths.md`, `xserver-routines.md`, `proms-and-kernel.md` and the firmware pages) were read only where this page and its detail pages cite them; this page and every file beside it (`registers.md`, `behaviour.md`, `modes.md`, `km-controller.md`, `xserver-decode.md`, `text-console.md`) were read in full against the QEMU model at e1b4d9889483.
 
 - PCI identity: the model reports revision 0x03 for the RAD4, and its class, BAR sizes and subsystem ids are model choices.
 - PLX resets: the model resets 0x18 to 0 (data sheet: `0x40030003` for C/J mode), 0x6c to 0 (`0x0001767e`) and DMAMODE0 to 0 (`0x3`), and has only four of the eight mailboxes.
@@ -290,3 +290,13 @@ Last read at 7b01063065fc on 2026-12-21: 4 gaps fixed, 24 hardware-only, 8 model
 - Frame period: the model uses clock / (4 x htotal x vtotal) with an inferred 33 MHz clock, and recognises a mode by matching 104 write sequences instead of reading the timing words.
 - Cursor and overlay: the model reads cursor position bits above the legal range back as written, has no blink or crosshair, and keeps an overlay index compatibility hack and a 4-bit overlay chroma compare (all ones is 0xf).
 - DMA: the model always chains whatever DMAMODE0 bit 9 says, applies the plane mask to DMA, runs at host speed with a 524,288 chain guard, and programs flash and EEPROM instantly.
+- Flash: the model accepts the program sequence whatever the bus region descriptor says, closes a sector on the 128th write counted by writes, and leaves a sector with fewer writes open.
+- Narrow accesses: the model refuses anything but 32-bit writes to the expansion-ROM window and the DMA registers; the data sheet gives byte enables at every width.
+- INTCSR and EEPROM control: only bits 2-0, 12-8, 19-16 and 27 of INTCSR and bits 26-24 and 3-0 of the EEPROM control store; the rest read as derived or zero, and doorbells, BIST and the LSERR# and SERR# sources are not modelled.
+- EEPROM: ERASE, ERAL and WRAL do nothing, and an empty image reads as mode 0, where this page infers shipped cards held index 1.
+- DMA: channel 1, block and demand mode and 64-bit addressing are not implemented, and bit 21 follows the DMA interrupt whether or not bit 18 is set.
+- RAMDAC display path: serializer modes other than 4:1, overlay underlays, the 16-bit and variable overlay ports, overlay modes other than index, direct RGB mode, buffer B of a 24-bit pixel and BGR order are not implemented.
+- RAD4-KM: the reset-receiver and reset-transmitter commands do not disable the channel, the keyboard and mouse sit on fixed channels A and B, and the controller layout is the plain RAD4's.
+- Option ROM: the QEMU manual says it is unknown whether the ROM's mode sequence matches one of the 13 the model recognises; this page establishes that the ROM performs the driver's sequence write for write.
+- Unmapped blocks: the model leaves the fourth horizontal bank slot at 0xa02000 and the block at 0xc00000 unsupported, and stores BAR0 0x14 only.
+- One card per machine: with two or more the driver arms recognition on every card and each display freezes.
