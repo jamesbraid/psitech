@@ -8,7 +8,12 @@ Reset state, interrupts, errors, ordering, byte order and the arithmetic the RAD
 |---|---|---|
 | PLX interrupt control and status (BAR0 0x68) | bits 8 (PCI interrupt enable) and 16 (local interrupt output enable) set, the rest clear | established for the chip (9060 data sheet Table 45) |
 | DMA command and status (0x128: channel 0 in bits 7 to 0, channel 1 in bits 15 to 8) | Done bit (bit 4 of each channel) set | established for the chip (9060 data sheet Table 57) |
-| PLX mailbox word 0 | zero with the shipped serial EEPROM image, which loads zero; a real card's value is unknown | established for the image, unknown for a card |
+| PLX mailbox words 0 to 7 (BAR0 0x40 to 0x5c) | zero in the chip; the shipped serial EEPROM image also loads zero into words 0 and 1, and a real card's value before any firmware ran is unknown | established for the chip and the image, unknown for a card |
+| PLX expansion ROM remap (BAR0 0x14) | zero | established for the chip (9060 data sheet Table 28) |
+| PLX local bus region descriptor (BAR0 0x18) | retry delay field (bits 31:28) 4, both bus-width fields (bits 1:0 and 17:16) 3 in the chip's C and J modes and 1 in its S mode, all else zero: `0x40030003` or `0x40010001`. The S mode forces a 16-bit bus, and the driver relies on a 32-bit local bus, so the board is inferred to be strapped to C or J mode and to reset to `0x40030003`; the strap is unknown | established for the chip (9060 data sheet Table 29); inferred for the board |
+| PLX serial EEPROM control (BAR0 0x6c) | DMA read command 0xe in bits 3:0, DMA write command 0x7 in bits 7:4, memory read command 0x6 in bits 11:8, memory write command 0x7 in bits 15:12, general purpose output (bit 16) 1, the EEPROM lines (bits 26:24) clear, the rest zero, so `0x0001767e`; bits 17, 27 and 28 are inputs (the user input pin, the EEPROM data and the EEPROM-present flag) and have no reset value | established for the chip (9060 data sheet Table 46) |
+| PLX DMA channel 0 mode (0x100) | local bus width (bits 1:0) 3 in C and J mode (1 in S mode), every other bit zero, so `0x3` | established for the chip (Table 47); the board's mode is inferred as above |
+| PLX DMA channel 0 descriptor pointer (0x110) | zero | established for the chip (Table 51) |
 | Board-local registers (BAR2 from 0xa00000: timing banks, board control 0xf00000, mask 0xd00000, RAMDAC state) | unknown | unknown |
 | Cold, warm and PCI-function reset | unknown | unknown |
 

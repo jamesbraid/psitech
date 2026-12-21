@@ -232,7 +232,7 @@
 "RAD4_ROM_REMAP_OFFSET":["rw space bar reset unknown"],
 "RAD4_baseindex":["established returns the index of the board list entry whose pointer equals its argument scanning the four # byte records loop bound # at # compare at #"],
 "RAD4_htp_fncs":["initialise finds the board slot through id runs id which only sets a flag then clears the screen set a palette entry id into a table select the current colour fill a rectangle and so on"],
-"RGB561":["https datasheet u com pdf # rgb pdf"],
+"RGB561":["https datasheet u com pdf # rgb pdf", "reset clears the lookup tables which the specification exempts and puts the gamma ramp back to linear"],
 "RectangleOrigin":["x or width in bits # to # y or height in bits # to # page #"],
 "Render":["the primitive is in bits # to #"],
 "SCC68681":["https www nxp com docs en data sheet scc pdf"],
