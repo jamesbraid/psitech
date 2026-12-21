@@ -280,7 +280,7 @@ Checklist: complete
 
 ## Cold read
 
-Last read at 2eb7a6ff3cdd on 2026-12-21: 5 gaps fixed, 33 hardware-only, 18 model approximations listed below. Partial: the software pages this page links (`kernel-driver.md`, `driver-routines.md`, `xserver-paths.md`, `xserver-routines.md`, `proms-and-kernel.md` and the firmware pages) were read only where this page and its detail pages cite them; this page and every file beside it (`registers.md`, `behaviour.md`, `modes.md`, `km-controller.md`, `xserver-decode.md`, `text-console.md`) were read in full against the QEMU model at e1b4d9889483.
+Last read at c0d7900f602d on 2026-12-21: 5 gaps fixed, 33 hardware-only, 18 model approximations listed below.
 
 - PCI identity: the model reports revision 0x03 for the RAD4, and its class, BAR sizes and subsystem ids are model choices.
 - PLX resets: the model resets 0x18 to 0 (data sheet: `0x40030003` for C/J mode), 0x6c to 0 (`0x0001767e`) and DMAMODE0 to 0 (`0x3`), and has only four of the eight mailboxes.

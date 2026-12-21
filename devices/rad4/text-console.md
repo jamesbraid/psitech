@@ -76,7 +76,7 @@ Either way there is no VGA fall-back to lean on: a loader built for VGA text mem
 ## What stays unknown, and the smallest probe
 
 - Real-card configuration space: BAR types and sizes beyond BAR0, BAR2 and the ROM, whether any BAR is I/O-mapped, and whether the card claims legacy VGA ranges. Unknown: no shipped software or published source depends on them. Subsystem IDs are inferred 0 from the PCI 9060 data sheet (README, Limits); the smallest probe for all of these is one configuration-space read of offsets `0x00` to `0x3c`, which needs a card. A BAR size probe writes the registers and is not read-only.
-- What the stock PROMs do to an unknown card's BARs.
+- What the stock PROMs do to an unknown card's BARs. The held IO6 PROM image builds a node for every Bridge function ([the PCI table](../../software/firmware/sgi-prom-rad1.md#the-pci-table)); reading its BAR sizing and placement code would settle it. Nothing else on this page depends on it.
 - The mailbox words 1 and 2 and the key channel on a real card with devices attached.
 
 The smallest read-only probe, run from a loader on a machine that has a RAD4-KM and PsiTech's PROM: dump configuration dwords `0x00` to `0x3c` of the `12d1:0105` function, then read `BAR0 + 0x40`, `+0x44`, `+0x48` and the 120 pixel words of the first text cell (`BAR2 + (257 * 1280 + 320) * 4` for 15 rows of 8 at stride `0x1400`), with no writes. One run settles the declared class and BAR types, which BARs exist, the mailbox state, the pixel format and the origin. It does not settle legacy decode, which needs a guest access at a legacy address through a host bridge window, and none of the held SGI systems carries a RAD4. Until a board turns up, an emulator author chooses these values and documents the choice.
