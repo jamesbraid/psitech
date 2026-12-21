@@ -1,16 +1,16 @@
 <!-- generated from devices/rad4/registers.toml by defs-gen - do not edit, change the source -->
 <!-- SPDX-License-Identifier: BSD-3-Clause -->
 <!-- defs-gen 5 -->
-<!-- input sha256 936924f7ede9f225bf808a95e7bb88bedbf42247b8cad0352dcdd85ae85ab1c6 -->
+<!-- input sha256 c37e74a0a45805d5b4bbc03638e80fa8fe1a8406dedbc1869e038604ca2d4006 -->
 
 # RAD4 graphics head registers
 
-Registers of the PsiTech RAD4 PCI graphics board (PCI 12d1:0104) as the vendor's IRIX 6.5 driver and X server use them: a PLX PCI 9060-compatible bus interface, board-local framebuffer, timing and control registers, and the RAMDAC's indexed registers. Grades here are the three the definition format allows, and they say how an item was derived. established covers what a public datasheet or the shipped binaries state outright, including what the driver does, and each doc says which. inferred covers inferences and approximations, and a software expectation that the board may not share (what the driver needs, read from the binary, which says nothing certain about the hardware), with the limit stated in the doc. unknown is the third grade of the format; an item nothing decides is not defined as a register, and each doc names what it leaves unknown.
+Registers of the PsiTech RAD4 PCI graphics board (PCI 12d1:0104) as the vendor's IRIX 6.5 driver and X server use them: a PLX PCI 9060-compatible bus interface, board-local framebuffer, timing and control registers, and the RAMDAC's indexed registers. Grades here are the three the definition format allows, and they say how an item was derived. established covers what a public datasheet or the shipped binaries state outright, including what the driver does, and each doc says which. inferred covers inferences and approximations, and established that the board may not share (what the driver needs, read from the binary, which says nothing certain about the hardware), with the limit stated in the doc. unknown is the third grade of the format; an item nothing decides is not defined as a register, and each doc names what it leaves unknown.
 
 Unit `rad4`, macro prefix `RAD4`.
 Default source: PLX PCI 9060 Data Sheet, version 1.2.
 
-Every item has a grade: established, observed, software expectation, inferred, approximation or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
+Every item has a grade: established, inferred or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
 
 ## Address spaces
 

@@ -27,7 +27,7 @@ Checklist key `c3e8604da031` (23 files in scope); cross-workspace check: crime c
 
 No manual for the board's registers was ever published. What is here comes from reading that software, the
 PLX and IBM datasheets for the two parts the board is built around, and PsiTech's owner's guide and product sheets.
-Every fact notes where it came from and how firmly: established, observed, software expectation, inferred, approximation or unknown.
+Every fact notes where it came from and how firmly: established, inferred or unknown.
 
 ## What's covered
 

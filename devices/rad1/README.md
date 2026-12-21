@@ -6,7 +6,7 @@ The RAD1 is PsiTech's low-cost PCI graphics card for the Origin 200: 8 MB of SGR
 
 Also called: RAD1 Graphics Head, `rad1pci`, the Permedia 2 board. Behaviour (reset, interrupts, errors, ordering): [behaviour.md](behaviour.md).
 
-Every fact carries one of six ratings: **established** (a published document, or a shipped binary or driver read in full, cited), **software expectation** (what a shipped driver, server or ROM does or needs, read from the binary or seen when the binary runs on an emulator; established for the software, inferred for the hardware), **observed** (what a published capture or dump from real hardware shows, for that machine only), **inferred** (a reasoned reading: what the software assumes about the board where the read was partial, and results that rest on our model alone, which show model behaviour and not hardware), **approximation** (a simplification with its limit stated) and **unknown** (nothing published or shipped decides it). `registers.toml` uses the same six grades, and each entry's doc text names its source.
+Every fact carries one of three labels: **established** (a published document, or a shipped binary or driver read in full, cited), **inferred** (a reasoned reading: what the software assumes about the board where the read was partial, and results that rest on our model alone, which show model behaviour and not hardware) and **unknown** (nothing published or shipped decides it). `registers.toml` uses the same three grades, and each entry's doc text names its source.
 
 ## Sources
 
@@ -75,10 +75,10 @@ The chip's register region follows the public Permedia 2 layout. Blocks the soft
 | 0x2000 | output FIFO | sync tags and read-back words |
 | 0x3000 to 0x3080 | video timing | screen base, stride, horizontal and vertical counts, video control |
 | 0x4000 to 0x407f | RAMDAC ports | palette, indexed-register ports, cursor ports; the two chips lay these out differently |
-| 0x6000 to 0x6fff | SVGA control | only offset 0x63c4, the sequencer index port, is written, once, with the 32-bit value 0x40 (`rad1_set_video_timing` in `rad1_init.o`, offset 0x8a8), meant to turn the legacy VGA core off; the manual's VGA control register is sequencer index 5 behind that port, bit 6 of which (the value 0x40) enables the video timing generator and clears the VGA display bit, but the manual does not say how a single store of 0x40 to the index port selects that register, so the chip's response is unknown; it would be settled by the chip's SVGA unit description or a register read after the store. The rest of the block is never accessed by the stock software (software expectation) |
+| 0x6000 to 0x6fff | SVGA control | only offset 0x63c4, the sequencer index port, is written, once, with the 32-bit value 0x40 (`rad1_set_video_timing` in `rad1_init.o`, offset 0x8a8), meant to turn the legacy VGA core off; the manual's VGA control register is sequencer index 5 behind that port, bit 6 of which (the value 0x40) enables the video timing generator and clears the VGA display bit, but the manual does not say how a single store of 0x40 to the index port selects that register, so the chip's response is unknown; it would be settled by the chip's SVGA unit description or a register read after the store. The rest of the block is never accessed by the stock software (established) |
 | 0x8000 to 0x93ff | graphics processor registers | the rectangle, point and trapezoid fills, copy, texture-copy and read-back setup |
 
-The software never touches the video-stream block, the reserved block or the byte-swapped alias of the graphics registers (software expectation). Every offset the stock software uses appears in the shipped objects as a load or store offset or an index immediate; the one exception is the vertical-interrupt line register, which the shipped objects never access (inferred: the code that would use it is not built).
+The software never touches the video-stream block, the reserved block or the byte-swapped alias of the graphics registers (established). Every offset the stock software uses appears in the shipped objects as a load or store offset or an index immediate; the one exception is the vertical-interrupt line register, which the shipped objects never access (inferred: the code that would use it is not built).
 
 ## What is not known
 
@@ -86,7 +86,7 @@ See [../../questions/open-questions.md](../../questions/open-questions.md) for t
 
 ## Source check
 
-Checked 2026-11-21, not by the author. The ratings converted from the retired six-rating scheme were sampled (see [../../AGENTS.md](../../AGENTS.md)); the sampled rows in this page read consistently with their evidence. The 6.5.4 first-release claim rests on media listings this review could not re-open (only the 6.5.22 discs and the 6.5.30 first disc are on hand), so it is carried as written; the 6.5.30 archive hash and size in `references/binaries.md` were re-checked.
+Checked 2026-11-21, not by the author. The ratings converted from the retired three-label scheme were sampled (see [../../AGENTS.md](../../AGENTS.md)); the sampled rows in this page read consistently with their evidence. The 6.5.4 first-release claim rests on media listings this review could not re-open (only the 6.5.22 discs and the 6.5.30 first disc are on hand), so it is carried as written; the 6.5.30 archive hash and size in `references/binaries.md` were re-checked.
 
 ## Behaviour checklist
 

@@ -1,7 +1,7 @@
 """generated from devices/rad4/registers.toml by defs-gen - do not edit, change the source
 SPDX-License-Identifier: BSD-3-Clause
 defs-gen 5
-input sha256 936924f7ede9f225bf808a95e7bb88bedbf42247b8cad0352dcdd85ae85ab1c6
+input sha256 c37e74a0a45805d5b4bbc03638e80fa8fe1a8406dedbc1869e038604ca2d4006
 RAD4 graphics head registers"""
 
 UNIT = 'rad4'
