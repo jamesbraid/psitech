@@ -26,7 +26,7 @@ Done is a role written, graded and cited; Partial is located but not yet explain
 | ucode | 0 | 0 | 0 | 0 | 0.0 | - |
 | spec-registers | 0 | 0 | 0 | 0 | 0.0 | - |
 
-Checklist key `c3e8604da031` (23 files in scope); cross-workspace check: crime c7dde701b41d, kona 4f7b988ce39e.
+Checklist key `d4548f299ff0` (23 files in scope); cross-workspace check: crime c7dde701b41d, kona 4f7b988ce39e.
 <!-- re-status:end -->
 
 No register manual was ever published. Everything here comes from PsiTech's own IRIX software (a kernel driver,
