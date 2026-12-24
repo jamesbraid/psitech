@@ -32,7 +32,7 @@ No manual for the board was published, and no board photograph, schematic, parts
 | Chip PCI identity the stock PROM accepts | `3d3d:0009` only | established | the PROM's table of PCI devices it can install a console on holds one row for this pair; the install routine then stores the Permedia 2V identity into the board state whatever it found |
 | PsiTech subsystem identity | vendor `12d1`, device `0101` | established | the PROM install routine reads configuration offsets 0x2c and 0x2e and accepts the pair in either halfword order; the kernel driver never reads it |
 | Which chip a shipped RAD1 carried | unknown | unknown | the PROM only accepts the Permedia 2V pair, so a RAD1 that could be the console carried that chip (inferred); nothing says a `104c:3d07` board was ever sold; a configuration-space dump or a photograph of the chip marking would settle it |
-| PCI revision, class code, BAR sizes as declared | | unknown | the kernel driver reads the revision and logs it; no captured value exists; a configuration-space dump of a real card (or a driver log line carrying the revision) would settle it |
+| PCI revision, class code, BAR sizes as declared | TVP4020: revision 0x01; BAR0 128 KiB, BAR1 and BAR2 8 MiB each, expansion ROM 64 KiB; class 03/80/00 (other display controller) with the VGA core off, the base class and VGA bit set by configuration data | established for the TVP4020; unknown for the card and the Permedia 2V | TVP4020 Hardware Reference Manual section 2.14 (configuration registers); the kernel driver only logs the revision; a configuration-space dump of a real card would settle the card's values |
 | Part numbers (PsiTech, SGI) | | unknown | the 1999 thread asks for the SGI part number and the reply held does not give it; a board label photograph or an SGI parts list would settle it |
 | Board reference clock | 14.31818 MHz | inferred | every clock formula in the software uses 14318180 Hz, see [modes.md](modes.md) |
 | Flash | 64 KiB window, byte-wide, JEDEC-style program sequence with 128-byte sectors | established (the window size the driver and PROM request, the unlock bytes and the sector size); inferred (that the part is 64 KiB: the settings sector sits in the last 256 bytes of that window, and 64 KiB with 128-byte sectors fits an AT29C512-class part); unknown (the part number; a flash dump or a board photograph would settle it); the model follows the sector-program behaviour read from the driver, not a named part | the driver's own request size, unlock bytes and sector loop |
@@ -56,11 +56,11 @@ The kernel driver names its resources by the Bridge-family window numbers: windo
 | Resource | Kernel driver | PROM | Rating |
 |---|---|---|---|
 | Registers: Region Zero of the chip | window 0, 128 KiB requested | the first base address register, masked to 128 KiB | established; the layout is the chip's, established from the public maps |
-| Framebuffer | window 1, 8 MiB requested (a plain translation first, a mapped window if that fails) | not mapped; the PROM draws through the chip's render commands | established. Which BAR carries it is inferred (the second, as in the public Linux driver for the chip) |
-| Flash | window 2, 64 KiB requested | the expansion ROM base register, masked to 64 KiB | established. The two drivers name the same 64 KiB flash in different ways; which BAR the kernel's window 2 is, is unknown |
+| Framebuffer | window 1, 8 MiB requested (a plain translation first, a mapped window if that fails) | not mapped; the PROM draws through the chip's render commands | established: window 1 is BAR1, which on the TVP4020 is memory aperture one (Hardware Reference Manual section 2.14.27); inferred for the Permedia 2V |
+| Flash | window 2, 64 KiB requested | the expansion ROM base register, masked to 64 KiB | established: window 2 is BAR2, memory aperture two (8 MiB on the TVP4020, section 2.14.28); the chip initialiser stores 0x200 to ApertureTwo (0x0058), its ROM-access bit (section 3.2.12), so the aperture reads the expansion ROM (`rad1_pinit` in `rad1_init.o`, offsets 0x54 to 0x5c); inferred for the Permedia 2V |
 | Configuration space | 256 bytes, read for vendor, device and revision | read at 0x10, 0x2c, 0x2e and 0x30 | established |
 
-The kernel driver only reads configuration space (vendor at offset 0, device at 2, revision at 8, through the kernel's configuration-read call) and never writes it: no call to a configuration-write routine exists in any of the five members of the 6.5.4 and 6.5.30 builds (established, undefined-symbol lists), so the command register and base address registers are set by the platform's PCI code before attach. The window numbers are the kernel's resource selectors 8, 9 and 10; selector 7 is configuration space. That window n is base address register n follows the kernel's naming convention and was not checked against a header this round (inferred).
+The kernel driver only reads configuration space (vendor at offset 0, device at 2, revision at 8, through the kernel's configuration-read call) and never writes it: no call to a configuration-write routine exists in any of the five members of the 6.5.4 and 6.5.30 builds (established, undefined-symbol lists), so the command register and base address registers are set by the platform's PCI code before attach. The window numbers are the kernel's resource selectors 8, 9 and 10; selector 7 is configuration space. Window n is base address register n: the IRIX 6.5.7 kernel's PCI header numbers the windows by base register index and its Bridge layer subtracts the first window's selector to get that index (established, IRIX 6.5.7 source).
 
 Every access either driver makes to Region Zero is an aligned 32-bit load or store (established); the flash is accessed a byte at a time.
 
@@ -75,14 +75,14 @@ The chip's register region follows the public Permedia 2 layout. Blocks the soft
 | 0x2000 | output FIFO | sync tags and read-back words |
 | 0x3000 to 0x3080 | video timing | screen base, stride, horizontal and vertical counts, video control |
 | 0x4000 to 0x407f | RAMDAC ports | palette, indexed-register ports, cursor ports; the two chips lay these out differently |
-| 0x6000 to 0x6fff | SVGA control | only offset 0x63c4, the sequencer index port, is written, once, with the 32-bit value 0x40 (`rad1_set_video_timing` in `rad1_init.o`, offset 0x8a8), meant to turn the legacy VGA core off; the manual's VGA control register is sequencer index 5 behind that port, bit 6 of which (the value 0x40) enables the video timing generator and clears the VGA display bit, but the manual does not say how a single store of 0x40 to the index port selects that register, so the chip's response is unknown; it would be settled by the chip's SVGA unit description or a register read after the store. The rest of the block is never accessed by the stock software (established) |
+| 0x6000 to 0x6fff | SVGA control | only offset 0x63c4, the sequencer index port, is written, once, with the 32-bit value 0x40 (`rad1_set_video_timing` in `rad1_init.o`, offset 0x8a8), meant to turn the legacy VGA core off; the manual's VGA control register is sequencer index 5 behind that port, bit 6 of which (the value 0x40) enables the video timing generator and clears the VGA display bit, reached by writing 5 to the index port and the value to the data port at 0x3c5 (sections 3.5.2 and 3.5.3). The store is a 32-bit 0x00000040 at the index port: by that decoding the 0x40 lands in the index byte and zero in the bytes above it, so it does not write the control register, whose reset value is 0x4b (inferred). Unknown: what the chip does with the upper three bytes, and so the register's value afterwards; reading sequencer index 5 back on a card after the store would settle it. The rest of the block is never accessed by the stock software (established) |
 | 0x8000 to 0x93ff | graphics processor registers | the rectangle, point and trapezoid fills, copy, texture-copy and read-back setup |
 
 The software never touches the video-stream block, the reserved block or the byte-swapped alias of the graphics registers (established). Every offset the stock software uses appears in the shipped objects as a load or store offset or an index immediate; the one exception is the vertical-interrupt line register, which the shipped objects never access (inferred: the code that would use it is not built).
 
 ## What is not known
 
-See [../../questions/open-questions.md](../../questions/open-questions.md) for the routes tried. In short: the PCI configuration of a real card, which chip the card carried, the part numbers, the flash part and its BAR, reset values, and any PsiTech software other than the stock driver.
+See [../../questions/open-questions.md](../../questions/open-questions.md) for the routes tried. In short: the PCI configuration of a real card, which chip the card carried, the part numbers, the flash part and its factory contents, some reset values, and any PsiTech software other than the stock driver.
 
 ## Source check
 
@@ -111,28 +111,28 @@ Checklist: complete
 
 ## Cold read
 
-Last read at 9a7e031e9ec0 on 2026-12-24: 4 gaps fixed, 9 hardware-only, 23 model approximations listed below. Partial: InFIFOSpace reset value and FIFO depth; ResetStatus bit 31 duration; PLL lock value and timing; effect of the 0x40 store to the SVGA index port; factory flash contents and part; flash and framebuffer BARs; revision, class and BAR sizes; mode at start; DMA completion point; output FIFO word format (tag or data); decreasing-direction fills; what an X beyond the mode width writes; zero-size bypass DMA interrupt; board interrupt routing; chip identity per shipped card; bridge swap on read-back; part numbers.
+Last read at d0ebeefddb5b on 2026-12-24: 13 gaps fixed, 16 hardware-only, 23 model approximations listed below. Partial: InFIFOSpace reset value and input FIFO depth (manual disagrees with itself); how long ResetStatus bit 31 stays set; PLL lock delay; what the chip does with the upper bytes of the 0x40 store to the SVGA index port; factory flash contents; flash part number; revision, class and BAR sizes of a real card or a Permedia 2V; which chip a shipped card carried; board part numbers; the point in a bypass DMA at which bit 7 is raised; whether a zero-size bypass DMA raises bit 7; what happens once eight sync words are unread in the output FIFO; board strap settings; Permedia 2V RAMDAC reset values and palette index advance; colour DDA increment width; physical refresh rate.
 
-- InFIFOSpace always reads 0x10000 free, not the page's 0x20 reset; the depth conflict is open. Partial: reset value and depth.
-- ResetStatus (0x00) is not modelled: reads 0 and a write resets nothing. Partial: bit 31 duration.
-- The 0x63c4 SVGA store is ignored; the 0x6000 block is unimplemented. Partial: effect of the store.
-- The RAMDAC indexed data ports (0x4030 for the modelled Permedia 2V, 0x4050 for the TVP4020) are single storage words that ignore the index, so no PLL lock bit is generated. Partial: lock value and timing.
-- Flash is reset to 0xff on every reset; a real part keeps its contents. Partial: factory contents.
-- Flash is BAR2 and framebuffer is BAR1, both chosen by the model. Partial: BARs on a real card.
+- InFIFOSpace always reads 0x10000 free, where the manual gives a 0x20 reset and never more than 256.
+- ResetStatus (0x00) is not modelled: reads 0 and a write resets nothing.
+- The 0x63c4 SVGA store is ignored; the 0x6000 block is unimplemented.
+- The RAMDAC indexed data ports (0x4030 for the modelled Permedia 2V, 0x4050 for the TVP4020) are single storage words that ignore the index, so no PLL lock bit is generated.
+- Flash is reset to 0xff on every reset; a real part keeps its contents.
+- BAR2 is 64 KiB of flash with no ApertureTwo ROM-access switch; the TVP4020 declares 8 MiB.
 - There is no expansion ROM BAR, so the PROM's flash mode-word read path is absent.
-- Revision 0x00, class 0x0380 and INTA are chosen values. Partial: revision, class, BAR sizes.
-- Mode 0 (1280 by 1024) is always displayed. Partial: how the driver picks the mode at start.
-- The colour DDA is not drawn, so the red-to-green start-up gradient is logged as unimplemented.
+- Revision 0x00 (the TVP4020 manual gives 0x01), class 0x0380 and INTA are fixed values.
+- Mode 0 (1280 by 1024) is always displayed; the driver takes its mode from the flash mode word.
+- The colour DDA is not drawn, so the start-up gradient is logged as unimplemented.
 - The texture copy is flat: no 8-bit or 15-bit expansion, and the texture steps are ignored.
 - The output FIFO has no 8-word depth or stall (read-back is unlimited, sync tags past 16 are dropped), and the model never sets ErrorFlags.
-- Sync tags are queued whatever FilterMode says, with an assumed word format. Partial: tag or data word.
-- Bypass and output DMA complete inside the write that starts them. Partial: completion point.
+- A sync is queued and can interrupt whatever FilterMode says; the manual gives neither for a filtered sync.
+- Bypass and output DMA complete inside the write that starts them.
 - A read-back is FBReadMode bit 10 alone, which the manual calls read destination enable.
 - Pixels are stored as 0x00RRGGBB with no palette, so the palette never affects the image.
-- Fills toward decreasing X or Y are refused. Partial: what a decreasing fill draws.
-- Fill pixels beyond mode 0's width are dropped. Partial: what an X beyond the width writes.
+- Fills with a direction bit clear are refused; software expects the same pixels as an increasing fill.
+- Fill pixels beyond mode 0's width are dropped; the manual's address equation puts them on the next line.
 - Trapezoid fractional-edge rules are approximated and lines are unimplemented.
 - Interrupt bits 3 (error) and 4 (vertical retrace) are never raised.
 - Video timing registers and the video enable bit have no effect on the display.
 - FBHardwareWriteMask resets to all ones; the page calls GP reset values undefined.
-- A zero-width or zero-height bypass DMA raises no interrupt. Partial: whether the chip raises one.
+- A zero-width or zero-height bypass DMA raises no interrupt.
