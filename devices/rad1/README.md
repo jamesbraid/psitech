@@ -108,3 +108,31 @@ Checked 2026-11-21, not by the author. The ratings converted from the retired th
 | board wiring | [Board wiring](behaviour.md#board-wiring) |
 
 Checklist: complete
+
+## Cold read
+
+Last read at 9a7e031e9ec0 on 2026-12-24: 4 gaps fixed, 9 hardware-only, 23 model approximations listed below. Partial: InFIFOSpace reset value and FIFO depth; ResetStatus bit 31 duration; PLL lock value and timing; effect of the 0x40 store to the SVGA index port; factory flash contents and part; flash and framebuffer BARs; revision, class and BAR sizes; mode at start; DMA completion point; output FIFO word format (tag or data); decreasing-direction fills; what an X beyond the mode width writes; zero-size bypass DMA interrupt; board interrupt routing; chip identity per shipped card; bridge swap on read-back; part numbers.
+
+- InFIFOSpace always reads 0x10000 free, not the page's 0x20 reset; the depth conflict is open. Partial: reset value and depth.
+- ResetStatus (0x00) is not modelled: reads 0 and a write resets nothing. Partial: bit 31 duration.
+- The 0x63c4 SVGA store is ignored; the 0x6000 block is unimplemented. Partial: effect of the store.
+- The RAMDAC indexed data ports (0x4030 for the modelled Permedia 2V, 0x4050 for the TVP4020) are single storage words that ignore the index, so no PLL lock bit is generated. Partial: lock value and timing.
+- Flash is reset to 0xff on every reset; a real part keeps its contents. Partial: factory contents.
+- Flash is BAR2 and framebuffer is BAR1, both chosen by the model. Partial: BARs on a real card.
+- There is no expansion ROM BAR, so the PROM's flash mode-word read path is absent.
+- Revision 0x00, class 0x0380 and INTA are chosen values. Partial: revision, class, BAR sizes.
+- Mode 0 (1280 by 1024) is always displayed. Partial: how the driver picks the mode at start.
+- The colour DDA is not drawn, so the red-to-green start-up gradient is logged as unimplemented.
+- The texture copy is flat: no 8-bit or 15-bit expansion, and the texture steps are ignored.
+- The output FIFO has no 8-word depth or stall (read-back is unlimited, sync tags past 16 are dropped), and the model never sets ErrorFlags.
+- Sync tags are queued whatever FilterMode says, with an assumed word format. Partial: tag or data word.
+- Bypass and output DMA complete inside the write that starts them. Partial: completion point.
+- A read-back is FBReadMode bit 10 alone, which the manual calls read destination enable.
+- Pixels are stored as 0x00RRGGBB with no palette, so the palette never affects the image.
+- Fills toward decreasing X or Y are refused. Partial: what a decreasing fill draws.
+- Fill pixels beyond mode 0's width are dropped. Partial: what an X beyond the width writes.
+- Trapezoid fractional-edge rules are approximated and lines are unimplemented.
+- Interrupt bits 3 (error) and 4 (vertical retrace) are never raised.
+- Video timing registers and the video enable bit have no effect on the display.
+- FBHardwareWriteMask resets to all ones; the page calls GP reset values undefined.
+- A zero-width or zero-height bypass DMA raises no interrupt. Partial: whether the chip raises one.

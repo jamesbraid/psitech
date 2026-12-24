@@ -427,7 +427,7 @@ Bypass DMA source stride in bytes.
 
 ### Register `by_dma_mem_address`
 
-Bypass DMA destination in local memory, in pixels (or in pixel units of the format).
+Bypass DMA destination in local memory, in natural data units (texels), bits 0 to 23 (established: Hardware Reference Manual section 3.2.21, reset 0).
 
 ### Register `by_dma_size`
 
