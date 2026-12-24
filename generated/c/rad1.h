@@ -2,7 +2,7 @@
  * the source */
 /* SPDX-License-Identifier: BSD-3-Clause */
 /* defs-gen 5 */
-/* input sha256 fd4da3172908ffba0d358e42281b8ac6d605c90b12aeb33c8111c53bfe43cf57 */
+/* input sha256 32cd7bc7a88a475e36d349a02e122b7f045833872cec2724f02225bb43b3a551 */
 /* RAD1 graphics head registers */
 #ifndef RAD1_GEN_H
 #define RAD1_GEN_H
@@ -383,8 +383,8 @@
 #define RAD1_BY_DMA_STRIDE_OFFSET                    0xb8u /* established */
 
 /*
- * Bypass DMA destination in local memory, in pixels (or in pixel units of the
- * format).
+ * Bypass DMA destination in local memory, in natural data units (texels), bits
+ * 0 to 23 (established: Hardware Reference Manual section 3.2.21, reset 0).
  */
 /* by_dma_mem_address: rw32, space rz, reset unknown */
 #define RAD1_BY_DMA_MEM_ADDRESS_OFFSET               0xc0u /* established */

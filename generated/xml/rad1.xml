@@ -2,7 +2,7 @@
 <!-- generated from devices/rad1/registers.toml by defs-gen - do not edit, change the source -->
 <!-- SPDX-License-Identifier: BSD-3-Clause -->
 <!-- defs-gen 5 -->
-<!-- input sha256 fd4da3172908ffba0d358e42281b8ac6d605c90b12aeb33c8111c53bfe43cf57 -->
+<!-- input sha256 32cd7bc7a88a475e36d349a02e122b7f045833872cec2724f02225bb43b3a551 -->
 <genxml unit="rad1" prefix="RAD1" title="RAD1 graphics head registers">
   <doc>Registers of the PsiTech RAD1 PCI graphics board as the stock IRIX 6.5 kernel driver and the IO6 PROM textport use them. The board's chip is a TI TVP4020 (Permedia 2) or a 3Dlabs Permedia 2V, so every register here is a chip register: Region Zero (the 128 KiB register region) and the RAMDAC registers the chip holds behind its index ports. Names come from public X.Org and Linux drivers for those chips; the offsets are confirmed against the shipped objects. Grades here are the three the definition format allows: established covers what a public source or the shipped binaries state outright (the doc says which), inferred covers inferences and approximations, with the limit stated in the doc.</doc>
   <space name="rz" unit="byte"/>
@@ -182,7 +182,7 @@
     <doc>Bypass DMA source stride in bytes.</doc>
   </struct>
   <struct name="BY_DMA_MEM_ADDRESS" size="4" grade="established" register="yes" offset="0xc0" access="rw" space="rz" reset="unknown">
-    <doc>Bypass DMA destination in local memory, in pixels (or in pixel units of the format).</doc>
+    <doc>Bypass DMA destination in local memory, in natural data units (texels), bits 0 to 23 (established: Hardware Reference Manual section 3.2.21, reset 0).</doc>
   </struct>
   <struct name="BY_DMA_SIZE" size="4" grade="established" register="yes" offset="0xc8" access="rw" space="rz" reset="unknown">
     <doc>Bypass DMA size: width in bits 11 to 0, height from bit 16. Software use.</doc>
