@@ -8,6 +8,7 @@
 Registers of the PsiTech RAD1 PCI graphics board as the stock IRIX 6.5 kernel driver and the IO6 PROM textport use them. The board's chip is a TI TVP4020 (Permedia 2) or a 3Dlabs Permedia 2V, so every register here is a chip register: Region Zero (the 128 KiB register region) and the RAMDAC registers the chip holds behind its index ports. Names come from public X.Org and Linux drivers for those chips; the offsets are confirmed against the shipped objects. Grades here are the three the definition format allows: established covers what a public source or the shipped binaries state outright (the doc says which), inferred covers inferences and approximations, with the limit stated in the doc.
 
 Unit `rad1`, macro prefix `RAD1`.
+Default source: xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156.
 
 Every item has a grade: established, inferred or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
 
@@ -25,173 +26,173 @@ Every item has a grade: established, inferred or unknown. A grade says how the i
 
 | Register | Offset | Access | Width | Count | Space | Reset | Grade | Source |
 |---|---|---|---|---|---|---|---|---|
-| `rd_cursor_control` | 0x6 | rw | 8 |  | p2dac | unknown | established |  |
-| `rd_color_mode` | 0x18 | rw | 8 |  | p2dac | unknown | established |  |
-| `rd_mode_control` | 0x19 | rw | 8 |  | p2dac | unknown | established |  |
-| `rd_misc_control` | 0x1e | rw | 8 |  | p2dac | unknown | established |  |
-| `rd_pixel_clock_c1` | 0x26 | rw | 8 |  | p2dac | unknown | established |  |
-| `rd_pixel_clock_c2` | 0x27 | rw | 8 |  | p2dac | unknown | established |  |
-| `rd_pixel_clock_c3` | 0x28 | rw | 8 |  | p2dac | unknown | established |  |
-| `rd_pixel_clock_status` | 0x29 | rw | 8 |  | p2dac | unknown | established |  |
-| `rd_memory_clock_1` | 0x30 | rw | 8 |  | p2dac | unknown | established |  |
-| `rd_memory_clock_2` | 0x31 | rw | 8 |  | p2dac | unknown | established |  |
-| `rd_memory_clock_3` | 0x32 | rw | 8 |  | p2dac | unknown | established |  |
-| `rd_memory_clock_status` | 0x33 | rw | 8 |  | p2dac | unknown | established |  |
-| `rd_misc_control_2v` | 0x0 | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_sync_control_2v` | 0x1 | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_dac_control_2v` | 0x2 | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_pixel_size_2v` | 0x3 | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_color_format_2v` | 0x4 | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_cursor_mode_2v` | 0x5 | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_cursor_control_2v` | 0x6 | rw | 8 |  | p2vdac | unknown | inferred |  |
-| `rd_cursor_x_low_2v` | 0x7 | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_cursor_x_high_2v` | 0x8 | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_cursor_y_low_2v` | 0x9 | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_cursor_y_high_2v` | 0xa | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_cursor_hot_spot_x_2v` | 0xb | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_cursor_hot_spot_y_2v` | 0xc | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_overlay_key_2v` | 0xd | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_pan_2v` | 0xe | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_dclk_control_2v` | 0x200 | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_dclk2_prescale_2v` | 0x207 | rw | 8 |  | p2vdac | unknown | inferred |  |
-| `rd_dclk2_feedback_scale_2v` | 0x208 | rw | 8 |  | p2vdac | unknown | inferred |  |
-| `rd_dclk2_postscale_2v` | 0x209 | rw | 8 |  | p2vdac | unknown | inferred |  |
-| `rd_dclk3_prescale_2v` | 0x20a | rw | 8 |  | p2vdac | unknown | inferred |  |
-| `rd_dclk3_feedback_scale_2v` | 0x20b | rw | 8 |  | p2vdac | unknown | inferred |  |
-| `rd_dclk3_postscale_2v` | 0x20c | rw | 8 |  | p2vdac | unknown | inferred |  |
-| `rd_mclk_control_2v` | 0x20d | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_mclk_prescale_2v` | 0x20e | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_mclk_feedback_scale_2v` | 0x20f | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_mclk_postscale_2v` | 0x210 | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_cursor_palette_2v` | 0x303 | rw | 8 |  | p2vdac | unknown | established |  |
-| `rd_cursor_pattern_2v` | 0x400 | rw | 8 |  | p2vdac | unknown | established |  |
-| `reset_status` | 0x0 | rw | 32 |  | rz | unknown | established |  |
-| `int_enable` | 0x8 | rw | 32 |  | rz | unknown | established |  |
-| `int_flags` | 0x10 | rw | 32 |  | rz | unknown | established |  |
-| `in_fifo_space` | 0x18 | r | 32 |  | rz | unknown | established |  |
-| `out_fifo_words` | 0x20 | r | 32 |  | rz | unknown | established |  |
-| `error_flags` | 0x38 | rw | 32 |  | rz | unknown | established |  |
-| `vclk_ctl` | 0x40 | rw | 32 |  | rz | unknown | established |  |
-| `aperture_one` | 0x50 | rw | 32 |  | rz | unknown | established |  |
-| `aperture_two` | 0x58 | rw | 32 |  | rz | unknown | established |  |
-| `dma_control` | 0x60 | rw | 32 |  | rz | unknown | established |  |
-| `chip_config` | 0x70 | rw | 32 |  | rz | unknown | established |  |
-| `out_dma_address` | 0x80 | rw | 32 |  | rz | unknown | established |  |
-| `out_dma_count` | 0x88 | rw | 32 |  | rz | unknown | established |  |
-| `by_dma_address` | 0xa0 | rw | 32 |  | rz | unknown | established |  |
-| `by_dma_stride` | 0xb8 | rw | 32 |  | rz | unknown | established |  |
-| `by_dma_mem_address` | 0xc0 | rw | 32 |  | rz | unknown | established |  |
-| `by_dma_size` | 0xc8 | rw | 32 |  | rz | unknown | established |  |
-| `by_dma_byte_mask` | 0xd0 | rw | 32 |  | rz | unknown | established |  |
-| `by_dma_control` | 0xd8 | rw | 32 |  | rz | unknown | established |  |
-| `mem_control` | 0x1040 | rw | 32 |  | rz | unknown | established |  |
-| `boot_address` | 0x1080 | rw | 32 |  | rz | unknown | established |  |
-| `mem_config` | 0x10c0 | rw | 32 |  | rz | unknown | established |  |
-| `bypass_write_mask` | 0x1100 | rw | 32 |  | rz | unknown | established |  |
-| `out_fifo` | 0x2000 | r | 32 |  | rz | unknown | established |  |
-| `screen_base` | 0x3000 | rw | 32 |  | rz | unknown | established |  |
-| `screen_stride` | 0x3008 | rw | 32 |  | rz | unknown | established |  |
-| `h_total` | 0x3010 | rw | 32 |  | rz | unknown | established |  |
-| `hg_end` | 0x3018 | rw | 32 |  | rz | unknown | established |  |
-| `hb_end` | 0x3020 | rw | 32 |  | rz | unknown | established |  |
-| `hs_start` | 0x3028 | rw | 32 |  | rz | unknown | established |  |
-| `hs_end` | 0x3030 | rw | 32 |  | rz | unknown | established |  |
-| `v_total` | 0x3038 | rw | 32 |  | rz | unknown | established |  |
-| `vb_end` | 0x3040 | rw | 32 |  | rz | unknown | established |  |
-| `vs_start` | 0x3048 | rw | 32 |  | rz | unknown | established |  |
-| `vs_end` | 0x3050 | rw | 32 |  | rz | unknown | established |  |
-| `video_control` | 0x3058 | rw | 32 |  | rz | unknown | established |  |
-| `fifo_control` | 0x3078 | rw | 32 |  | rz | unknown | established |  |
-| `screen_base_right` | 0x3080 | rw | 32 |  | rz | unknown | established |  |
-| `rd_palette_write_address` | 0x4000 | rw | 32 |  | rz | unknown | established |  |
-| `rd_palette_data` | 0x4008 | rw | 32 |  | rz | unknown | established |  |
-| `rd_pixel_mask` | 0x4010 | rw | 32 |  | rz | unknown | established |  |
-| `rd_palette_read_address` | 0x4018 | rw | 32 |  | rz | unknown | established |  |
-| `vga_control` | 0x63c4 | rw | 32 |  | rz | unknown | inferred |  |
-| `start_x_dom` | 0x8000 | rw | 32 |  | rz | unknown | established |  |
-| `d_x_dom` | 0x8008 | rw | 32 |  | rz | unknown | established |  |
-| `start_x_sub` | 0x8010 | rw | 32 |  | rz | unknown | established |  |
-| `d_x_sub` | 0x8018 | rw | 32 |  | rz | unknown | established |  |
-| `start_y` | 0x8020 | rw | 32 |  | rz | unknown | established |  |
-| `d_y` | 0x8028 | rw | 32 |  | rz | unknown | established |  |
-| `count` | 0x8030 | rw | 32 |  | rz | unknown | established |  |
-| `render` | 0x8038 | rw | 32 |  | rz | unknown | established |  |
-| `wait_for_completion` | 0x8088 | rw | 32 |  | rz | unknown | established |  |
-| `rasterizer_mode` | 0x80a0 | rw | 32 |  | rz | unknown | established |  |
-| `rectangle_origin` | 0x80d0 | rw | 32 |  | rz | unknown | established |  |
-| `rectangle_size` | 0x80d8 | rw | 32 |  | rz | unknown | established |  |
-| `packed_data_limits` | 0x8150 | rw | 32 |  | rz | unknown | established |  |
-| `scissor_mode` | 0x8180 | rw | 32 |  | rz | unknown | established |  |
-| `screen_size` | 0x8198 | rw | 32 |  | rz | unknown | established |  |
-| `area_stipple_mode` | 0x81a0 | rw | 32 |  | rz | unknown | established |  |
-| `window_origin` | 0x81c8 | rw | 32 |  | rz | unknown | established |  |
-| `texture_address_mode` | 0x8380 | rw | 32 |  | rz | unknown | established |  |
-| `s_start` | 0x8388 | rw | 32 |  | rz | unknown | established |  |
-| `d_s_dx` | 0x8390 | rw | 32 |  | rz | unknown | established |  |
-| `d_s_dy_dom` | 0x8398 | rw | 32 |  | rz | unknown | established |  |
-| `t_start` | 0x83a0 | rw | 32 |  | rz | unknown | established |  |
-| `d_t_dx` | 0x83a8 | rw | 32 |  | rz | unknown | established |  |
-| `d_t_dy_dom` | 0x83b0 | rw | 32 |  | rz | unknown | established |  |
-| `texel_lut_index` | 0x84c0 | rw | 32 |  | rz | unknown | established |  |
-| `texel_lut_data` | 0x84c8 | rw | 32 |  | rz | unknown | established |  |
-| `texel_lut_address` | 0x84d0 | rw | 32 |  | rz | unknown | established |  |
-| `texture_base_address` | 0x8580 | rw | 32 |  | rz | unknown | established |  |
-| `texture_map_format` | 0x8588 | rw | 32 |  | rz | unknown | established |  |
-| `texture_data_format` | 0x8590 | rw | 32 |  | rz | unknown | established |  |
-| `texel0` | 0x8600 | rw | 32 |  | rz | unknown | established |  |
-| `texture_read_mode` | 0x8670 | rw | 32 |  | rz | unknown | established |  |
-| `texel_lut_mode` | 0x8678 | rw | 32 |  | rz | unknown | established |  |
-| `texture_color_mode` | 0x8680 | rw | 32 |  | rz | unknown | established |  |
-| `fog_mode` | 0x8690 | rw | 32 |  | rz | unknown | established |  |
-| `r_start` | 0x8780 | rw | 32 |  | rz | unknown | established |  |
-| `d_r_dx` | 0x8788 | rw | 32 |  | rz | unknown | established |  |
-| `d_r_dy_dom` | 0x8790 | rw | 32 |  | rz | unknown | established |  |
-| `g_start` | 0x8798 | rw | 32 |  | rz | unknown | established |  |
-| `d_g_dx` | 0x87a0 | rw | 32 |  | rz | unknown | established |  |
-| `d_g_dy_dom` | 0x87a8 | rw | 32 |  | rz | unknown | established |  |
-| `b_start` | 0x87b0 | rw | 32 |  | rz | unknown | established |  |
-| `d_b_dx` | 0x87b8 | rw | 32 |  | rz | unknown | established |  |
-| `d_b_dy_dom` | 0x87c0 | rw | 32 |  | rz | unknown | established |  |
-| `a_start` | 0x87c8 | rw | 32 |  | rz | unknown | established |  |
-| `color_dda_mode` | 0x87e0 | rw | 32 |  | rz | unknown | established |  |
-| `alpha_blend_mode` | 0x8810 | rw | 32 |  | rz | unknown | established |  |
-| `dither_mode` | 0x8818 | rw | 32 |  | rz | unknown | established |  |
-| `fb_software_write_mask` | 0x8820 | rw | 32 |  | rz | unknown | established |  |
-| `logical_op_mode` | 0x8828 | rw | 32 |  | rz | unknown | established |  |
-| `fb_write_data` | 0x8830 | rw | 32 |  | rz | unknown | established |  |
-| `lb_read_mode` | 0x8880 | rw | 32 |  | rz | unknown | established |  |
-| `lb_window_base` | 0x88b8 | rw | 32 |  | rz | unknown | established |  |
-| `lb_write_mode` | 0x88c0 | rw | 32 |  | rz | unknown | established |  |
-| `lb_write_format` | 0x88c8 | rw | 32 |  | rz | unknown | established |  |
-| `window` | 0x8980 | rw | 32 |  | rz | unknown | established |  |
-| `stencil_mode` | 0x8988 | rw | 32 |  | rz | unknown | established |  |
-| `depth_mode` | 0x89a0 | rw | 32 |  | rz | unknown | established |  |
-| `fb_read_mode` | 0x8a80 | rw | 32 |  | rz | unknown | established |  |
-| `fb_pixel_offset` | 0x8a90 | rw | 32 |  | rz | unknown | established |  |
-| `fb_window_base` | 0x8ab0 | rw | 32 |  | rz | unknown | established |  |
-| `fb_write_mode` | 0x8ab8 | rw | 32 |  | rz | unknown | established |  |
-| `fb_hard_write_mask` | 0x8ac0 | rw | 32 |  | rz | unknown | established |  |
-| `fb_block_color` | 0x8ac8 | rw | 32 |  | rz | unknown | established |  |
-| `fb_read_pixel` | 0x8ad0 | rw | 32 |  | rz | unknown | established |  |
-| `filter_mode` | 0x8c00 | rw | 32 |  | rz | unknown | established |  |
-| `statistic_mode` | 0x8c08 | rw | 32 |  | rz | unknown | established |  |
-| `sync` | 0x8c40 | rw | 32 |  | rz | unknown | established |  |
-| `fb_source_base` | 0x8d80 | rw | 32 |  | rz | unknown | established |  |
-| `fb_source_delta` | 0x8d88 | rw | 32 |  | rz | unknown | established |  |
-| `yuv_mode` | 0x8f00 | rw | 32 |  | rz | unknown | established |  |
-| `delta_mode` | 0x9300 | rw | 32 |  | rz | unknown | established |  |
-| `rd_cursor_color_address` | 0x4020 | rw | 32 |  | rz_p2 | unknown | established |  |
-| `rd_cursor_color_data` | 0x4028 | rw | 32 |  | rz_p2 | unknown | established |  |
-| `rd_indexed_data` | 0x4050 | rw | 32 |  | rz_p2 | unknown | established |  |
-| `rd_cursor_ram_data` | 0x4058 | rw | 32 |  | rz_p2 | unknown | established |  |
-| `rd_cursor_x_low` | 0x4060 | rw | 32 |  | rz_p2 | unknown | established |  |
-| `rd_cursor_x_high` | 0x4068 | rw | 32 |  | rz_p2 | unknown | established |  |
-| `rd_cursor_y_low` | 0x4070 | rw | 32 |  | rz_p2 | unknown | established |  |
-| `rd_cursor_y_high` | 0x4078 | rw | 32 |  | rz_p2 | unknown | established |  |
-| `rd_index_low_2v` | 0x4020 | rw | 32 |  | rz_p2v | unknown | established |  |
-| `rd_index_high_2v` | 0x4028 | rw | 32 |  | rz_p2v | unknown | established |  |
-| `rd_indexed_data_2v` | 0x4030 | rw | 32 |  | rz_p2v | unknown | established |  |
-| `rd_index_control_2v` | 0x4038 | rw | 32 |  | rz_p2v | unknown | established |  |
+| `rd_cursor_control` | 0x6 | rw | 8 |  | p2dac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_color_mode` | 0x18 | rw | 8 |  | p2dac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_mode_control` | 0x19 | rw | 8 |  | p2dac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_misc_control` | 0x1e | rw | 8 |  | p2dac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_pixel_clock_c1` | 0x26 | rw | 8 |  | p2dac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_pixel_clock_c2` | 0x27 | rw | 8 |  | p2dac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_pixel_clock_c3` | 0x28 | rw | 8 |  | p2dac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_pixel_clock_status` | 0x29 | rw | 8 |  | p2dac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_memory_clock_1` | 0x30 | rw | 8 |  | p2dac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_memory_clock_2` | 0x31 | rw | 8 |  | p2dac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_memory_clock_3` | 0x32 | rw | 8 |  | p2dac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_memory_clock_status` | 0x33 | rw | 8 |  | p2dac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_misc_control_2v` | 0x0 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_sync_control_2v` | 0x1 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_dac_control_2v` | 0x2 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_pixel_size_2v` | 0x3 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_color_format_2v` | 0x4 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_mode_2v` | 0x5 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_control_2v` | 0x6 | rw | 8 |  | p2vdac | unknown | inferred | PsiTech RAD1 kernel driver and IO6 PROM textport (IRIX 6.5.30) |
+| `rd_cursor_x_low_2v` | 0x7 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_x_high_2v` | 0x8 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_y_low_2v` | 0x9 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_y_high_2v` | 0xa | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_hot_spot_x_2v` | 0xb | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_hot_spot_y_2v` | 0xc | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_overlay_key_2v` | 0xd | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_pan_2v` | 0xe | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_dclk_control_2v` | 0x200 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_dclk2_prescale_2v` | 0x207 | rw | 8 |  | p2vdac | unknown | inferred | PsiTech RAD1 kernel driver and IO6 PROM textport (IRIX 6.5.30) |
+| `rd_dclk2_feedback_scale_2v` | 0x208 | rw | 8 |  | p2vdac | unknown | inferred | PsiTech RAD1 kernel driver and IO6 PROM textport (IRIX 6.5.30) |
+| `rd_dclk2_postscale_2v` | 0x209 | rw | 8 |  | p2vdac | unknown | inferred | PsiTech RAD1 kernel driver and IO6 PROM textport (IRIX 6.5.30) |
+| `rd_dclk3_prescale_2v` | 0x20a | rw | 8 |  | p2vdac | unknown | inferred | PsiTech RAD1 kernel driver and IO6 PROM textport (IRIX 6.5.30) |
+| `rd_dclk3_feedback_scale_2v` | 0x20b | rw | 8 |  | p2vdac | unknown | inferred | PsiTech RAD1 kernel driver and IO6 PROM textport (IRIX 6.5.30) |
+| `rd_dclk3_postscale_2v` | 0x20c | rw | 8 |  | p2vdac | unknown | inferred | PsiTech RAD1 kernel driver and IO6 PROM textport (IRIX 6.5.30) |
+| `rd_mclk_control_2v` | 0x20d | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_mclk_prescale_2v` | 0x20e | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_mclk_feedback_scale_2v` | 0x20f | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_mclk_postscale_2v` | 0x210 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_palette_2v` | 0x303 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_pattern_2v` | 0x400 | rw | 8 |  | p2vdac | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `reset_status` | 0x0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `int_enable` | 0x8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `int_flags` | 0x10 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `in_fifo_space` | 0x18 | r | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `out_fifo_words` | 0x20 | r | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `error_flags` | 0x38 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `vclk_ctl` | 0x40 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `aperture_one` | 0x50 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `aperture_two` | 0x58 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `dma_control` | 0x60 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `chip_config` | 0x70 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `out_dma_address` | 0x80 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `out_dma_count` | 0x88 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `by_dma_address` | 0xa0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `by_dma_stride` | 0xb8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `by_dma_mem_address` | 0xc0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `by_dma_size` | 0xc8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `by_dma_byte_mask` | 0xd0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `by_dma_control` | 0xd8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `mem_control` | 0x1040 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `boot_address` | 0x1080 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `mem_config` | 0x10c0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `bypass_write_mask` | 0x1100 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `out_fifo` | 0x2000 | r | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `screen_base` | 0x3000 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `screen_stride` | 0x3008 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `h_total` | 0x3010 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `hg_end` | 0x3018 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `hb_end` | 0x3020 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `hs_start` | 0x3028 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `hs_end` | 0x3030 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `v_total` | 0x3038 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `vb_end` | 0x3040 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `vs_start` | 0x3048 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `vs_end` | 0x3050 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `video_control` | 0x3058 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fifo_control` | 0x3078 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `screen_base_right` | 0x3080 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_palette_write_address` | 0x4000 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_palette_data` | 0x4008 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_pixel_mask` | 0x4010 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_palette_read_address` | 0x4018 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `vga_control` | 0x63c4 | rw | 32 |  | rz | unknown | inferred | PsiTech RAD1 kernel driver and IO6 PROM textport (IRIX 6.5.30) |
+| `start_x_dom` | 0x8000 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_x_dom` | 0x8008 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `start_x_sub` | 0x8010 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_x_sub` | 0x8018 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `start_y` | 0x8020 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_y` | 0x8028 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `count` | 0x8030 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `render` | 0x8038 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `wait_for_completion` | 0x8088 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rasterizer_mode` | 0x80a0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rectangle_origin` | 0x80d0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rectangle_size` | 0x80d8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `packed_data_limits` | 0x8150 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `scissor_mode` | 0x8180 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `screen_size` | 0x8198 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `area_stipple_mode` | 0x81a0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `window_origin` | 0x81c8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `texture_address_mode` | 0x8380 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `s_start` | 0x8388 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_s_dx` | 0x8390 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_s_dy_dom` | 0x8398 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `t_start` | 0x83a0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_t_dx` | 0x83a8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_t_dy_dom` | 0x83b0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `texel_lut_index` | 0x84c0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `texel_lut_data` | 0x84c8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `texel_lut_address` | 0x84d0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `texture_base_address` | 0x8580 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `texture_map_format` | 0x8588 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `texture_data_format` | 0x8590 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `texel0` | 0x8600 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `texture_read_mode` | 0x8670 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `texel_lut_mode` | 0x8678 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `texture_color_mode` | 0x8680 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fog_mode` | 0x8690 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `r_start` | 0x8780 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_r_dx` | 0x8788 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_r_dy_dom` | 0x8790 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `g_start` | 0x8798 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_g_dx` | 0x87a0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_g_dy_dom` | 0x87a8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `b_start` | 0x87b0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_b_dx` | 0x87b8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `d_b_dy_dom` | 0x87c0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `a_start` | 0x87c8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `color_dda_mode` | 0x87e0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `alpha_blend_mode` | 0x8810 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `dither_mode` | 0x8818 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fb_software_write_mask` | 0x8820 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `logical_op_mode` | 0x8828 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fb_write_data` | 0x8830 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `lb_read_mode` | 0x8880 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `lb_window_base` | 0x88b8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `lb_write_mode` | 0x88c0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `lb_write_format` | 0x88c8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `window` | 0x8980 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `stencil_mode` | 0x8988 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `depth_mode` | 0x89a0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fb_read_mode` | 0x8a80 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fb_pixel_offset` | 0x8a90 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fb_window_base` | 0x8ab0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fb_write_mode` | 0x8ab8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fb_hard_write_mask` | 0x8ac0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fb_block_color` | 0x8ac8 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fb_read_pixel` | 0x8ad0 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `filter_mode` | 0x8c00 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `statistic_mode` | 0x8c08 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `sync` | 0x8c40 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fb_source_base` | 0x8d80 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `fb_source_delta` | 0x8d88 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `yuv_mode` | 0x8f00 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `delta_mode` | 0x9300 | rw | 32 |  | rz | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_color_address` | 0x4020 | rw | 32 |  | rz_p2 | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_color_data` | 0x4028 | rw | 32 |  | rz_p2 | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_indexed_data` | 0x4050 | rw | 32 |  | rz_p2 | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_ram_data` | 0x4058 | rw | 32 |  | rz_p2 | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_x_low` | 0x4060 | rw | 32 |  | rz_p2 | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_x_high` | 0x4068 | rw | 32 |  | rz_p2 | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_y_low` | 0x4070 | rw | 32 |  | rz_p2 | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_cursor_y_high` | 0x4078 | rw | 32 |  | rz_p2 | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_index_low_2v` | 0x4020 | rw | 32 |  | rz_p2v | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_index_high_2v` | 0x4028 | rw | 32 |  | rz_p2v | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_indexed_data_2v` | 0x4030 | rw | 32 |  | rz_p2v | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
+| `rd_index_control_2v` | 0x4038 | rw | 32 |  | rz_p2v | unknown | established | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |
 
 ### Register `rd_cursor_control`
 
@@ -363,9 +364,9 @@ Interrupt enable. Software use: the kernel driver writes 0x83 once at attach, en
 
 | Bits | Field | Grade | Values | Source | Description |
 |---|---|---|---|---|---|
-| 7 | `bypass_dma` | established |  |  |  |
-| 1 | `sync` | established |  |  |  |
-| 0 | `dma` | established |  |  |  |
+| 7 | `bypass_dma` | established |  | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |  |
+| 1 | `sync` | established |  | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |  |
+| 0 | `dma` | established |  | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |  |
 
 ### Register `int_flags`
 
@@ -373,9 +374,9 @@ Interrupt status, cleared by writing the bits back. Software use: the handler re
 
 | Bits | Field | Grade | Values | Source | Description |
 |---|---|---|---|---|---|
-| 7 | `bypass_dma` | established |  |  |  |
-| 1 | `sync` | established |  |  |  |
-| 0 | `dma` | established |  |  |  |
+| 7 | `bypass_dma` | established |  | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |  |
+| 1 | `sync` | established |  | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |  |
+| 0 | `dma` | established |  | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |  |
 
 ### Register `in_fifo_space`
 
@@ -511,7 +512,7 @@ Video control. Software use: bit 0 enables refresh; the mode loader also sets bl
 
 | Bits | Field | Grade | Values | Source | Description |
 |---|---|---|---|---|---|
-| 0 | `enable` | established |  |  |  |
+| 0 | `enable` | established |  | xf86-video-glint, src/glint_regs.h; Linux include/video/permedia2.h; stock IRIX 6.5.30 kernel driver and IO6 PROM 6.156 |  |
 
 ### Register `fifo_control`
 
